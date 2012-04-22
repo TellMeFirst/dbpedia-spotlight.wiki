@@ -1,4 +1,3 @@
-
 This page was primarily written to help GSoC2012 students through the community bonding period. It will evolve to a guide to joining DBpedia Spotlight as a developer. 
 
 == General Advice ==
