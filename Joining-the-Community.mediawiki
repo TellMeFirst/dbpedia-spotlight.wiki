@@ -30,7 +30,7 @@ The best warm up task is to polish the user documentation. Read it up, ask quest
 
 Download, build and try to run the software. Add to the documentation any error messages that you may find, or any information that we may have forgotten to add.
 
-Look for tasks in our ((https://sourceforge.net/tracker/?group_id=399595&atid=1657035 bugtracker)).
+Look for tasks in our [[https://sourceforge.net/tracker/?group_id=399595&atid=1657035 bugtracker]].
 
 As of April 2012, here is a short list:
 - Download, build, install (everyone should do)
