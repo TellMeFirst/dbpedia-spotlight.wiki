@@ -1,3 +1,4 @@
+# DBpedia Spotlight
 #### Shedding Light on the Web of Documents
 
 DBpedia Spotlight is a tool for automatically annotating mentions of DBpedia resources in text, providing a solution for linking unstructured information sources to the Linked Open Data cloud through DBpedia. DBpedia Spotlight performs named entity extraction, including [entity detection](http://en.wikipedia.org/wiki/Information_extraction#IE_tasks_and_subtasks and [Name Resolution](http://en.wikipedia.org/wiki/Name_resolution#Name_resolution_in_semantics_and_text_extraction) (a.k.a. disambiguation). It can also be used for building your solution for [Named Entity Recognition](http://en.wikipedia.org/wiki/Named_entity_recognition), amongst other information extraction tasks.
