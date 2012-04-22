@@ -1,4 +1,3 @@
-
 Please note: this diagram should not be interpreted as UML Class Diagram. It is loosely designed to contain entities and relationships. Do not read details from these diagrams, as they were not put in there. e.g.:
 * specific datatypes: int vs long
 * visibility of attributes
@@ -8,3 +7,5 @@ This shows the "normalized" version of the schema. We have not yet evaluated the
 
 Other desired features:
 * Think about the streaming learning use case. Which design would make it easier to update with new resources, new context statistics, new candidate mappings, etc.
+
+![Draft Data Model](https://github.com/dbpedia-spotlight/main/blob/master/docs/DatabaseSchema.png)
