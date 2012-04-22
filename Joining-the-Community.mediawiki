@@ -1,7 +1,5 @@
 This page was primarily written to help GSoC2012 students through the community bonding period. It will evolve to a guide to joining DBpedia Spotlight as a developer. 
 
-== General Advice ==
-
 For more advice, see: http://code.google.com/p/google-summer-of-code/wiki/AdviceforStudents
 
 === Focus ===
@@ -24,22 +22,6 @@ We are here to help. Do not sit in silence, scared. If a difficulty comes up, le
 
 Ask your questions to the list, answer questions to the list. We will be evaluating also your development as an open source developer, and we hope to welcome you as a committer after you complete a successful GSoC. Therefore, if you think you can help with any question sent to the mailing list, feel free to chip in with an answer.
 
-== Warm up tasks ==
+=== Warm up tasks ===
 
-The best warm up task is to polish the user documentation. Read it up, ask questions, add the answers to these questions to the documentation so that the next guy doesn't have to ask it.
-
-Download, build and try to run the software. Add to the documentation any error messages that you may find, or any information that we may have forgotten to add.
-
-Look for tasks in our [[https://sourceforge.net/tracker/?group_id=399595&atid=1657035 bugtracker]].
-
-As of April 2012, here is a short list:
-* Download, build, install (everyone should do)
-* Create step-by-step instructions to configure dev environment on IntelliJ
-* Create step-by-step instructions to configure dev environment on Eclipse
-* Run server with files offered for download
-* Create new data splitters for indexing: [https://sourceforge.net/tracker/?func=detail&aid=3520352&group_id=399595&atid=1657035 Test/Train], [https://sourceforge.net/tracker/?func=detail&aid=3520353&group_id=399595&atid=1657035 By Type], [https://sourceforge.net/tracker/?func=detail&aid=3520354&group_id=399595&atid=1657035 By Category].
-* Run indexing for one or two entity types or categories.
-* Package Server to run from command line without parameters by taking [https://sourceforge.net/tracker/?func=detail&aid=3508751&group_id=399595&atid=1657035 config file from jar]
-* Run indexing for another language besides English (as long as you have working knowledge of that language)
-* Port to latest Maven, remove warnings
-* Based on existing /annotate and /candidates endpoints, create also a /spot endpoint
+Please see [[Warm Up Tasks]].
