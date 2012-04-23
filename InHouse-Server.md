@@ -1,15 +1,19 @@
 This page describes how to run DBpedia Spotlight in your own server
 
-Download DBpedia Spotlight jar:
+Shortcuts to the repository:
 <pre>
 DOWNLOAD_URL=http://sourceforge.net/projects/dbp-spotlight/files/DBpedia%20Spotlight
+SVN_URL=http://dbp-spotlight.svn.sourceforge.net/viewvc/dbp-spotlight/tags/release-0.5
+</pre>
+
+Download DBpedia Spotlight jar:
+<pre>
 wget $DOWNLOAD_URL/dbpedia-spotlight-0.5-jar-with-dependencies.jar/download \ 
      --output-document=dbpedia-spotlight-0.5.jar
 </pre>
 
 Download a default configuration file:
 <pre>
-SVN_URL=http://dbp-spotlight.svn.sourceforge.net/viewvc/dbp-spotlight/tags/release-0.5
 wget $SVN_URL/conf/server.properties.default --output-document=server.properties
 </pre>
 
