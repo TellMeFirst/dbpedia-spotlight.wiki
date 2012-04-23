@@ -1,4 +1,3 @@
-### Web Service
 
 This page gives an introduction on how to use the DBpedia Spotlight Web Service. The available service endpoints are listed below and described in more details in the [User's Manual](http://dbpedia.org/spotlight/usersmanual).
   * http://spotlight.dbpedia.org/rest/annotate
