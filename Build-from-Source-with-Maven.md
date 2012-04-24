@@ -84,9 +84,9 @@ Error:
 
 You may need to update your pom.xml with adequate heap space for the dictionary file you are using.
 
-  <properties>
+  `<properties>
     <heapspace.Xmx.server>-Xmx16g</heapspace.Xmx.server>
-  </properties>
+  </properties> `
   
 ##### How much memory?
 
