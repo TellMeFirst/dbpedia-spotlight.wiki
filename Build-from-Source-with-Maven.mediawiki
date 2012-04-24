@@ -1,4 +1,4 @@
-### DBpedia Spotlight Installation
+===DBpedia Spotlight Installation===
 
 You can run ((http://spotlight.dbpedia.org DBpedia Spotlight)) from the comfort of your own machine in one or many of the following ways:
  * **Web Service** (no installation needed). We offer a WADL service descriptor, so with Eclipse or Netbeans you can automagically create a client to call our Web Service.
@@ -9,9 +9,9 @@ You can run ((http://spotlight.dbpedia.org DBpedia Spotlight)) from the comfort 
 We distribute a small amount of data along with source code, so that you can just download and test the tool immediately. However, if you would like to run a complete version of the service, you will need to download some larger datasets (spotter dictionary, spotter selectors, disambiguation index, dbpedia resource types, etc.)
 
 
-#### Running DBpedia Spotlight Server with Maven2
+==== Running DBpedia Spotlight Server with Maven2 ====
 
- pre-requisites:
+Install pre-requisites:
 
   sudo apt-get install subversion maven2
 
@@ -41,7 +41,7 @@ Depending on the files you choose (small, medium, large) you will need different
 
   mvn scala:run '-DaddArgs=../conf/server.properties'
 
-#### Generating DBpedia Spotlight Data with Maven2
+==== Generating DBpedia Spotlight Data with Maven2  ====
 
 Get DBpedia Extraction
 
@@ -60,15 +60,15 @@ Follow instructions in ??dbpedia-spotlight-*/bin/index.sh??
 See also the ((/spotlight/datageneration Data Generation Manual)) to learn more about the steps to create your own datasets for DBpedia Spotlight.
 
 
-#### FAQ
+==== FAQ ====
 
 Some frequently observed errors are collected below.
 
-##### Whatever build error you get, check maven version
+===== Whatever build error you get, check maven version =====
 
 if you experience problems with missing dependencies while doing mvn install on the project, you might want to check your installed version of Maven. So far the project seems to only work with Maven 2.2.1. Downgrading from 3.0.3 to 2.2.1 solved all my dependency issues.
 
-##### Cannot find (maven) model file
+===== Cannot find (maven) model file =====
 
 Error:
   org.apache.maven.reactor.MavenExecutionException: Could not find the model file '/usr/local/spotlight/trunk/jung'. for project unknown
@@ -77,18 +77,18 @@ Solution:
 The only required modules for running the web service are: core, rest and demo (if you want the HTML interface as well). If you do not need to index, you can remove every other module from the parent pom.xml
 The only required modules for running indexing are: core and index. You can remove the other modules from the parent pom.xml
 
-##### Memory error
+===== Memory error =====
 
 Error:
   Memory error, heap space
 
 You may need to update your pom.xml with adequate heap space for the dictionary file you are using.
 
-  `<properties>
+  <properties>
     <heapspace.Xmx.server>-Xmx16g</heapspace.Xmx.server>
-  </properties> `
+  </properties>
   
-##### How much memory?
+===== How much memory? =====
 
 The memory requirements are directly tied to your target lexicon, as our most rudimentary implementation loads the entire lexicon into memory in order to speed up spotting.
 
@@ -104,7 +104,7 @@ See:
 http://sourceforge.net/mailarchive/message.php?msg_id=28255247
 
 
-##### Could not resolve dependencies
+===== Could not resolve dependencies =====
 
 For some dependencies that either did not have a maven repo or that we had to patch, we distribute the jars alongside our code, and install them via install-file in the parent pom.xml. Make sure you run ??mvn install?? from the parent directory (e.g. /home/user/workspace/dbpedia-spotlight-0.5/)
 
@@ -119,22 +119,21 @@ Solution:
   cd /home/user/workspace/dbpedia-spotlight-0.5/
   mvn install
 
-
-##### Problems with installation of demo/ jersey dependencies
+===== Problems with installation of demo/ jersey dependencies =====
 
 problems with jersey dependencies:
 " This is due to the glassfish repository, which is hardcoded in the jerser-server-1.1.5.pom, returning a junk artifact (some HTML with a nginx message instead of a real pom).
 
 You can work around this by adding this to the "mirrors" section of your settings.xml:
-<mirror>
-    <id>glassfish-mirror</id>
-    <name>glassfish mirror</name>
-    <url>http://maven.nuxeo.org/nexus/content/repositories/public-releases</url>
-    <mirrorOf>glassfish-repository</mirrorOf>
-</mirror>
+    <mirror>
+        <id>glassfish-mirror</id>
+        <name>glassfish mirror</name>
+        <url>http://maven.nuxeo.org/nexus/content/repositories/public-releases</url>
+        <mirrorOf>glassfish-repository</mirrorOf>
+    </mirror>
 and removing all "com.sun.jersey" artifacts from your local repository (rm -rf ~/.m2/repository/com/sun/jersey) " (http://answers.nuxeo.com/questions/2195/cant-build-nuxeo-source-nuxeo-webengine-jax-rs-jersey-server-error)
 
-##### Cannot find parent
+===== Cannot find parent =====
 
 If this problem occurs when installing dbpedia spotlight, try running (in root folder of the project):
  1) mvn --non-recursive clean install
