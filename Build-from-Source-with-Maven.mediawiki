@@ -119,7 +119,7 @@ Solution:
   cd /home/user/workspace/dbpedia-spotlight-0.5/
   mvn install
 
-===== Problems with installation of demo/ jersey dependencies =====
+===== Problems with installation of rest/ jersey dependencies =====
 
 problems with jersey dependencies:
 " This is due to the glassfish repository, which is hardcoded in the jerser-server-1.1.5.pom, returning a junk artifact (some HTML with a nginx message instead of a real pom).
