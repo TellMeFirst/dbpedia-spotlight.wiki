@@ -30,5 +30,5 @@ Tick "Import maven projects automatically"
 
 Next > Next > Finish
 
-## Maven install
-In order to install all required dependencies in your Maven repo, in $PATH_TO_DBPEDIA_SPOTLIGHT_CODE say `mvn clean install`.
+## Next steps
+IntelliJ should handle all Maven dependencies correctly. If it does not, [build the project with Maven](https://github.com/dbpedia-spotlight/main/wiki/Build-from-Source-with-Maven) outside of IDEA.
