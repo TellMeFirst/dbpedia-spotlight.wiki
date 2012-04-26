@@ -31,4 +31,4 @@ Tick "Import maven projects automatically"
 Next > Next > Finish
 
 ## Next steps
-IntelliJ should handle all Maven dependencies correctly. If it does not, [build the project with Maven](https://github.com/dbpedia-spotlight/main/wiki/Build-from-Source-with-Maven) outside of IDEA.
+IntelliJ should handle all Maven dependencies correctly. If it does not, [build the project with Maven](https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Build-from-Source-with-Maven) outside of IDEA.
