@@ -21,7 +21,7 @@ export M2_HOME=/usr/share/maven2
 export MAVEN_HOME=/usr/share/maven2
 ```
 ## Checkout Code
-VCS > Checkout from version control > Git > git@github.com:dbpedia-spotlight/main.git
+VCS > Checkout from version control > Git > git@github.com:dbpedia-spotlight/dbpedia-spotlight.git
 
 ## Create project
 File > New project... > Import project from external model > Maven > Root directory: $PATH_TO_DBPEDIA_SPOTLIGHT_CODE
