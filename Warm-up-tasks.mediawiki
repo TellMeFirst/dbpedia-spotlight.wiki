@@ -1,4 +1,3 @@
-
 The best warm up task is to polish the user documentation. Read it up, ask questions, add the answers to these questions to the documentation so that the next guy doesn't have to ask it.
 
 Download, build and try to run the software. Add to the documentation any error messages that you may find, or any information that we may have forgotten to add.
@@ -7,7 +6,7 @@ Look for tasks in our [[https://sourceforge.net/tracker/?group_id=399595&atid=16
 
 As of April 2012, here are some ideas:
 * Download, build, install (everyone should do)
-* Create step-by-step instructions to configure dev environment on IntelliJ
+* Create step-by-step instructions to configure dev environment on [https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Setting-up-IntelliJ-IDEA IntelliJ]
 * Create step-by-step instructions to configure dev environment on Eclipse
 * Create step-by-step instructions to configure dev environment on whatever is your favorite IDE.
 * Copy documentation from our [http://wiki.dbpedia.org/spotlight old wiki] to this [https://github.com/dbpedia-spotlight/main/wiki new wiki]. Remove the content from there, and substitute it with a link to the corresponding page here.
