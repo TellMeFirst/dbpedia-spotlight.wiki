@@ -32,3 +32,13 @@ Next > Next > Finish
 
 ## Next steps
 IntelliJ should handle all Maven dependencies correctly. If it does not, [build the project with Maven](https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Build-from-Source-with-Maven) outside of IDEA.
+
+
+# Troubleshooting
+
+## Mac OS X
+
+If you use Mac OS X, you will likely have bad font rendering in IntelliJ. To fix this, edit the file `/Applications/IntelliJ IDEA 11 CE.app/Contents/Info.plist` by adding `-Dawt.useSystemAAFontSettings=lcd` to `VMOptions`.  For example:
+
+    <key>VMOptions.x86_64</key>
+    <string>-Xms128m -Xmx800m -XX:MaxPermSize=350m -XX:ReservedCodeCacheSize=64m -XX:+UseCompressedOops -Dawt.useSystemAAFontSettings=lcd</string>
