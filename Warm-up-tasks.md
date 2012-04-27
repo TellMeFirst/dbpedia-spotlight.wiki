@@ -14,8 +14,8 @@ Look for tasks in our [bugtracker](https://sourceforge.net/tracker/?group_id=399
 
 As of April 2012, here are some ideas:
 * Create/enhance step-by-step instructions to configure dev environment on [IntelliJ](https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Setting-up-IntelliJ-IDEA), Eclipse, or whatever is your favorite IDE.
-* Package Server to run from command line without parameters by taking [https://sourceforge.net/tracker/?func=detail&aid=3508751&group_id=399595&atid=1657035 config file from jar]
-* Create new data splitters for indexing: [https://sourceforge.net/tracker/?func=detail&aid=3520352&group_id=399595&atid=1657035 Test/Train], [https://sourceforge.net/tracker/?func=detail&aid=3520353&group_id=399595&atid=1657035 By Type], [https://sourceforge.net/tracker/?func=detail&aid=3520354&group_id=399595&atid=1657035 By Category].
+* Package Server to run from command line without parameters by taking [config file from jar](https://sourceforge.net/tracker/?func=detail&aid=3508751&group_id=399595&atid=1657035)
+* Create new data splitters for indexing: [Test/Train](https://sourceforge.net/tracker/?func=detail&aid=3520352&group_id=399595&atid=1657035), [By Type](https://sourceforge.net/tracker/?func=detail&aid=3520353&group_id=399595&atid=1657035), [By Category](https://sourceforge.net/tracker/?func=detail&aid=3520354&group_id=399595&atid=1657035).
 * Run indexing for one or two entity types or categories (small data set).
 * Run indexing for another language besides English (as long as you have working knowledge of that language)
 * Port to latest Maven, remove warnings
