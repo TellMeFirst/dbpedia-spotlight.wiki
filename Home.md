@@ -9,41 +9,8 @@ Take a look at our [Known Uses] (http://dbpedia.org/spotlight/knownuses) page fo
 
 ## Online Access
 You can try out DBpedia Spotlight through our Web Application or Web Service endpoints. The Web Application is a user interface that allows you to enter text in a form and generates an HTML annotated version of the text with links to DBpedia. The Web Service endpoints provide programmatic access to the demo, allowing you to retrieve data also in XML or JSON. Example calls are displayed below.
-
-### Web Application
-  * http://spotlight.dbpedia.org/demo/
-
-### Web Service
-
-The available service endpoints are listed below and described in more details in the [User's Manual](http://dbpedia.org/spotlight/usersmanual).
-  * http://spotlight.dbpedia.org/rest/annotate
-  * http://spotlight.dbpedia.org/rest/disambiguate
-  * http://spotlight.dbpedia.org/rest/candidates
-
-The WADL (Web Application Description Language) file describing our endpoint is available at: http://spotlight.dbpedia.org/rest/application.wadl
-
-**Example 1: Simple request**
-
-  * **text**= "President Obama called Wednesday on Congress to extend a tax break for students included in last year's economic stimulus package, arguing that the policy provides more generous assistance."
-  * **confidence** = 0.2; **support**=20
-  * whitelist all types.
-
-        http://spotlight.dbpedia.org/rest/annotate?text=President%20Obama%20called%20Wednesday%20on%20Congress%20to%20extend%20a%20tax%20break%20for%20students%20included%20in%20last%20year%27s%20economic%20stimulus%20package,%20arguing%20that%20the%20policy%20provides%20more%20generous%20assistance.&confidence=0.2&support=20
-
-**Example 2: Using SPARQL for filtering**
-
-This example demonstrates how to keep the annotations constrained to only politicians related to Chicago.
-
- * **text**= "President Obama called Wednesday on Congress to extend a tax break for students included in last year's economic stimulus package, arguing that the policy provides more generous assistance."
- * **confidence** = 0.2; **support**=20
- * whitelist **sparql** = SELECT DISTINCT ?politician WHERE { ?politician a <http://dbpedia.org/ontology/OfficeHolder> . ?politician ?related <http://dbpedia.org/resource/Chicago> }
-
-        http://spotlight.dbpedia.org/rest/annotate?text=President%20Obama%20called%20Wednesday%20on%20Congress%20to%20extend%20a%20tax%20break%20for%20students%20included%20in%20last%20year%27s%20economic%20stimulus%20package,%20arguing%20that%20the%20policy%20provides%20more%20generous%20assistance.&confidence=0.2&support=20&sparql=SELECT+DISTINCT+%3Fx%0D%0AWHERE+%7B%0D%0A%3Fx+a+%3Chttp%3A%2F%2Fdbpedia.org%2Fontology%2FOfficeHolder%3E+.%0D%0A%3Fx+%3Frelated+%3Chttp%3A%2F%2Fdbpedia.org%2Fresource%2FChicago%3E+.%0D%0A%7D``
-
-**Notice**: Due to system resources restrictions, for this demo we only use the first 2000 results returned for each query (default for the public DBpedia SPARQL endpoint). However you are welcome to download the software+data and install in your server for real world use cases.
-
-**Attention**: Make sure to encode your SPARQL query before adding it as the value of the //&sparql// parameter - see [java.net.URLEncoder.encode()](http://download.oracle.com/javase/6/docs/api/java/net/URLEncoder.html).
-
+* [Web Application](http://spotlight.dbpedia.org/demo/): we prepared a HTML+Javascript interface to show you how DBpedia Spotlight works: http://spotlight.dbpedia.org/demo/
+* [Web Service](Web-service): RESTful interface that takes text as input and returns annotated text as output.
 
 ## Documentation
 
@@ -52,34 +19,9 @@ We split the documentation according to the depth at which we give explanations.
   * [Technical Documentation](http://dbpedia.org/spotlight/technicaldocumentation), if you want to have an overview of technical details before you go into the source code.
   * [Source code](http://sourceforge.net/projects/dbp-spotlight/), if you really want to know every detail, our source code is open, free and loves to meet new people. ;)
 
+## Downloads and Installation
 
-## Downloads
-
-If you are interested in running DBpedia Spotlight in your own server, or join our development effort, we please check our [download](http://dbpedia.org/spotlight/downloads) and [installation](http://dbpedia.org/spotlight/installation) instructions. DBpedia Spotlight is downloadable from its [project page on Sourceforge](http://sourceforge.net/projects/dbp-spotlight/). The latest Java/Scala source code is available from the project's [Subversion repository](https://sourceforge.net/scm/?type=svn&group_id=399595) and can be [browsed online](http://dbp-spotlight.svn.sourceforge.net/viewvc/dbp-spotlight/). The latest stable build is [0.5](http://dbp-spotlight.svn.sourceforge.net/viewvc/dbp-spotlight/tags/release-0.5/), but if you feel adventurous, you feel free to try [trunk](http://dbp-spotlight.svn.sourceforge.net/viewvc/dbp-spotlight/trunk). Since DBpedia Spotlight uses the entire Wikipedia in order to learn how to annotate DBpedia Resources, the entire dataset cannot be distributed alongside the code, and can be downloaded in varied sizes from the [download page](http://dbpedia.org/spotlight/downloads). A tiny dataset is included in the distribution for demonstration purposes only.
-
-### Quickstart
-
-Download DBpedia Spotlight jar:
-
-    wget http://sourceforge.net/projects/dbp-spotlight/files/DBpedia%20Spotlight/dbpedia-spotlight-0.5-jar-with-dependencies.jar/download --output-document=dbpedia-spotlight-0.5.jar
-
-Download a default configuration file:
-
-    wget http://dbp-spotlight.svn.sourceforge.net/viewvc/dbp-spotlight/tags/release-0.5/conf/server.properties.default --output-document=server.properties
-
-Download necessary data files:
-
-    # Download tiny spotter dictionary
-    wget http://dbp-spotlight.svn.sourceforge.net/viewvc/dbp-spotlight/tags/release-0.5/dist/src/deb/control/data/usr/share/dbpedia-spotlight/spotter.dict --output-document=spotter.dict
-    # Download tiny idnex
-    wget http://dbp-spotlight.svn.sourceforge.net/viewvc/dbp-spotlight/tags/release-0.5/dist/src/deb/control/data/usr/share/dbpedia-spotlight/index.tgz --output-document=index.tgz
-    tar zxvf index.tgz
-    # Download pos tagger model
-    wget http://dbp-spotlight.svn.sourceforge.net/viewvc/dbp-spotlight/tags/release-0.5/dist/src/deb/control/data/usr/share/dbpedia-spotlight/pos-en-general-brown.HiddenMarkovModel --output-document=pos-en-general-brown.HiddenMarkovModel
-    # Run the Server class in the jar
-    java -cp dbpedia-spotlight-0.5.jar org.dbpedia.spotlight.web.rest.Server server.properties
-
-The files you've downloaded above contain only a very small subset of the DBpedia resources. They are used to demonstrate DBpedia Spotlight in a lightweight environment. Please see our [downloads page](http://dbpedia.org/spotlight/downloads) for more information on other alternatives that are more useful in real world scenarios.
+If you are interested in running DBpedia Spotlight in your own server, or join our development effort, we please check our [download](http://dbpedia.org/spotlight/downloads) and [installation](Installation) instructions. DBpedia Spotlight is downloadable from its [project page on Sourceforge](http://sourceforge.net/projects/dbp-spotlight/). The latest Java/Scala source code is available from the project's [Subversion repository](https://sourceforge.net/scm/?type=svn&group_id=399595) and can be [browsed online](http://dbp-spotlight.svn.sourceforge.net/viewvc/dbp-spotlight/). The latest stable build is [0.5](http://dbp-spotlight.svn.sourceforge.net/viewvc/dbp-spotlight/tags/release-0.5/), but if you feel adventurous, you feel free to try [trunk](http://dbp-spotlight.svn.sourceforge.net/viewvc/dbp-spotlight/trunk). Since DBpedia Spotlight uses the entire Wikipedia in order to learn how to annotate DBpedia Resources, the entire dataset cannot be distributed alongside the code, and can be downloaded in varied sizes from the [download page](http://dbpedia.org/spotlight/downloads). A tiny dataset is included in the distribution for demonstration purposes only.
 
 ## Licenses
 
