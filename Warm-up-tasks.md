@@ -8,6 +8,9 @@ The best warm up task is to polish the user documentation. Read it up, ask quest
 ### Build from source
 Download the latest code, build and try to run the software. Add to the documentation any error messages that you may find, or any information that we may have forgotten to add. Try first to run the server with files offered for download, instead of running the indexing process from scratch, because that can take a while.
 
+### Learn Scala, Basic Functional and Solid OO Programming 
+You will quickly fall in love with the elegance of Scala's functional programming combined with object-oriented programming. We don't need to be the most idiomatic Scala programmers, but you'll quickly notice that [some patterns just stick with you](http://www.codecommit.com/blog/scala/defining-scala-design-idioms). You should invest at least an hour a day during the "community bonding period" to learn Scala. See, for example, the [Scala School](http://twitter.github.com/scala_school/) by the Twitter folks. We learned the language while building DBpedia Spotlight, so you can do it too.
+
 ## Would be cool to have
 
 Look for tasks in our [bugtracker](https://sourceforge.net/tracker/?group_id=399595&atid=1657035).
