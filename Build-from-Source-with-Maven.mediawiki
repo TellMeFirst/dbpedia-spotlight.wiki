@@ -1,10 +1,10 @@
 ===DBpedia Spotlight Installation===
 
 You can run [http://spotlight.dbpedia.org DBpedia Spotlight] from the comfort of your own machine in one or many of the following ways:
- * **Web Service** (no installation needed). We offer a WADL service descriptor, so with Eclipse or Netbeans you can automagically create a client to call our Web Service.
- * **JAR**. We offer a jar with all dependencies included. You can just download it and run from command line.
- * **Maven2**. Our build is mavenized, which means that you can use the scala plugin to run our classes from command line.
- * **Ubuntu**/Debian package. We are also starting to share our downloads as debian packages so that anybody can just install DBpedia Spotlight directly from apt-get, Synaptic or their favorite package manager.
+* **Web Service** (no installation needed). We offer a WADL service descriptor, so with Eclipse or Netbeans you can automagically create a client to call our Web Service.
+* **JAR**. We offer a jar with all dependencies included. You can just download it and run from command line.
+* **Maven2**. Our build is mavenized, which means that you can use the scala plugin to run our classes from command line.
+* **Ubuntu**/Debian package. We are also starting to share our downloads as debian packages so that anybody can just install DBpedia Spotlight directly from apt-get, Synaptic or their favorite package manager.
 
 We distribute a small amount of data along with source code, so that you can just download and test the tool immediately. However, if you would like to run a complete version of the service, you will need to download some larger datasets (spotter dictionary, spotter selectors, disambiguation index, dbpedia resource types, etc.)
 
