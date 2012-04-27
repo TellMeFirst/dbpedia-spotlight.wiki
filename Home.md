@@ -10,7 +10,7 @@ Take a look at our [Known Uses] (http://dbpedia.org/spotlight/knownuses) page fo
 ## Online Access
 You can try out DBpedia Spotlight through our Web Application or Web Service endpoints. The Web Application is a user interface that allows you to enter text in a form and generates an HTML annotated version of the text with links to DBpedia. The Web Service endpoints provide programmatic access to the demo, allowing you to retrieve data also in XML or JSON. Example calls are displayed below.
 * [Web Application](http://spotlight.dbpedia.org/demo/): we prepared a HTML+Javascript interface to show you how DBpedia Spotlight works: http://spotlight.dbpedia.org/demo/
-* [Web Service](Web-service): RESTful interface that takes text as input and returns annotated text as output.
+* [Web Service](Web service): RESTful interface that takes text as input and returns annotated text as output.
 
 ## Documentation
 
