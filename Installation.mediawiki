@@ -1,4 +1,4 @@
-=DBpedia Spotlight Installation=
+=Installation=
 
 You can run [http://spotlight.dbpedia.org DBpedia Spotlight] from the comfort of your own machine in one or many of the following ways:
 * '''Web Service''' (no installation needed). We offer a WADL service descriptor, so with Eclipse or Netbeans you can automagically create a client to call our Web Service.
