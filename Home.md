@@ -10,18 +10,19 @@ Take a look at our [Known Uses] (http://dbpedia.org/spotlight/knownuses) page fo
 ## Online Access
 You can try out DBpedia Spotlight through our Web Application or Web Service endpoints. The Web Application is a user interface that allows you to enter text in a form and generates an HTML annotated version of the text with links to DBpedia. The Web Service endpoints provide programmatic access to the demo, allowing you to retrieve data also in XML or JSON. Example calls are displayed below.
 * [Web Application](http://spotlight.dbpedia.org/demo/): we prepared a HTML+Javascript interface to show you how DBpedia Spotlight works: http://spotlight.dbpedia.org/demo/
-* [Web Service](Web service): RESTful interface that takes text as input and returns annotated text as output.
+* [Web Service](Web-service): RESTful interface that takes text as input and returns annotated text as output.
 
-## Documentation
+## Downloads and Installation
+
+If you are interested in running DBpedia Spotlight in your own server, or join our development effort, we please check our [download](http://dbpedia.org/spotlight/downloads) and [installation](Installation) instructions. DBpedia Spotlight is downloadable from its [project page on Sourceforge](http://sourceforge.net/projects/dbp-spotlight/). The latest Java/Scala source code is available from the project's [Subversion repository](https://sourceforge.net/scm/?type=svn&group_id=399595) and can be [browsed online](http://dbp-spotlight.svn.sourceforge.net/viewvc/dbp-spotlight/). The latest stable build is [0.5](http://dbp-spotlight.svn.sourceforge.net/viewvc/dbp-spotlight/tags/release-0.5/), but if you feel adventurous, you feel free to try [trunk](http://dbp-spotlight.svn.sourceforge.net/viewvc/dbp-spotlight/trunk). Since DBpedia Spotlight uses the entire Wikipedia in order to learn how to annotate DBpedia Resources, the entire dataset cannot be distributed alongside the code, and can be downloaded in varied sizes from the [download page](http://dbpedia.org/spotlight/downloads). A tiny dataset is included in the distribution for demonstration purposes only.
+
+## More Documentation
 
 We split the documentation according to the depth at which we give explanations. Please feel free to take a look at our:
   * [User's Manual](http://dbpedia.org/spotlight/usersmanual), if you are not interested in details of how things happen, but you would like to use the system in your website or software project.
   * [Technical Documentation](http://dbpedia.org/spotlight/technicaldocumentation), if you want to have an overview of technical details before you go into the source code.
   * [Source code](http://sourceforge.net/projects/dbp-spotlight/), if you really want to know every detail, our source code is open, free and loves to meet new people. ;)
 
-## Downloads and Installation
-
-If you are interested in running DBpedia Spotlight in your own server, or join our development effort, we please check our [download](http://dbpedia.org/spotlight/downloads) and [installation](Installation) instructions. DBpedia Spotlight is downloadable from its [project page on Sourceforge](http://sourceforge.net/projects/dbp-spotlight/). The latest Java/Scala source code is available from the project's [Subversion repository](https://sourceforge.net/scm/?type=svn&group_id=399595) and can be [browsed online](http://dbp-spotlight.svn.sourceforge.net/viewvc/dbp-spotlight/). The latest stable build is [0.5](http://dbp-spotlight.svn.sourceforge.net/viewvc/dbp-spotlight/tags/release-0.5/), but if you feel adventurous, you feel free to try [trunk](http://dbp-spotlight.svn.sourceforge.net/viewvc/dbp-spotlight/trunk). Since DBpedia Spotlight uses the entire Wikipedia in order to learn how to annotate DBpedia Resources, the entire dataset cannot be distributed alongside the code, and can be downloaded in varied sizes from the [download page](http://dbpedia.org/spotlight/downloads). A tiny dataset is included in the distribution for demonstration purposes only.
 
 ## Licenses
 
