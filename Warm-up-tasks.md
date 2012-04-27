@@ -16,6 +16,7 @@ You will quickly fall in love with the elegance of Scala's functional programmin
 Look for tasks in our [bugtracker](https://sourceforge.net/tracker/?group_id=399595&atid=1657035).
 
 As of April 2012, here are some ideas:
+* Design some "powered by dbpedia spotlight" logos. Size suggestions: 80x20 ([example](http://assets.okfn.org/images/ok_buttons/ok_80x15_blue.png)), 200x80, 140x56, 100x40, and 70x28 ([example](http://www.python.org/community/logos/))
 * Create/enhance step-by-step instructions to configure dev environment on [IntelliJ](https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Setting-up-IntelliJ-IDEA), Eclipse, or whatever is your favorite IDE.
 * Package Server to run from command line without parameters by taking [config file from jar](https://sourceforge.net/tracker/?func=detail&aid=3508751&group_id=399595&atid=1657035)
 * Create new data splitters for indexing: [Test/Train](https://sourceforge.net/tracker/?func=detail&aid=3520352&group_id=399595&atid=1657035), [By Type](https://sourceforge.net/tracker/?func=detail&aid=3520353&group_id=399595&atid=1657035), [By Category](https://sourceforge.net/tracker/?func=detail&aid=3520354&group_id=399595&atid=1657035).
