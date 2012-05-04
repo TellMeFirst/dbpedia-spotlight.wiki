@@ -113,7 +113,7 @@ Solution:
 problems with jersey dependencies:
 " This is due to the glassfish repository, which is hardcoded in the jerser-server-1.1.5.pom, returning a junk artifact (some HTML with a nginx message instead of a real pom).
 
-You can work around this by adding this to the "mirrors" section of your settings.xml:
+You can work around this by adding this to the "mirrors" section of your $HOME/.m2/settings.xml:
 
   <settings xmlns="http://maven.apache.org/SETTINGS/1.0.0"
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
