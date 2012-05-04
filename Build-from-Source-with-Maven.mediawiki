@@ -114,12 +114,23 @@ problems with jersey dependencies:
 " This is due to the glassfish repository, which is hardcoded in the jerser-server-1.1.5.pom, returning a junk artifact (some HTML with a nginx message instead of a real pom).
 
 You can work around this by adding this to the "mirrors" section of your settings.xml:
-    <mirror>
+
+  <settings xmlns="http://maven.apache.org/SETTINGS/1.0.0"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.0.0
+                      http://maven.apache.org/xsd/settings-1.0.0.xsd">
+    ...
+    <mirrors>
+      <mirror>
         <id>glassfish-mirror</id>
         <name>glassfish mirror</name>
         <url>http://maven.nuxeo.org/nexus/content/repositories/public-releases</url>
         <mirrorOf>glassfish-repository</mirrorOf>
-    </mirror>
+      </mirror>
+    </mirrors>
+    ...
+  </settings>
+
 and removing all "com.sun.jersey" artifacts from your local repository (rm -rf ~/.m2/repository/com/sun/jersey) " (http://answers.nuxeo.com/questions/2195/cant-build-nuxeo-source-nuxeo-webengine-jax-rs-jersey-server-error)
 
 ===== Cannot find parent =====
