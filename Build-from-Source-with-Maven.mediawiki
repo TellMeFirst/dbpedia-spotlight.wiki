@@ -4,6 +4,8 @@ Install pre-requisites:
 
   sudo apt-get install subversion maven2
 
+When we say Maven2, we really mean Maven2, not Maven3. It currently fails with anything but Maven2. We haven't had time to find the problem and fix. Your help is welcome.
+
 If you also want to run the demo in your server, install Apache
 
   sudo apt-get install apache2
@@ -16,7 +18,7 @@ Checkout the release you would like to use. We recommend using a stable release 
 
   svn co https://spotlight.svn.sourceforge.net/svnroot/dbp-spotlight/trunk dbpedia-spotlight-latest
 
-Edit the file ??dbpedia-spotlight-latest/pom.xml?? and leave only the modules core, rest and demo.
+Edit the file <code>dbpedia-spotlight-latest/pom.xml</code> and leave only the modules core, rest and demo.
 
 Run install through Maven
 
@@ -25,7 +27,7 @@ Run install through Maven
 
 This mvn install from the parent pom.xml is important because it runs install-file for some jars distributed alongside the source code.
 
-After installing the software, in order to run a Web service in your machine, also need the disambiguation index and the spotter lexicon, change the ??conf/server.properties?? file to point to those files, and run ??mvn scala:run '-DaddArgs=../conf/server.properties'?? from the rest directory. Get the necessary files. See http://spotlight.dbpedia.org/download/
+After installing the software, in order to run a Web service in your machine, also need the disambiguation index and the spotter lexicon, change the <code>conf/server.properties</code> file to point to those files, and run <code>mvn scala:run '-DaddArgs=../conf/server.properties'</code> from the rest directory. Get the necessary files. See http://spotlight.dbpedia.org/download/
 Depending on the files you choose (small, medium, large) you will need different RAM requirements. With the largest dictionary, you will need close to 16GB of RAM. This parameter can be configured within pom.xml inside the rest directory.
 
   mvn scala:run '-DaddArgs=../conf/server.properties'
@@ -38,9 +40,9 @@ Get DBpedia Extraction
   cd extraction_framework
   mvn install
 
-Edit the file ??dbpedia-spotlight-latest/pom.xml?? and leave only the modules core, index, rest and demo.
+Edit the file <code>dbpedia-spotlight-latest/pom.xml</code> and leave only the modules core, index, rest and demo.
 
-Run install through Maven
+Run install through Maven2
 
   cd dbpedia-spotlight-*
   mvn install
