@@ -12,14 +12,9 @@ Open Plugin Manager > Browse repositories > search for Scala > right-click on Sc
 
 ## Set up Maven
 Please install Maven2, as we haven't really tested with anything after that.
-You will need to set up M2_HOME, etc.
 
-On Ubuntu:
-```
-sudo apt-get install maven2
-export M2_HOME=/usr/share/maven2
-export MAVEN_HOME=/usr/share/maven2
-```
+You will need to set up M2_HOME as an environment variable in your `~/.bashrc` and/or `~/.profile`, or the path to your Maven home directory in IDEA under File > Settings > Maven > Maven home directory
+
 ## Checkout Code
 VCS > Checkout from version control > Git > git@github.com:dbpedia-spotlight/dbpedia-spotlight.git
 
