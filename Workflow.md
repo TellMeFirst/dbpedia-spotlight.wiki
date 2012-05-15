@@ -1,4 +1,3 @@
-
 Workflows for DBpedia Spotlight, taking into account two major stages: training/indexing time (building the service) and execution time (running the service online). It includes a vague description of how things work now, and some roadmapping for GSoC2012.
 
 ## Training Time (aka Indexing Time)
@@ -23,7 +22,7 @@ Current flow as of v0.5
 * Computing Statistics, and... 
 * ...Storage: both in one go with Lucene, based on IndexMergedOccurrences. Statistics TF(t,uri), DF(t,uri). Batch only.
 * Training Spotter: use trained OpenNLP components, create a dictionary for lexicon-based spotters (LingPipe, etc.)
-* Training Disambiguator: no training (unsupervised, based on Lucene)
+* Training Disambiguator: no training (ranking approach, based on Lucene)
 * Training Linker: currently based on thresholding (discarding low-scored disambiguations) trained together with EvalDisambiguationOnly. To be separated soon for 0.6.
 
 New flow for GSoC 2012:
