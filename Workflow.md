@@ -36,7 +36,7 @@ New flow for GSoC 2012:
  * co-occurrences of entities: map-reduce via Pig/Hadoop (Hector)
 * Storage: HSQL (Jo), Other?
 * Training Spotter: (Pablo to train new spotter based on stats computed here)
-* Training Disambiguator: find best weights for mixing probabilities computed above
+* Training Disambiguator: train disambiguators based on probabilities computed above (Pablo and Jo)
 * Training Linker: find good decision functions
 
 ## Execution Time
@@ -51,7 +51,7 @@ New flow for GSoC 2012:
 
 Dirk works on topic classification
 - setup: 
- - flattens wikipedia hierarchy to top 20-30 categories (supercats) (warm up)
+ - flattens Wikipedia hierarchy to top 20-30 categories (supercats) (warm up)
  - associates every DBpedia URI to each of the supercats (warm up)
  - extracts one TSV file (or one lucene index) per supercat (warm up)
  - topic classifier training based on latent topics and labelling based on categories
