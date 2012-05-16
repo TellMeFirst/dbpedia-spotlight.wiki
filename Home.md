@@ -10,7 +10,7 @@ If you are a **user**, you may want to check:
 
 If you are a **developer**:
 * See some tips on how to [Join the Community](Joining-the-Community)
-* How to set up your dev environment with [IntelliJ](Setting-up-IntelliJ-IDEA) or [Eclipse](Setting-up-eclipse)
+* How to set up your dev environment with [IntelliJ](wiki/Setting-up-IntelliJ-IDEA) or [Eclipse](wiki/Setting-up-eclipse)
 * More [[Installation]] instructions.
 
 If you are a **researcher**:
