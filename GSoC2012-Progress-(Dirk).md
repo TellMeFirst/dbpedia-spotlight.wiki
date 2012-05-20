@@ -1,5 +1,8 @@
+# GSoC 2012 Progress Report
 
-# Apr 24 – May 20, 2012
+## Progress
+
+### Apr 24 – May 20, 2012
 - branching/forking main repository, setup ide, learning scala
 - scripts for:
   - converting tsv files (category, text) to vowpal input format
@@ -10,4 +13,4 @@
 - extracting occs from wikipedia dump
 - getting to know and coordinate with other GSoC students
 
-# May 21, 2012
+### May 21, 2012
