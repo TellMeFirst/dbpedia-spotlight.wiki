@@ -1,0 +1,12 @@
+# Apr 24 – May 20, 2012
+- branching/forking main repository, setup ide, learning scala
+- scripts for:
+  - converting tsv files (category, text) to vowpal input format
+  - converting text to vectors (stopwords, stemming, no numbers etc)
+  - converting vowpal prediction files to .arff files
+- tests on 20 newsgroup dataset with online lda (vowpal wabbit), mlda and slda
+- flattening of wikipedia hierarchy
+- extracting occs from wikipedia dump
+- getting to know and coordinate with other GSoC students
+
+# May 21, 2012
