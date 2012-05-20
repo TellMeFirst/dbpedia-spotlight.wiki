@@ -34,3 +34,15 @@ Download necessary data files:
 </pre>
 
 The files you've downloaded above contain only a very small subset of the DBpedia resources. They are used to demonstrate DBpedia Spotlight in a lightweight environment. Please see our [downloads page](http://dbpedia.org/spotlight/downloads) for more information on other alternatives that are more useful in real world scenarios.
+
+In order to test your new installation, run:
+<pre>
+curl http://localhost:2222/rest/annotate \
+  --data-urlencode "text=President Obama called Wednesday on Congress to extend a tax break
+  for students included in last year's economic stimulus package, arguing
+  that the policy provides more generous assistance." \
+  --data "confidence=0.2" \
+  --data "support=20"
+</pre>
+
+Now you can study more about how to call your newly installed [Web Service](Web-service), which parameters are accepted, etc. [here](Web-service).
