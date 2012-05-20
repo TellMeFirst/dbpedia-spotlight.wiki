@@ -1,3 +1,4 @@
+
 # Apr 24 – May 20, 2012
 - branching/forking main repository, setup ide, learning scala
 - scripts for:
