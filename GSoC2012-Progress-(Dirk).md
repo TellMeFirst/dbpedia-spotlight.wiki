@@ -14,3 +14,4 @@
 - getting to know and coordinate with other GSoC students
 
 ### May 21, 2012
+- sorting of occs, categories_articles (after articles) 
