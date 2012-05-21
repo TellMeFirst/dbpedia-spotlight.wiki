@@ -49,7 +49,7 @@ Prof. Dr. [Chris Bizer](http://www.wiwiss.fu-berlin.de/en/institute/pwo/bizer/te
 #### Google Summer of Code
 
 **Students**
-[Chris Hokamp](http://dataflood.wordpress.com/) (University of North Texas)
+* [Chris Hokamp](http://dataflood.wordpress.com/) (University of North Texas)
 
 **Mentors**
 
