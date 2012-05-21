@@ -15,3 +15,4 @@
 
 ### May 21, 2012
 - sorting of occs, categories_articles (after articles) 
+- decision: training classifier on paragraphs and assigned topic should not come from article of the paragraph, but on the occurence's paragraph of the 
