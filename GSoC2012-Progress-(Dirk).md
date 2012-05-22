@@ -28,7 +28,7 @@
 
 ### Corpus generation
 
-____old part___
+**old part:**
 
 - ExtractCandidateMap   
   - Args= $INDEX_CONFIG_FILE
@@ -36,7 +36,7 @@ ____old part___
   - Args= $INDEX_CONFIG_FILE | output/occs.tsv
 - sort -t $'\t' -k2,2 -k1,1 output/occs.tsv > output/occs.uriSorted.tsv
 
-____new part___
+**new part:**
 
 - FlattenWikipediaHierarchy
   - Args= articles_categories.nt | outputDir [ | List of topcats (default: Wikipedia main topics)
