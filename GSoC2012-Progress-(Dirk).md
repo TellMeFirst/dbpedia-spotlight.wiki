@@ -39,7 +39,7 @@
 **new part:**
 
 - FlattenWikipediaHierarchy
-  - Args= articles_categories.nt | outputDir [ | List of topcats (default: Wikipedia main topics)
+  - Args= articles_categories.nt | outputDir  [ | List of topcats (default: Wikipedia main topics) ]
 - SplitOccsByCategories
   - Args= path to flattened hierarchy directory, path to sorted articles_categories file, path to sorted occs file, path to output directory
 - GenerateWikiTopicCorpus
