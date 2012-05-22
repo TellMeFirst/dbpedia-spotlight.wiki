@@ -1,5 +1,8 @@
 # GSoC 2012 Progress Report
 
+## Repository
+[Repository](https://github.com/D9891/dbpedia-spotlight)
+
 ## Progress
 
 ### Apr 24 – May 20, 2012
@@ -17,3 +20,6 @@
 - sorting of occs, categories_articles (after articles) 
 - **decision:** training classifier on paragraphs and assigned topic should not come from article of the paragraph, but on the occurence's paragraph of the 
 - split occs.tsv by top categories
+
+### May 22, 2012
+- extracting corpus from splittet occs files
