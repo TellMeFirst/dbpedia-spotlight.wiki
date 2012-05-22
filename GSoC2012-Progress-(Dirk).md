@@ -44,3 +44,4 @@
   - Args= path to flattened hierarchy directory, path to sorted articles_categories file, path to sorted occs file, path to output directory
 - GenerateWikiTopicCorpus
   - Args= path to splitted occs, path to sorted articles_categories file, path to skos_categories, number of examples per category, output file
+- shuf corpus.tsv > shuffled_corpus.tsv
