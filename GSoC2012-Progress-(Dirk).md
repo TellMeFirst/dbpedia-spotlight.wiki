@@ -37,6 +37,7 @@
 - sort -t $'\t' -k2,2 -k1,1 output/occs.tsv > output/occs.uriSorted.tsv
 
 **new part:**
+(for the time being, classes can be found at org.dbpedia.spotlight.topic.wikipedia )
 
 - FlattenWikipediaHierarchy
   - Args= articles_categories.nt | outputDir  [ | List of topcats (default: Wikipedia main topics) ]
