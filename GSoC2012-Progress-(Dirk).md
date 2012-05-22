@@ -28,16 +28,21 @@
 
 ### Corpus generation
 
--------------------old part---------------------------
-1. ExtractCandidateMap   
+`
+___________________old part_______________________
+
+- ExtractCandidateMap   
   - Args= $INDEX_CONFIG_FILE
-2. ExtractOccsFromWikipedia
+- ExtractOccsFromWikipedia
   - Args= $INDEX_CONFIG_FILE | output/occs.tsv
-3. sort -t $'\t' -k2,2 -k1,1 output/occs.tsv > output/occs.uriSorted.tsv
--------------------new part---------------------------
-4. FlattenWikipediaHierarchy
+- sort -t $'\t' -k2,2 -k1,1 output/occs.tsv > output/occs.uriSorted.tsv
+
+___________________new part_______________________
+
+- FlattenWikipediaHierarchy
   - Args= articles_categories.nt | outputDir [ | List of topcats (default: Wikipedia main topics)
-5. SplitOccsByCategories
+- SplitOccsByCategories
   - Args= path to flattened hierarchy directory, path to sorted articles_categories file, path to sorted occs file, path to output directory
-6. GenerateWikiTopicCorpus
+- GenerateWikiTopicCorpus
   - Args= path to splitted occs, path to sorted articles_categories file, path to skos_categories, number of examples per category, output file
+`
