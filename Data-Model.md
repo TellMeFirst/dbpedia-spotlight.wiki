@@ -18,4 +18,4 @@ Other desired features:
 * **Topic**: a topic is a broad categorization of knowledge into areas of interest. For example, text can belong to Business, Politics, Sports or Arts topics.
 
 ## Draft Diagram
-![Draft Data Model](https://github.com/dbpedia-spotlight/main/raw/master/docs/DatabaseSchema.png)
+![Draft Data Model](https://github.com/dbpedia-spotlight/dbpedia-spotlight/raw/master/docs/DatabaseSchema.png)
