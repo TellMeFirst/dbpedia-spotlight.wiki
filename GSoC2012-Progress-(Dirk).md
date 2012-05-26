@@ -24,6 +24,9 @@
 ### May 22, 2012
 - extracting corpus from splittet occs files
 
+### May 24, 2012
+- transforming corpus to vowpal input with vocabulary cut and wordcount transformations
+
 ## Workflow
 
 ### Corpus generation
@@ -46,3 +49,5 @@
 - GenerateWikiTopicCorpus
   - Args= path to splitted occs, path to sorted articles_categories file, path to skos_categories, number of examples per category, output file
 - shuf corpus.tsv > shuffled_corpus.tsv
+- TextToVowpalInput
+  - Args= -i input-file/directory, -o outputdir, -d dictionary file, -c categoryinfo file, -a if tagged (with topic: "topic23\tthis is example blablabla...), -s if testset, -t if data should be transformed
