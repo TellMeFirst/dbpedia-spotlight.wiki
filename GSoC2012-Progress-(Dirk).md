@@ -27,6 +27,12 @@
 ### May 24, 2012
 - transforming corpus to vowpal input with vocabulary cut and wordcount transformations
 
+### May 26, 2012
+- training of lda model and testing weka's classifier's: no classification possible
+- possible explanations:
+  - corpus is no good for topicla classification enough -- proof through applying classifier to bag-of-words will show -- solution: new corpus, possibly derived from clusters over the wikipedia
+  - lda doesn't work for wikipedia (I doubt that...) -- proof would be the same, if other classifiers would do better
+
 ## Workflow
 
 ### Corpus generation
