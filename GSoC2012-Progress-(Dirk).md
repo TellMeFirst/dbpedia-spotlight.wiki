@@ -33,7 +33,7 @@
   - corpus is no good for topical classification -- proof through applying classifier to bag-of-words will show -- solution: new corpus, possibly derived from clusters over the wikipedia
   - lda doesn't work for wikipedia -- proof would be the same, if other classifiers would do better
 
-### May 26, 2012
+### May 28, 2012
 - tests on wikipedia corpus with naive bayes (incremental) and MaxEnt went well => applying plain lda does not give expected results; generated wikipedia corpus can be used for training topical classifiers
 - in the next few days different incremental classifiers should be evaluated and the best should be chosen
 - naive bayes (following the paper from [1]) seems like a good candidate (performance similar to MaxEnt) 
