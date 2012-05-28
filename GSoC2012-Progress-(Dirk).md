@@ -11,7 +11,7 @@
   - converting tsv files (category, text) to vowpal input format
   - converting text to vectors (stopwords, stemming, no numbers etc)
   - converting vowpal prediction files to .arff files
-- tests on 20 newsgroup dataset with online lda (vowpal wabbit), mlda and slda
+- tests on 20 newsgroup dataset with online lda (vowpal wabbit), mlda and slda with reasonable performance
 - flattening of wikipedia hierarchy
 - extracting occs from wikipedia dump
 - getting to know and coordinate with other GSoC students
@@ -31,7 +31,14 @@
 - training of lda model and testing weka's classifier's: no classification possible
 - possible explanations:
   - corpus is no good for topicla classification enough -- proof through applying classifier to bag-of-words will show -- solution: new corpus, possibly derived from clusters over the wikipedia
-  - lda doesn't work for wikipedia (I doubt that...) -- proof would be the same, if other classifiers would do better
+  - lda doesn't work for wikipedia -- proof would be the same, if other classifiers would do better
+
+### May 26, 2012
+- tests on wikipedia corpus with naive bayes (incremental) and MaxEnt went well => applying plain lda does not give expected results; generated wikipedia corpus can be used for training topical classifiers
+- in the next few days different incremental classifiers should be evaluated and the best should be chosen
+- naive bayes (following the paper from [1]) seems like a good candidate (performance similar to MaxEnt) 
+
+[1] [http://people.csail.mit.edu/jrennie/papers/icml03-nb.pdf](http://people.csail.mit.edu/jrennie/papers/icml03-nb.pdf)
 
 ## Workflow
 
