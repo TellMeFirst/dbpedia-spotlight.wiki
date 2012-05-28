@@ -2,7 +2,8 @@
 
 ## Progress
 
-[...]
+### May 21 - May 27, 2012
+- looked into databases (mostly NOSQL, embedded), see [Database comparison (Google Doc, not entirely complete atm)](https://docs.google.com/spreadsheet/ccc?key=0AkweEctvzXzWdHU4bFdWTERqX3gtNmEtNmp3NlRuMmc); current front-runner is Apache Cassandra, however BerkeleyDB makes a very good impression (unfortunately it has a Apache v2 incompatible license)
 
 ## Original plan
 
