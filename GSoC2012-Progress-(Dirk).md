@@ -40,6 +40,13 @@
 
 [1] [http://people.csail.mit.edu/jrennie/papers/icml03-nb.pdf](http://people.csail.mit.edu/jrennie/papers/icml03-nb.pdf)
 
+### May 29, 2012
+
+First results:
+| Left align | Right align |
+|------------|-------------|
+| hallo      | hallo       |
+
 ## Workflow
 
 ### Corpus generation
