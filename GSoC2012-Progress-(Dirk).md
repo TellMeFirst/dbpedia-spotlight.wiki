@@ -45,12 +45,14 @@
 First results:
 
 20Newsgroup, on testset:
+
 | Algorithm                   | Examples in corpus per category  | Accuracy  |
 | --------------------------- | -------------------------------- | ------: |
 |  Naive Bayes (incremental)  |  10k                             |   80%   |
 |  MaxEnt (OpenNLP)           |  10k  |  78%   |
 
 Wikipedia, on testset:
+
 | Algorithm                   | Examples in corpus per category  | Accuracy  |
 | --------------------------- | -------------------------------- | ------: |
 |  Naive Bayes (incremental)  |  10k                             |   62%   |
