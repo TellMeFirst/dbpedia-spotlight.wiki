@@ -43,9 +43,6 @@
 ### May 29, 2012
 
 First results:
-| Left align | Right align |
-|------------|-------------|
-| hallo      | hallo       |
 
 ## Workflow
 
