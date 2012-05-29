@@ -44,6 +44,11 @@
 
 First results:
 
+| Algorithm                   | Examples in corpus per category  | Accuracy  |
+| --------------------------- | -------------------------------- | ------: |
+|  Naive Bayes (incremental)  |  10k                             |   62%   |
+|  MaxEnt (OpenNLP)           |  10k  |  64%   |
+
 ## Workflow
 
 ### Corpus generation
