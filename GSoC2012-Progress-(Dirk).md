@@ -58,6 +58,10 @@ Wikipedia, on testset:
 |  Naive Bayes (incremental)  |  10k                             |   62%   |
 |  MaxEnt (OpenNLP)           |  10k  |  64%   |
 
+- Progression: use of naive bayes, because it is really fast, robust and incremental
+- Future work: implement HSLDA, but for now bayes is fine
+
+
 ## Workflow
 
 ### Corpus generation
