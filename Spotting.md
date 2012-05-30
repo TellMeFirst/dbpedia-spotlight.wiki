@@ -14,7 +14,8 @@ http://spotlight.dbpedia.org/lrec2012/spot?text=Brazilian%20oil%20giant%20Petrob
 Example with cURL:
 
 ```
-curl -H "Accept: text/xml"
+curl -H "Accept: text/xml" http://spotlight.dbpedia.org/lrec2012/spot \
+--data-urlencode "text=Brazilian oil giant Petrobras and U.S. oilfield service company Halliburton have signed a technological cooperation agreement, Petrobras announced Monday. The two companies agreed on three projects: studies on contamination of fluids in oil wells, laboratory simulation of well production, and research on solidification of salt and carbon dioxide formations, said Petrobras. Twelve other projects are still under negotiation."
 ```
 
 Example output:
