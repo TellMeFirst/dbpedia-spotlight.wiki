@@ -1,0 +1,63 @@
+
+We call **Spotting** or **Phrase Recognition** the task of selecting, from some textual document given as input, phrases that should be annotated by the system. 
+
+## Summary
+
+Endpoint:
+* http://spotlight.dbpedia.org/rest/spot
+
+Example GET URL:
+
+http://spotlight.dbpedia.org/lrec2012/spot?text=Brazilian%20oil%20giant%20Petrobras%20and%20U.S.%20oilfield%20service%20company%20Halliburton%20have%20signed%20a%20technological%20cooperation%20agreement,%20Petrobras%20announced%20Monday.%20The%20two%20companies%20agreed%20on%20three%20projects:%20studies%20on%20contamination%20of%20fluids%20in%20oil%20wells,%20laboratory%20simulation%20of%20well%20production,%20and%20research%20on%20solidification%20of%20salt%20and%20carbon%20dioxide%20formations,%20said%20Petrobras.%20Twelve%20other%20projects%20are%20still%20under%20negotiation.
+
+Example with cURL:
+
+```
+curl -H "Accept: text/xml"
+```
+
+Example output:
+```
+<annotation text="Brazilian oil giant Petrobras and U.S. oilfield service company Halliburton have signed a technological cooperation agreement, Petrobras announced Monday. The two companies agreed on three projects: studies on contamination of fluids in oil wells, laboratory simulation of well production, and research on solidification of salt and carbon dioxide formations, said Petrobras. Twelve other projects are still under negotiation.">
+<surfaceForm name="oil" offset="10"/>
+<surfaceForm name="company" offset="56"/>
+<surfaceForm name="Halliburton" offset="64"/>
+<surfaceForm name="oil" offset="237"/>
+<surfaceForm name="other" offset="383"/>
+</annotation>
+```
+
+## Parameters
+
+Supported spotters:
+* Default,
+* LingPipeSpotter,
+* AtLeastOneNounSelector,
+* CoOccurrenceBasedSelector,
+* NESpotter,
+* WikiMarkupSpotter
+* KeyphraseSpotter
+
+See: [org.dbpedia.spotlight.model.SpotterConfiguration.SpotterPolicy](https://github.com/dbpedia-spotlight/dbpedia-spotlight/blob/master/core/src/main/java/org/dbpedia/spotlight/model/SpotterConfiguration.java)
+
+Output types:
+* text/xml
+* application/json
+
+## Citation
+
+```bibtex
+@InProceedings{MENDES12.545,
+  author = {Pablo N. Mendes and Joachim Daiber and Rohana Rajapakse and Felix Sasaki and Christian Bizer},
+  title = {Evaluating the Impact of Phrase Recognition on Concept Tagging},
+  booktitle = {Proceedings of the Eight International Conference on Language Resources and Evaluation (LREC'12)},
+  year = {2012},
+  month = {may},
+  date = {23-25},
+  address = {Istanbul, Turkey},
+  editor = {Nicoletta Calzolari (Conference Chair) and Khalid Choukri and Thierry Declerck and Mehmet Uğur Doğan and Bente Maegaard and Joseph Mariani and Jan Odijk and Stelios Piperidis},
+  publisher = {European Language Resources Association (ELRA)},
+  isbn = {978-2-9517408-7-7},
+  language = {english}
+ }
+```
