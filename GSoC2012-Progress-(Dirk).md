@@ -52,6 +52,7 @@
 |  MaxEnt (OpenNLP)           |  10k  |  78%   |
 
 Wikipedia, on testset:
+Note that direct classification is not a good measure here, because occurences of different topics can be in the same paragraph or text.
 
 | Algorithm                   | Examples in corpus per category  | Accuracy  |
 | --------------------------- | -------------------------------- | ------: |
@@ -72,6 +73,12 @@ Wikipedia, on testset:
 ### May 31, 2012
 - adaptions on indexing part to allow multiple categories under one topic (note: workflow changed slightly)
 - indexing of new chosen topics (see May 30)
+
+Results on new corpus from portals:
+
+| Algorithm                   | Examples in corpus per category  | Accuracy  |
+| --------------------------- | -------------------------------- | ------: |
+|  Naive Bayes (incremental)  |  100k                             |   57%   |
 
 ## Workflow
 
