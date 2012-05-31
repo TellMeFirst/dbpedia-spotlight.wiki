@@ -88,14 +88,14 @@ Wikipedia, on testset:
 **new part:**
 (for the time being, classes can be found at org.dbpedia.spotlight.topic.wikipedia )
 
-- FlattenWikipediaHierarchy
+- [FlattenWikipediaHierarchy](https://github.com/D9891/dbpedia-spotlight/blob/master/index/src/main/scala/org/dbpedia/spotlight/topic/wikipedia/FlattenWikipediaHierarchy.scala)
   - Args= articles_categories.nt | outputDir  | maximal depth [ | categories file path ]
   - categories file structure: each line: "topiclabel=category1,category2..." (eg "culture_arts=Culture,Arts")
   - maximal depth is the maximal distance allowed from a top category to its subcategory, everything that does not belong to one of the top categories (given by the topics' categories) within this max depth belongs to a new topic others   
-- SplitOccsByCategories
+- [SplitOccsByCategories](https://github.com/D9891/dbpedia-spotlight/blob/master/index/src/main/scala/org/dbpedia/spotlight/topic/wikipedia/SplitOccsByCategories.scala)
   - Args= path to flattened hierarchy directory | path to sorted articles_categories file | path to sorted occs file | path to output directory
-- GenerateWikiTopicCorpus
+- [GenerateWikiTopicCorpus] (https://github.com/D9891/dbpedia-spotlight/blob/master/index/src/main/scala/org/dbpedia/spotlight/topic/wikipedia/GenerateWikiTopicCorpus.scala)
   - Args= path to splitted occs | path to sorted articles_categories file | path to skos_categories | path to flattened hierarchy dir | number of examples per category | output file
 - shuf corpus.tsv > shuffled_corpus.tsv
-- TextCorpusToInputCorpus
+- [TextCorpusToInputCorpus] (https://github.com/D9891/dbpedia-spotlight/blob/master/index/src/main/scala/org/dbpedia/spotlight/topic/convert/TextCorpusToInputCorpus.scala)
   - Args= -i input-file/directory, -o outputdir, -d dictionary file, -c categoryinfo file, -a if tagged (with topic: "topic23\tthis is example blablabla...), -s if testset, -t if data should be transformed, -ct type of corpus ('arff' or default:'vowpal')
