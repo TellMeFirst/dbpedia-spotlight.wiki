@@ -63,6 +63,13 @@ Wikipedia, on testset:
 - Progression: use of naive bayes, because it is really fast, robust and incremental
 - Future work: implement HSLDA, but for now bayes is fine
 
+### May 30, 2012
+- implementation of simple rest service
+- **decision**: better try content oriented wikipedia portals as topics for classification (see: [wikiportals](http://en.wikipedia.org/wiki/Portal:Contents/Categories)) except of general_references and people
+
+### May 31, 2012
+- adaptions on indexing part to allow multiple categories under one topic (note: workflow changed slightly)
+- indexing of new chosen topics (see May 30)
 
 ## Workflow
 
@@ -80,11 +87,13 @@ Wikipedia, on testset:
 (for the time being, classes can be found at org.dbpedia.spotlight.topic.wikipedia )
 
 - FlattenWikipediaHierarchy
-  - Args= articles_categories.nt | outputDir  [ | List of topcats (default: Wikipedia main topics) ]
+  - Args= articles_categories.nt | outputDir  | maximal depth [ | categories file path ]
+  - categories file structure: each line: "topiclabel=category1,category2..." (eg "culture_arts=Culture,Arts")
+  - maximal depth is the maximal distance allowed from a top category to its subcategory, everything that does not belong to one of the top categories (given by the topics' categories) within this max depth belongs to a new topic others   
 - SplitOccsByCategories
-  - Args= path to flattened hierarchy directory, path to sorted articles_categories file, path to sorted occs file, path to output directory
+  - Args= path to flattened hierarchy directory | path to sorted articles_categories file | path to sorted occs file | path to output directory
 - GenerateWikiTopicCorpus
-  - Args= path to splitted occs, path to sorted articles_categories file, path to skos_categories, number of examples per category, output file
+  - Args= path to splitted occs | path to sorted articles_categories file | path to skos_categories | path to flattened hierarchy dir | number of examples per category | output file
 - shuf corpus.tsv > shuffled_corpus.tsv
-- TextToVowpalInput
-  - Args= -i input-file/directory, -o outputdir, -d dictionary file, -c categoryinfo file, -a if tagged (with topic: "topic23\tthis is example blablabla...), -s if testset, -t if data should be transformed
+- TextCorpusToInputCorpus
+  - Args= -i input-file/directory, -o outputdir, -d dictionary file, -c categoryinfo file, -a if tagged (with topic: "topic23\tthis is example blablabla...), -s if testset, -t if data should be transformed, -ct type of corpus ('arff' or default:'vowpal')
