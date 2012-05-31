@@ -51,7 +51,7 @@
 |  Naive Bayes (incremental)  |  10k                             |   80%   |
 |  MaxEnt (OpenNLP)           |  10k  |  78%   |
 
-Wikipedia, on testset:
+Wikipedia, on testset:  
 Note that direct classification is not a good measure here, because occurences of different topics can be in the same paragraph or text.
 
 | Algorithm                   | Examples in corpus per category  | Accuracy  |
