@@ -19,3 +19,10 @@ Other desired features:
 
 ## Draft Diagram
 ![Draft Data Model](https://github.com/dbpedia-spotlight/dbpedia-spotlight/raw/master/docs/DatabaseSchema.png)
+
+## Implementation issues
+
+The context table is our largest bottleneck, as it is very large. We should study efficient approaches to implement it, e.g.:
+- join table approach: (res_id,token_id,count)
+- hash approach: hash(res_id+token_id) -> count
+- postings list approach: res_id -> (token_id: count, token_id: count, ...)
