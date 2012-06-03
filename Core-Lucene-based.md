@@ -1,3 +1,5 @@
+This page describes the Lucene-based version of the DBpedia Spotlight core.
+
 There are three "sort of" indices:
 
 1- *spotter dictionary* "index": holds a collection of name variations that we will "mark" in text when we see them. In practice this is implemented, for example, as a prefix tree. We have also a few other implementations. See our [Spotter Evaluations from late 2011](http://www.wiwiss.fu-berlin.de/en/institute/pwo/bizer/research/publications/Mendes-Daiber-Rajapakse-Sasaki-Bizer-DBpediaSpotlight-LREC2012.pdf)
