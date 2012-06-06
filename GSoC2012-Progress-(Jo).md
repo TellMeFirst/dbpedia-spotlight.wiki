@@ -11,6 +11,10 @@
 - initial testing and implementation of JDBM
 My DB fork: https://github.com/jodaiber/dbpedia-spotlight-db
 
+### Jun 6
+- implemented Pablo's indexing interfaces for JDBM and started with in-memory indexing
+- began writing Sources for indexing from TSV
+
 
 ## Original plan
 
