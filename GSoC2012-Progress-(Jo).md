@@ -15,6 +15,12 @@ My DB fork: https://github.com/jodaiber/dbpedia-spotlight-db
 - implemented Pablo's indexing interfaces for JDBM and started with in-memory indexing
 - began writing Sources for indexing from TSV
 
+### Jun 7
+
+- started MemoryResourceStore, MemoryTokenStore, extended ResourceStore interface to be able to query by URL, extended MemoryStoreIndexer
+- added DBpediaResourceSource
+
+
 
 ## Original plan
 
