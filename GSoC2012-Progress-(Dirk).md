@@ -80,9 +80,14 @@ Results on new corpus from portals:
 | --------------------------- | -------------------------------- | ------: |
 |  Naive Bayes (incremental)  |  100k                             |   57%   |
 
+### June 5-8, 2012
+- FileOccurenceCategorySource class for iterating over extracted occs and their set of categories
+- new TextToWordVector implementation, using lucene
+- corpus extraction of wordvectors for each dbpedia category (details see below in workflow part, top category selection)
+
 ## Workflow
 
-### Corpus generation
+### Corpus Generation
 
 **old part:**
 
@@ -92,7 +97,16 @@ Results on new corpus from portals:
   - Args= $INDEX_CONFIG_FILE | output/occs.tsv
 - sort -t $'\t' -k2,2 -k1,1 output/occs.tsv > output/occs.uriSorted.tsv
 
-**new part:**
+#### Topic Selection
+
+- [WriteCategoryCorpus](https://github.com/D9891/dbpedia-spotlight/blob/master/index/src/main/scala/org/dbpedia/spotlight/topic/wikipedia/WriteCategoryCorpus.scala) -- write temporary vector file
+  - Args = "extract" | path to sorted articles_categories.nt | path to sorted occs | output path of temporary wordvectors | offset
+  - there was a problem between the 29.200.000-th and 29.700.000-th occ -- solution extract until 29.200.000 occs then extract from (offset=) 29.700.000 th occ
+- sort temporary vectors by first column
+- WriteCategoryCorpus -- merge temporary vectors to arff file
+  - Args = "merge" | path to sorted temporary vectors | output path
+
+#### Topic Corpus Generation 
 (for the time being, classes can be found at org.dbpedia.spotlight.topic.wikipedia )
 
 - [FlattenWikipediaHierarchy](https://github.com/D9891/dbpedia-spotlight/blob/master/index/src/main/scala/org/dbpedia/spotlight/topic/wikipedia/FlattenWikipediaHierarchy.scala)
