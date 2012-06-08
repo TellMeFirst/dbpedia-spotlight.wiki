@@ -98,6 +98,7 @@ Results on new corpus from portals:
 - sort -t $'\t' -k2,2 -k1,1 output/occs.tsv > output/occs.uriSorted.tsv
 
 #### Topic Selection
+Either handpicked or from clustering. This part explains creation of category (word vector) corpus for clustering.
 
 - [WriteCategoryCorpus](https://github.com/D9891/dbpedia-spotlight/blob/master/index/src/main/scala/org/dbpedia/spotlight/topic/wikipedia/WriteCategoryCorpus.scala) -- write temporary vector file
   - Args = "extract" | path to sorted articles_categories.nt | path to sorted occs | output path of temporary wordvectors | offset
