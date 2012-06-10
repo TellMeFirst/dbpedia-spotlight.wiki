@@ -27,13 +27,13 @@ My DB fork: https://github.com/jodaiber/dbpedia-spotlight-db
 - efficient (de-)serialization with [Kryo](http://code.google.com/p/kryo/)
 - Some statistics on the in-Memory versions on my MacBook (8GB RAM):
 
-  Used Heap space with all 3 stores in memory ~1.6GB
+  Used Heap space with all 3 stores in memory ~1.6-1.7GB
 
-    | Store                                   | Startup         | Disk space (not compressed)  |
-    | --------------------------------------- | --------------- | ------------:
-    |  MemorySurfaceFormStore (thresh10-TRD)  | 9587 ms          | 139MB
-    |  MemoryResourceStore (DBpedia, Freebase, Schema types)    | 18006 ms            | 165MB
-    |  MemoryCandidateMapStore (no threshold)  | 5831 ms         | 123MB
+    | Store                                   | Startup         | Disk space (not compressed)  | Memory usage (no GC)
+    | --------------------------------------- | --------------- | ------------ | -----------:
+    |  MemorySurfaceFormStore (thresh10-TRD)  | 9587ms          | 139MB | 782MB
+    |  MemoryResourceStore (DBpedia, Freebase, Schema types)    | 18006ms | 165MB | 508MB
+    |  MemoryCandidateMapStore (no threshold)  | 5831ms         | 123MB | 427MB
 
 
 ## Original plan
