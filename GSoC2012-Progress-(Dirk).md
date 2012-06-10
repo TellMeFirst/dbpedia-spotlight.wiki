@@ -2,7 +2,7 @@
 
 ## Repository
 [Repository](https://github.com/D9891/dbpedia-spotlight)
-
+[Proposal](https://docs.google.com/document/d/1eERDyZUcDjaWKPx1w_sJPXS1cN2q9kgW54dmyJ2tMa0/edit)
 ## Progress
 
 ### Apr 24 – May 20, 2012
