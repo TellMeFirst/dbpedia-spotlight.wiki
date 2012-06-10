@@ -20,7 +20,15 @@ My DB fork: https://github.com/jodaiber/dbpedia-spotlight-db
 - started MemoryResourceStore, MemoryTokenStore, extended ResourceStore interface to be able to query by URL, extended MemoryStoreIndexer
 - added DBpediaResourceSource
 
-
+### Jun 8 - Jun 10
+- finished working versions of FileSources and Storage (in-memory and disk-based) for SurfaceForm, DBpediaResource, Candidate Map
+- created OntologyTypeStore (part of ResourceStore)
+- started ContextStore
+- Some statistics on the in-Memory versions on my MacBook (8GB RAM):
+  - MemorySurfaceFormStore (thresh10-TRD), startup 9587ms, 139MB on disk (not compressed)
+  - MemoryResourceStore (DBpedia, Freebase, Schema types), startup 18006ms, 165MB on disk (not compressed)
+  - MemoryCandidateMapStore (no threshold), startup 5831ms, 123MB on disk (not compressed)
+  - Used Heap space with all 3 stores in memory ~1.6GB
 
 ## Original plan
 
