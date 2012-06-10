@@ -81,6 +81,7 @@ Results on new corpus from portals:
 |  Naive Bayes (incremental)  |  100k                             |   57%   |
 
 ### June 5-9, 2012
+- last approach for flattening of the wikipedia hierarchy: clustering over wikipedia categories
 - FileOccurenceCategorySource class for iterating over extracted occs and their set of categories
 - new TextToWordVector implementation, using lucene
 - corpus extraction of wordvectors for each dbpedia category (details see below in workflow part, top category selection)
