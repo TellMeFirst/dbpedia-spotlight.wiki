@@ -80,10 +80,15 @@ Results on new corpus from portals:
 | --------------------------- | -------------------------------- | ------: |
 |  Naive Bayes (incremental)  |  100k                             |   57%   |
 
-### June 5-8, 2012
+### June 5-9, 2012
 - FileOccurenceCategorySource class for iterating over extracted occs and their set of categories
 - new TextToWordVector implementation, using lucene
 - corpus extraction of wordvectors for each dbpedia category (details see below in workflow part, top category selection)
+
+### June 10, 2012
+- **decision**: clustering with vowpal wabbits fast online lda
+- conversion of extracted data to vowpal input format
+- clustering
 
 ## Workflow
 
@@ -104,8 +109,9 @@ Either handpicked or from clustering. This part explains creation of category (w
   - Args = "extract" | path to sorted articles_categories.nt | path to sorted occs | output path of temporary wordvectors | offset
   - there was a problem between the 29.200.000-th and 29.700.000-th occ -- solution extract until 29.200.000 occs then extract from (offset=) 29.700.000 th occ
 - sort temporary vectors by first column
-- WriteCategoryCorpus -- merge temporary vectors to arff file
+- WriteCategoryCorpus -- merge temporary vectors to vowpal's input file (file conversions can be easily done from there) 
   - Args = "merge" | path to sorted temporary vectors | output path
+  - Note: vector are TF/IDF vectors
 
 #### Topic Corpus Generation 
 (for the time being, classes can be found at org.dbpedia.spotlight.topic.wikipedia )
