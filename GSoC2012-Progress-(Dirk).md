@@ -91,6 +91,9 @@ Results on new corpus from portals:
 - conversion of extracted data to vowpal input format
 - clustering
 
+### June 11-12, 2012
+- [cluster results](https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Topic-Selection-for-Topical-Classification)
+
 ## Workflow
 
 ### Corpus Generation
@@ -128,7 +131,7 @@ Either handpicked or from clustering. This part explains creation of category (w
   - maximal depth is the maximal distance allowed from a top category to its subcategory, everything that does not belong to one of the top categories (given by the topics' categories) within this max depth belongs to a new topic others 
 
 ##### Topics from clustering
--[FlattenHierarchyByClusters](https://github.com/D9891/dbpedia-spotlight/blob/master/index/src/main/scala/org/dbpedia/spotlight/topic/wikipedia/clustering/FlattenHierarchyByClusters.scala)  
+- [FlattenHierarchyByClusters](https://github.com/D9891/dbpedia-spotlight/blob/master/index/src/main/scala/org/dbpedia/spotlight/topic/wikipedia/clustering/FlattenHierarchyByClusters.scala)  
   - Args= predicitons file from vowpal | categories.list from WriteCategoryCorpus  | outputDir | path to skos_categories | nr of clusters
   - you will be asked to assign labels to clusters- those will be the final topics
 
