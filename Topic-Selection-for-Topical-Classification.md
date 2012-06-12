@@ -2,7 +2,7 @@
 As part of my GSOC project "Topical Classification for DBpedia Spotlight" I had to solve the not so trivial task of selecting main topics based on their content and the problem of assigning dbpedia categories to each of those topics to split the wikipedia's whole content just into a few topics. With this page I would like to summarize my approaches and present some results.
 
 ## Wikipedia's Main Topic Classification
-I started as simple as possible taking advantage of wikipedia's given [main topic categorization](http://en.wikipedia.org/wiki/Category:Main_topic_classifications). I used those categories as my main topics and decided to run through wikipedias hierarchy assigning to each category the topic label for which the corresponding main category is closest.  
+I started as simple as possible taking advantage of wikipedia's given [main topic categorization](http://en.wikipedia.org/wiki/Category:Main_topic_classifications). I used those categories as my main topics and decided to run through wikipedias hierarchy assigning to each category the topic label for which the corresponding main category is closest.    
 The results were ok for this simple approach, but the problems in the corpus could not be overseen. Categories like People that can possibly overlap with each topic should be chosen to be a topic, they are rather entity types. Other topics like Politics and Society overlap do also overlap too much too much. In this case it would be better to find Politics and Society (and possibly other Categories) under one topic or even in a topical hierarchy.
 
 #### Confusion Matrix
@@ -33,7 +33,7 @@ The results were ok for this simple approach, but the problems in the corpus cou
    134 |  52 |  162 |  537 |  92 |  55 |  478 |  318 |  13 |  127 |  89 |  51 |  141 |  242 |  147 |  144 |  389 |  122 |  136 |  210 |  33 |  5355 |    v = http://dbpedia.org/resource/Category:Technology |
 
 ## Wikipedia's Content Portals
-[Wikipedia's content portals](http://en.wikipedia.org/wiki/Portal:Contents/Portals) are an approach of manually cluster content related categories under one portal. So those portals seemed to have all the necessary prerequisites of overcoming previous problems. The difference in my approach nhow wsa, that multiple main categories could be chosen for one topic (e.g. geography_places=Geography,Places).
+[Wikipedia's content portals](http://en.wikipedia.org/wiki/Portal:Contents/Portals) are an approach of manually cluster content related categories under one portal. So those portals seemed to have all the necessary prerequisites of overcoming previous problems. The difference in my approach nhow wsa, that multiple main categories could be chosen for one topic (e.g. geography_places=Geography,Places).  
 Results got better as expected, but still their were a lot of misclassifications (which is not the best measure to estimate performance, because a text can discuss multiple topics at once), although the confusion was less trivial than before.
 
 #### Confusion Matrix
@@ -51,3 +51,10 @@ Results got better as expected, but still their were a lot of misclassifications
 | 112 | 67 | 231 | 35 | 187 | 77 | 8 | 197 | 3793 | 26 | 189 |    i = religion_belief|
 | 315 | 200 | 244 | 416 | 127 | 60 | 14 | 135 | 286 | 3116 | 182 |    j = society|
 | 101 | 65 | 239 | 46 | 262 | 175 | 37 | 111 | 276 | 86 | 3646 |    k = technology_applied_sciences|
+
+## Clustering
+Because everything else was not as satisfying as hoped, I decided to give clustering over wikipedia categories a try. Clustering over dbpedia categories should implicitly flatten my hierarchy to a few main topics. All I would have to do was to assign labels too each cluster found (Note: several clusters can be combined to one, if the given label was the same).  
+What I actually did to extract a category corpus was the following. For each occ in from extracted occs, I took all categories of the mentioned resource and appended the context to the categories content. Like this I managed to extract for each dbpedia category a (huge) context string consisting of all occurences the category was indirectly mentioned in. After wordvector calculation and some cleaning, I managed to cluster the word vectors for each category with [LDA](http://en.wikipedia.org/wiki/Latent_Dirichlet_allocation). I utilized vowpal wabbit as library because it implements the fastest lda algorithm (online lda) there is in c++. Clustering took just a few hours on my laptop. I decided to calculate 50 clusters, where some of these can easily be merged afterwards.  
+The results I found seem promising. I prepared my results by defining a preselection of interesting categories. Keywords are extracted from the clusters typical categories. Results can be read as follows:  
+(probability for cluster i for category,  mean probability from subcategories for cluster i)  Category         (probability distribution over all clusters)      (mean probability distribution from subcategories of this category)
+
