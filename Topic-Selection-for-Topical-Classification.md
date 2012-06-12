@@ -80,7 +80,7 @@ The results I found seem promising. I prepared my results by defining a preselec
    
 | Name | Missing topics | Comments |
 | --- | --- | ---: |
-| Dirk | Arts (nearly), Culture, Technology, Religion | split Sports to several topics (e.g. football, rugby, cricket etc. ??|  
+| Dirk | Arts (nearly), Culture, Technology, Religion | split Sports to several topics (e.g. football, rugby, cricket etc. ??, Astronomy as topic?|  
 
 Results can be read as follows:  
 `(probability for cluster i for **category**,  mean probability from **subcategories** for cluster i)  **Category**         (probability distribution of **category** over all clusters)      (mean probability distribution of **subcategories** of this category)` 
