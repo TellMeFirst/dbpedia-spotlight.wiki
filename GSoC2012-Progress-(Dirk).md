@@ -1,7 +1,6 @@
 # GSoC 2012 Progress Report
-
 ## Repository
-[Repository](https://github.com/D9891/dbpedia-spotlight)
+[Repository](https://github.com/D9891/dbpedia-spotlight)  
 [Proposal](https://docs.google.com/document/d/1eERDyZUcDjaWKPx1w_sJPXS1cN2q9kgW54dmyJ2tMa0/edit)
 ## Progress
 
