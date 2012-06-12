@@ -58,8 +58,7 @@ What I actually did to extract a category corpus was the following. For each occ
 The results I found seem promising. I prepared my results by defining a preselection of interesting categories. Keywords are extracted from the clusters typical categories. Results can be read as follows:  
 `(probability for cluster i for **category**,  mean probability from **subcategories** for cluster i)  **Category**         (probability distribution of **category** over all clusters)      (mean probability distribution of **subcategories** of this category)` 
    
-`
-============Cluster 0============
+`============Cluster 0============
 20 best categories
 (0.96,0.92)	Cricket_lists	( 0:0.96 )	(  0:0.92 13:0.01 26:0.02 28:0.05 )
 (0.97,0.89)	Cricket_awards_and_rankings	( 0:0.97 )	(  0:0.89 13:0.02 18:0.02 29:0.01 40:0.02 )
