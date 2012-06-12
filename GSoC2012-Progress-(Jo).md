@@ -42,6 +42,12 @@ My DB fork: https://github.com/jodaiber/dbpedia-spotlight-db
     |  MemoryResourceStore (DBpedia, Freebase, Schema types)    | 18006ms | 165MB | 508MB
     |  MemoryCandidateMapStore (no threshold)  | 5831ms         | 123MB | 427MB
 
+### Jun 11+Jun 12
+
+- added TokenSource, working version of TokenStore+TSV indexing, added Tokenizer
+- added TokenOccurrenceSource+TSV indexing
+- extended calculations in DBTwoStepDisambiguator
+
 
 ## Original plan
 
