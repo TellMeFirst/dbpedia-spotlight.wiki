@@ -113,14 +113,28 @@ Either handpicked or from clustering. This part explains creation of category (w
 - WriteCategoryCorpus -- merge temporary vectors to vowpal's input file (file conversions can be easily done from there) 
   - Args = "merge" | path to sorted temporary vectors | output path
   - Note: vector are TF/IDF vectors
+- VowpalWCScalingFilter
+  - Args = input file (output from WriteCategoryCorpus) | output file | scaling factor (eg 10000 worked well)
+  - scales word counts down by a given factor (new count = old count / factor)
+- shuf -o shuffled.scaled.category.corpus scaled.category.corpus
+- train [vowpal](https://github.com/JohnLangford/vowpal_wabbit/wiki/Latent-Dirichlet-Allocation) with shuffled.scaled.category.corpus
+- compute predictions file with vowpal
+
+#### Hierarchy Flattening
+##### Handpicked topics
+- [FlattenWikipediaHierarchy](https://github.com/D9891/dbpedia-spotlight/blob/master/index/src/main/scala/org/dbpedia/spotlight/topic/wikipedia/FlattenWikipediaHierarchy.scala)
+  - Args= articles_categories.nt | outputDir  | maximal depth [ | categories file path ]
+  - categories file structure: each line: "topiclabel=category1,category2..." (eg "culture_arts=Culture,Arts")
+  - maximal depth is the maximal distance allowed from a top category to its subcategory, everything that does not belong to one of the top categories (given by the topics' categories) within this max depth belongs to a new topic others 
+
+##### Topics from clustering
+-[FlattenHierarchyByClusters](https://github.com/D9891/dbpedia-spotlight/blob/master/index/src/main/scala/org/dbpedia/spotlight/topic/wikipedia/clustering/FlattenHierarchyByClusters.scala)  
+  - Args= predicitons file from vowpal | categories.list from WriteCategoryCorpus  | outputDir | path to skos_categories | nr of clusters
+  - you will be asked to assign labels to clusters- those will be the final topics
 
 #### Topic Corpus Generation 
 (for the time being, classes can be found at org.dbpedia.spotlight.topic.wikipedia )
 
-- [FlattenWikipediaHierarchy](https://github.com/D9891/dbpedia-spotlight/blob/master/index/src/main/scala/org/dbpedia/spotlight/topic/wikipedia/FlattenWikipediaHierarchy.scala)
-  - Args= articles_categories.nt | outputDir  | maximal depth [ | categories file path ]
-  - categories file structure: each line: "topiclabel=category1,category2..." (eg "culture_arts=Culture,Arts")
-  - maximal depth is the maximal distance allowed from a top category to its subcategory, everything that does not belong to one of the top categories (given by the topics' categories) within this max depth belongs to a new topic others   
 - [SplitOccsByCategories](https://github.com/D9891/dbpedia-spotlight/blob/master/index/src/main/scala/org/dbpedia/spotlight/topic/wikipedia/SplitOccsByCategories.scala)
   - Args= path to flattened hierarchy directory | path to sorted articles_categories file | path to sorted occs file | path to output directory
 - [GenerateWikiTopicCorpus] (https://github.com/D9891/dbpedia-spotlight/blob/master/index/src/main/scala/org/dbpedia/spotlight/topic/wikipedia/GenerateWikiTopicCorpus.scala)
