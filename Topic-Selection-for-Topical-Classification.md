@@ -55,7 +55,30 @@ Results got better as expected, but still their were a lot of misclassifications
 ## Clustering
 Because everything else was not as satisfying as hoped, I decided to give clustering over wikipedia categories a try. Clustering over dbpedia categories should implicitly flatten my hierarchy to a few main topics. All I would have to do was to assign labels too each cluster found (Note: several clusters can be combined to one, if the given label was the same).  
 What I actually did to extract a category corpus was the following. For each occ in from extracted occs, I took all categories of the mentioned resource and appended the context to the categories content. Like this I managed to extract for each dbpedia category a (huge) context string consisting of all occurences the category was indirectly mentioned in. After wordvector calculation and some cleaning, I managed to cluster the word vectors for each category with [LDA](http://en.wikipedia.org/wiki/Latent_Dirichlet_allocation). I utilized vowpal wabbit as library because it implements the fastest lda algorithm (online lda) there is in c++. Clustering took just a few hours on my laptop. I decided to calculate 50 clusters, where some of these can easily be merged afterwards.  
-The results I found seem promising. I prepared my results by defining a preselection of interesting categories. Keywords are extracted from the clusters typical categories. Results can be read as follows:  
+The results I found seem promising. I prepared my results by defining a preselection of interesting categories. Keywords are extracted from the clusters typical categories.  
+  
+    
+| Name |0|1|2|3|4|5|6|7|8|9|
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---: |
+| Dirk ||||||||||  
+  
+| Name |10|11|12|13|14|15|16|17|18|19|
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---: |
+| Dirk ||||||||||  
+    
+| Name |20|21|22|23|24|25|26|27|28|29|
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---: |
+| Dirk ||||||||||    
+    
+| Name |30|31|32|33|34|35|36|37|38|39|
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---: |
+| Dirk ||||||||||    
+    
+| Name |40|41|42|43|44|45|46|47|48|49|
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---: |
+| Dirk ||||||||||  
+  
+Results can be read as follows:  
 `(probability for cluster i for **category**,  mean probability from **subcategories** for cluster i)  **Category**         (probability distribution of **category** over all clusters)      (mean probability distribution of **subcategories** of this category)` 
    
 ============Cluster 0============   
