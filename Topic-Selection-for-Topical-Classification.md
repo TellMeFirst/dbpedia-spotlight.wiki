@@ -64,20 +64,22 @@ The results I found seem promising. I prepared my results by defining a preselec
   
 | Name |10|11|12|13|14|15|16|17|18|19|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---: |
-| Dirk | Astronomy | Biology | Geography| ??? | History | Other | Sports | Science, Philosophy (more??) | Business, Law, Military| Automobiles |  
+| Dirk | Astronomy | Natural sciences | Geography| ??? | History | Other | Sports | Science, Philosophy (more??) | Business, Law, Military| Automobiles |  
     
 | Name |20|21|22|23|24|25|26|27|28|29|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---: |
-| Dirk |||||||||||    
+| Dirk | Poetry | Military | History | Mathematics and Computer Science| Military | Television | Language | Gaming | Geography | Sports |    
     
 | Name |30|31|32|33|34|35|36|37|38|39|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---: |
-| Dirk |||||||||||    
+| Dirk | Business | Music ? | Fiction | Geography ? | Music | Geography??, Other?? | Military?, History | Asia(is this useful), Other | Film | History |    
     
 | Name |40|41|42|43|44|45|46|47|48|49|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---: |
-| Dirk |||||||||||  
-  
+| Dirk | Poetry | Music | ??? | Music | Fiction | Sports | Sports | Politics | Natural sciences | Architecture, Arts? |  
+   
+Missing topics: Arts?, Culture, Technology, Religion  
+
 Results can be read as follows:  
 `(probability for cluster i for **category**,  mean probability from **subcategories** for cluster i)  **Category**         (probability distribution of **category** over all clusters)      (mean probability distribution of **subcategories** of this category)` 
    
