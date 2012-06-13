@@ -59,43 +59,43 @@ The results I found seem promising. I prepared my results by extracting the best
     
 | Name |0|1|2|3|4|5|6|7|8|9|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---: |
-| Dirk |  |  |  |  |  |  |  |  |  |  |   
+| Dirk | Geography, Places | Geography, Places | Sports, Football | Sports, Wrestling | Nature, Fauna| Religion, Christianity | Sports, Cycling and golf | Nature, Fauna|  Nature, Fauna| History?(english people and houses) |    
   
 | Name |10|11|12|13|14|15|16|17|18|19|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---: |
-| Dirk |  |  |  |  |  |  |  |  |  |  |   
+| Dirk | Gaming | Music (American) | Television and Radio | Military, War | Food | ?? Japan,Thailand | Sports, Baseball |  | Economy | History?(german people and houses) | Sports, Cricket | 
   
 | Name |20|21|22|23|24|25|26|27|28|29|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---: |
-| Dirk |  |  |  |  |  |  |  |  |  |  |   
+| Dirk | Politics | Nature, Flora , (Fish) | Geography, Africa | Architecture, Arts, Museums | ??Russian Art, chess | Music, Jazz | Technology, Computers | Film | Business, Economy? | Geography, Places |   
   
 | Name |30|31|32|33|34|35|36|37|38|39|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---: |
-| Dirk |  |  |  |  |  |  |  |  |  |  |   
+| Dirk | Magazine, Newspaper | International relations, (law?) | filipin and latin american people | History | California, Florida, Mexico | Science, Astronomy | Fiction, Poetry | Geography | British stuff | Automobiles |   
   
 | Name |40|41|42|43|44|45|46|47|48|49|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---: |
-| Dirk |  |  |  |  |  |  |  |  |  |  |   
+| Dirk | Transportation, Aviation | Law (American) | Education | Sports, American | Sports, Football | Sports, Olympics | Sports, Horse racing | Law, Crime | Geography, Landforms | Irish stuff |   
   
 | Name |50|51|52|53|54|55|56|57|58|59|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---: |
-| Dirk |  |  |  |  |  |  |  |  |  |  |   
+| Dirk | Sports, Football | Religion(Judaism), Isreal| Other | Geography, Places(America) | Fiction, comics | Music, Artists? | Geography, Places(Poland) | Film | Sports, Hockey | History |  
     
 | Name |60|61|62|63|64|65|66|67|68|69|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---: |
-| Dirk |  |  |  |  |  |  |  |  |  |  |   
+| Dirk |  Geography, Places(India) | Military, navy | Music | Music(Rock) | History | Philosophy, Thought | History(Germany) | Sports(Motorsports) | Geography?, Places(England) | Military, Aviation |   
     
 | Name |70|71|72|73|74|75|76|77|78|79|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---: |
-| Dirk |  |  |  |  |  |  |  |  |  |  |   
+| Dirk | Other, Film | Nature | Mythology | Education | Clothing | Sports(Boxing) | Music, Opera | Television | Film, Fiction | Language |   
     
 | Name |80|81|82|83|84|85|86|87|88|89|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---: |
-| Dirk |  |  |  |  |  |  |  |  |  |  |   
+| Dirk | Sports(Tennis) | Latin amrican people | american people | Sports(Soccer) | Sports(Oceanian) | asian stuff, Other |  | Geography, Places(USA) | politics | british people, television | Artists(french, italien), Arts |
     
 | Name |90|91|92|93|94|95|96|97|98|99|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---: |
-| Dirk |  |  |  |  |  |  |  |  |  |  |     
+| Dirk | Music(Rap) | Chemistry and Biology | Fiction(Japan) | Sports(Soccer) | Transportation | India and Pakistan? | Film(Actors) | Film(Actors,India)? | History(China)? | Mathematics |     
   
   
      
