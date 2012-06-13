@@ -78,7 +78,7 @@ My DB fork: https://github.com/jodaiber/dbpedia-spotlight-db
 - extension of the new database structure for the LM
 - (for this block, I calculated more time than I expect so that possible complications with finishing the first part for the MIDTERM EVALUATION can be compensated for)
 
-### July 19 - July 25, 2012
+### July 17 - July 25, 2012
 - Machine Learning Summer School in Lisbon
 
 
