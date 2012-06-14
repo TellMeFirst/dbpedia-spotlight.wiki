@@ -64,7 +64,7 @@ The results I found seem promising. I prepared my results by extracting the best
   
 | Name |10|11|12|13|14|15|16|17|18|19|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---: |
-| Dirk | Gaming | Music (American) | Television and Radio | Military, War | Food | ?? Japan,Thailand | Sports, Baseball |  | Economy | History?(german people and houses) | Sports, Cricket | 
+| Dirk | Gaming | Music (American) | Television and Radio | Military, War | Food | ?? Japan,Thailand | Sports, Baseball  | Economy | History?(german people and houses) | Sports, Cricket | 
   
 | Name |20|21|22|23|24|25|26|27|28|29|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---: |
