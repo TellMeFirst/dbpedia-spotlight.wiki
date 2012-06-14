@@ -56,53 +56,7 @@ Results got better as expected, but still their were a lot of misclassifications
 Because everything else was not as satisfying as hoped, I decided to give clustering over wikipedia categories a try. Clustering over dbpedia categories should implicitly flatten my hierarchy to a few main topics. All I would have to do was to assign labels too each cluster found (Note: several clusters can be combined to one, if the given label was the same).  
 What I actually did to extract a category corpus was the following. For each occ in from extracted occs, I took all categories of the mentioned resource and appended the context to the categories content. Like this I managed to extract for each dbpedia category a (huge) context string consisting of all occurences the category was indirectly mentioned in. After wordvector calculation and some cleaning, I managed to cluster the word vectors for each category with [LDA](http://en.wikipedia.org/wiki/Latent_Dirichlet_allocation). I utilized vowpal wabbit as library because it implements the fastest lda algorithm (online lda) there is in c++. Clustering took just a few hours on my laptop. I decided to calculate 100 clusters, where some of these can easily be merged afterwards.  
 The results I found seem promising. I prepared my results by extracting the best representatives of each cluster. Keywords are extracted from the clusters typical categories.    
-    
-| Name |0|1|2|3|4|5|6|7|8|9|
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---: |
-| Dirk | Geography, Places  | Sports(American), Football, Baseball | Geography, Places | Sports, Wrestling | Nature, Fauna| Religion, Christianity | Sports, Cycling and golf | Nature, Fauna|  Nature, Fauna| History?(english people and houses) |    
-| Pablo | Places | Sports, Baseball, Places, USA | Places, Canada | Sports, Wrestling | Nature, Fauna | Religion, Christianity | Sports, Cycling and golf | Nature, Fauna | Nature, Fauna | England, Society, History |    
-  
-| Name |10|11|12|13|14|15|16|17|18|19|
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---: |
-| Dirk | Gaming | Music (American) | Television and Radio | Military, War | Food | ?? Japan,Thailand | Sports, Baseball  | Economy | History?(german people and houses) | Sports, Cricket | 
-  
-| Name |20|21|22|23|24|25|26|27|28|29|
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---: |
-| Dirk | Politics | Nature, Flora , (Fish) | Geography, Africa | Architecture, Arts, Museums | ??Russian Art, chess | Music, Jazz | Technology, Computers | Film | Business, Economy? | Geography, Places |   
-  
-| Name |30|31|32|33|34|35|36|37|38|39|
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---: |
-| Dirk | Magazine, Newspaper | International relations, (law?) | filipin and latin american people | History | California, Florida, Mexico | Science, Astronomy | Fiction, Poetry | Geography | British stuff | Automobiles |   
-  
-| Name |40|41|42|43|44|45|46|47|48|49|
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---: |
-| Dirk | Transportation, Aviation | Law (American) | Education | Sports, American | Sports, Football | Sports, Olympics | Sports, Horse racing | Law, Crime | Geography, Landforms | Irish stuff |   
-  
-| Name |50|51|52|53|54|55|56|57|58|59|
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---: |
-| Dirk | Sports, Football | Religion(Judaism), Isreal| Other | Geography, Places(America) | Fiction, comics | Music, Artists? | Geography, Places(Poland) | Film | Sports, Hockey | History |  
-    
-| Name |60|61|62|63|64|65|66|67|68|69|
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---: |
-| Dirk |  Geography, Places(India) | Military, navy | Music | Music(Rock) | History | Philosophy, Thought | History(Germany) | Sports(Motorsports) | Geography?, Places(England) | Military, Aviation |   
-    
-| Name |70|71|72|73|74|75|76|77|78|79|
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---: |
-| Dirk | Other, Film | Nature | Mythology | Education | Clothing | Sports(Boxing) | Music, Opera | Television | Film, Fiction | Language |   
-    
-| Name |80|81|82|83|84|85|86|87|88|89|
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---: |
-| Dirk | Sports(Tennis) | Latin amrican people | american people | Sports(Soccer) | Sports(Oceanian) | asian stuff, Other |  | Geography, Places(USA) | politics | british people, television | Artists(french, italien), Arts |
-    
-| Name |90|91|92|93|94|95|96|97|98|99|
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---: |
-| Dirk | Music(Rap) | Chemistry and Biology | Fiction(Japan) | Sports(Soccer) | Transportation | India and Pakistan? | Film(Actors) | Film(Actors,India)? | History(China)? | Mathematics |     
-  
-  
-     
-| Name | Missing topics | Comments |
-| --- | --- | ---: |
-| Dirk |  | |  
+Here is a [spreadsheet](https://docs.google.com/spreadsheet/ccc?key=0AuZVFcw7eDYLdEhIdmZ3RFQtdEIwQzRwQWVYakxfd2c) where labeling can be done: 
 
 Results can be read as follows:  
 `(probability for cluster i for **category**,  mean probability from **subcategories** for cluster i)  **Category**         (probability distribution of **category** over all clusters) 
