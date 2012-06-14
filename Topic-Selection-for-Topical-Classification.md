@@ -59,7 +59,7 @@ The results I found seem promising. I prepared my results by extracting the best
     
 | Name |0|1|2|3|4|5|6|7|8|9|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---: |
-| Dirk | Geography, Places | Geography, Places | Sports, Football | Sports, Wrestling | Nature, Fauna| Religion, Christianity | Sports, Cycling and golf | Nature, Fauna|  Nature, Fauna| History?(english people and houses) |    
+| Dirk | Geography, Places  | Sports(American), Football, Baseball | Geography, Places | Sports, Wrestling | Nature, Fauna| Religion, Christianity | Sports, Cycling and golf | Nature, Fauna|  Nature, Fauna| History?(english people and houses) |    
 | Pablo | Places | Sports, Baseball, Places, USA | Places, Canada | Sports, Wrestling | Nature, Fauna | Religion, Christianity | Sports, Cycling and golf | Nature, Fauna | Nature, Fauna | England, Society, History |    
   
 | Name |10|11|12|13|14|15|16|17|18|19|
