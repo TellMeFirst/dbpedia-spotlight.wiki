@@ -1,4 +1,3 @@
-
 Summary of the data generation guidelines
   * Download a few files from the ((http://wiki.dbpedia.org/Downloads latest DBpedia)) in your language. For English we used the following datasets: labels_en.nt.bz2, redirects_en.nt.bz2, disambiguations_en.nt.bz2, instance_types_en.nt.bz2. If they are not available, you will need to ((http://wiki.dbpedia.org/Documentation look into how to create them)). For higher quality extraction, consider adding infobox mappings and DBpedia Ontology labels for your language at http://mappings.dbpedia.org. The results from mapping-based extraction are available on the file: mappingbased_properties_en.nt.bz2.
   * Get a ((http://dumps.wikimedia.org/enwiki/ Wikipedia XML dump)) in your language (only pages-articles.xml.bz2).
