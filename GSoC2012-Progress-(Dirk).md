@@ -137,7 +137,7 @@ Either handpicked or from clustering. This part explains creation of category (w
 #### Topic Corpus Generation 
 (for the time being, classes can be found at org.dbpedia.spotlight.topic.wikipedia )
 
-- [SplitOccsByCategories](https://github.com/D9891/dbpedia-spotlight/blob/master/index/src/main/scala/org/dbpedia/spotlight/topic/wikipedia/SplitOccsByCategories.scala)
+- [SplitOccsByTopics](https://github.com/D9891/dbpedia-spotlight/blob/master/index/src/main/scala/org/dbpedia/spotlight/topic/wikipedia/SplitOccsByTopics.scala)
   - Args= path to flattened hierarchy directory | path to sorted articles_categories file | path to sorted occs file | path to output directory
 - [GenerateWikiTopicCorpus] (https://github.com/D9891/dbpedia-spotlight/blob/master/index/src/main/scala/org/dbpedia/spotlight/topic/wikipedia/GenerateWikiTopicCorpus.scala)
   - Args= path to splitted occs | path to sorted articles_categories file | path to skos_categories | path to flattened hierarchy dir | number of examples per category | output file
