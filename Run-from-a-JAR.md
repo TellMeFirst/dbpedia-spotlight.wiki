@@ -33,7 +33,11 @@ Download necessary data files:
   java -cp dbpedia-spotlight-0.5.jar org.dbpedia.spotlight.web.rest.Server server.properties
 </pre>
 
-The files you've downloaded above contain only a very small subset of the DBpedia resources. They are used to demonstrate DBpedia Spotlight in a lightweight environment. Please see our [downloads page](http://dbpedia.org/spotlight/downloads) for more information on other alternatives that are more useful in real world scenarios.
+The files you've downloaded above contain only a very small subset of the DBpedia resources. They are used to demonstrate DBpedia Spotlight in a lightweight environment. Please see our [[Downloads]] for more information on other alternatives that are more useful in real world scenarios.
+
+If you are using the largest spotter dict, you may need to increase the java heap space -- e.g. -Xmx10G in your command line.
+
+## Test your installation
 
 In order to test your new installation, run:
 <pre>
