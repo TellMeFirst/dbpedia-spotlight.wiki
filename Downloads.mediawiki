@@ -1,22 +1,22 @@
 
-
 In order to run DBpedia Spotlight in your server, you need to download our software and required data, which will vary in size depending on the kind of annotations that you need.
 
 == Software ==
-DBpedia Spotlight is downloadable from its [http://sourceforge.net/projects/dbp-spotlight/ project page on Sourceforge].
-The latest source code is available from the project's [https://sourceforge.net/scm/?type=svn&group_id=399595 Subversion repository] and can be [http://dbp-spotlight.svn.sourceforge.net/viewvc/dbp-spotlight/ browsed online]. The latest stable build is [http://dbp-spotlight.svn.sourceforge.net/viewvc/dbp-spotlight/tags/release-0.5/ 0.5], but if you feel adventurous, please feel free to try [http://dbp-spotlight.svn.sourceforge.net/viewvc/dbp-spotlight/trunk trunk].
+DBpedia Spotlight is downloadable from: https://github.com/dbpedia-spotlight/dbpedia-spotlight/downloads
 
-** Requirements **
+The latest source code is available from the project's [https://github.com/dbpedia-spotlight/dbpedia-spotlight Git repository] and can be browsed online. The latest stable build is [https://github.com/dbpedia-spotlight/dbpedia-spotlight/tags 0.5], but if you feel adventurous, you are welcome to compile from the [https://github.com/dbpedia-spotlight/dbpedia-spotlight/commits/master latest]. We are doing our best to keep it always working.
+
+Requirements
 * Java 1.6+
 * Scala 2.9+
-* Maven 2
+* Maven 2 (not Maven 3)
 * RAM of appropriate size for the spotter lexicon you need
 
-In order to [http://wiki.dbpedia.org/spotlight install] the software and run a Web service in your machine, you need to download a disambiguation index and a spotter lexicon, change the ??conf/server.properties?? file to point to those files, and run ??mvn scala:run '-DaddArgs=../conf/server.properties'?? from the ??rest?? directory.
+In order to install the software and run a Web service in your machine, you need to download a disambiguation index and a spotter lexicon, change the <code>conf/server.properties</code> file to point to those files, and run <code>mvn scala:run '-DaddArgs=../conf/server.properties'</code> from the <code>rest</code> directory.
 
-The DBpedia Extraction Framework is a requirement for the ??index?? module (needed to build an index for DBpedia Spotlight) and is available at: http://dbpedia.hg.sourceforge.net/hgweb/dbpedia/extraction_framework. More info about the DBpedia Extraction Framework here: http://wiki.dbpedia.org/Development
+The DBpedia Extraction Framework is a requirement for the <code>index</code> module (needed to build an index for DBpedia Spotlight) and is available at: http://dbpedia.hg.sourceforge.net/hgweb/dbpedia/extraction_framework. More info about the DBpedia Extraction Framework here: http://wiki.dbpedia.org/Development
 
-Please refer to our [http://wiki.dbpedia.org/spotlight/installation installation instructions] for more detailed information on how to install DBpedia Spotlight.
+Please refer to our [https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Installation installation instructions] for more detailed information on how to install DBpedia Spotlight.
 
 == Data ==
 
@@ -53,3 +53,21 @@ If you are running indexing, then you will also need our stopwords file (or crea
 * stopwords_en.list
 
 This release uses data from DBpedia 3.7
+
+== Configuration ==
+
+Assuming you have already downloaded and decompressed the files below:
+
+    wget http://spotlight.dbpedia.org/download/release-0.5/context-index-compact.tgz
+    tar zxvf context-index-compact.tgz
+    wget http://spotlight.dbpedia.org/download/release-0.4/surface_forms-Wikipedia-TitRedDis.uriThresh75.tsv.spotterDictionary.gz
+    gunzip surface_forms-Wikipedia-TitRedDis.uriThresh75.tsv.spotterDictionary.gz
+
+Now you just need to change the server.properties file to point to your newly extracted files:
+
+    org.dbpedia.spotlight.index.dir = index-withSF-withTypes-compressed
+    org.dbpedia.spotlight.spot.dictionary = surface_forms-Wikipedia-TitRedDis.uriThresh75.tsv.spotterDictionary
+
+More info on how to:
+* [[Run-from-a-JAR]]
+* [[Build-from-Source-with-Maven]]
