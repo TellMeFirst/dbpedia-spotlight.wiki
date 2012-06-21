@@ -9,6 +9,7 @@ Summary of the data generation guidelines
 * Add name variations and types to the index via AddSurfaceFormsToIndex and AddTypesToIndex
 * Optionally compress the index
 * Run evaluation and detect similarity threshold scores
+* If you'd like to try indexing using Hadoop and Apache Pig, check [https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Indexing-with-Pignlproc-and-Hadoop this page]
 
 For more details on how to run each step, see the latest version of this file:
 https://github.com/dbpedia-spotlight/dbpedia-spotlight/blob/master/bin/index.sh
