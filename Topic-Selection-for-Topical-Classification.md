@@ -56,7 +56,9 @@ Results got better as expected, but still their were a lot of misclassifications
 Because everything else was not as satisfying as hoped, I decided to give clustering over wikipedia categories a try. Clustering over dbpedia categories should implicitly flatten my hierarchy to a few main topics. All I would have to do was to assign labels too each cluster found (Note: several clusters can be combined to one, if the given label was the same).  
 What I actually did to extract a category corpus was the following. For each occ in from extracted occs, I took all categories of the mentioned resource and appended the context to the categories content. Like this I managed to extract for each dbpedia category a (huge) context string consisting of all occurences the category was indirectly mentioned in. After wordvector calculation and some cleaning, I managed to cluster the word vectors for each category with [LDA](http://en.wikipedia.org/wiki/Latent_Dirichlet_allocation). I utilized vowpal wabbit as library because it implements the fastest lda algorithm (online lda) there is in c++. Clustering took just a few hours on my laptop. I decided to calculate 100 clusters, where some of these can easily be merged afterwards.  
 The results I found seem promising. I prepared my results by extracting the best representatives of each cluster. Keywords are extracted from the clusters typical categories.    
-Here is a [spreadsheet](https://docs.google.com/spreadsheet/ccc?key=0AuZVFcw7eDYLdEhIdmZ3RFQtdEIwQzRwQWVYakxfd2c) where labeling can be done: 
+Here is a [spreadsheet](https://docs.google.com/spreadsheet/ccc?key=0AuZVFcw7eDYLdEhIdmZ3RFQtdEIwQzRwQWVYakxfd2c) where labeling can be done:  
+  
+**Cluster labeling is not needed anymore, because they are being labeled automatically now.**
 
 Results can be read as follows:  
 `(probability for cluster i for **category**,  mean probability from **subcategories** for cluster i)  **Category**         (probability distribution of **category** over all clusters) 
