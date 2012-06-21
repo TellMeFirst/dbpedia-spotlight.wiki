@@ -93,6 +93,35 @@ Results on new corpus from portals:
 ### June 11-12, 2012
 - [cluster results](https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Topic-Selection-for-Topical-Classification)
 
+### June 13-14, 2012
+- manual cluster labeling
+- some clusters are still fuzzy and would need reclustering
+
+### June 15, 2012
+- reclustering would result in too many new clusters
+- **decision**: label clusters automatically
+- **idea**: to do this, we take keywords extracted from dbpedia category names that are members of the same cluster and compare them to keywords of the topics
+- **problem**: get typical keywords for topics...
+- **solution**: wikipedia contains two categories that provide pages with topical [outlines](http://en.wikipedia.org/wiki/Category:Outlines) and/or [indexes](http://en.wikipedia.org/wiki/Category:Indexes_of_topics) which provide me implicitly with a keyword set for each topic
+- extraction of topic keywords from wikipedia
+
+### June 18, 2012
+- topic selection, see [here](https://github.com/D9891/dbpedia-spotlight/blob/master/index/src/main/resources/topics.list)
+- implementation of automatical hierarchical clustering using lda (vowpal wabbit) and automatically cluster labeling
+  - idea: if label assignment is too fuzzy, cluster the specific cluster again
+
+### June 19-20, 2012
+- clustering with implicit flattening of wikipedias categories to their topics
+- splitting occs by topics
+- extracting training corpus for training of classifier
+- training classifier
+
+### June 21, 2012
+- just an idea: maybe work would have been easier if
+  - I trained a model on newsfeeds in the first place (because they already provide topical metainformation)
+  - and split occs by topics using the trained model, i.e. determine the topic(s) of an occ and put the occ to the specific topic splits
+ 
+
 ## Workflow
 
 ### Corpus Generation
@@ -115,12 +144,11 @@ Either handpicked or from clustering. This part explains creation of category (w
 - WriteCategoryCorpus -- merge temporary vectors to vowpal's input file (file conversions can be easily done from there) 
   - Args = "merge" | path to sorted temporary vectors | output path
   - Note: vector are TF/IDF vectors
-- VowpalWCScalingFilter
+- VowpalWCScalingFilter (this is not necessary anymore, because WriteCategoryCorpus already does that)
   - Args = input file (output from WriteCategoryCorpus) | output file | scaling factor (eg 10000 worked well)
   - scales word counts down by a given factor (new count = old count / factor)
 - shuf -o shuffled.scaled.category.corpus scaled.category.corpus
-- train [vowpal](https://github.com/JohnLangford/vowpal_wabbit/wiki/Latent-Dirichlet-Allocation) with shuffled.scaled.category.corpus
-- compute predictions file with vowpal
+- download and install [vowpal](https://github.com/JohnLangford/vowpal_wabbit/wiki/Latent-Dirichlet-Allocation) and define path to executable in the indexing.properties
 
 #### Hierarchy Flattening
 ##### Handpicked topics
@@ -131,16 +159,16 @@ Either handpicked or from clustering. This part explains creation of category (w
 
 ##### Topics from clustering
 - [FlattenHierarchyByClusters](https://github.com/D9891/dbpedia-spotlight/blob/master/index/src/main/scala/org/dbpedia/spotlight/topic/wikipedia/clustering/FlattenHierarchyByClusters.scala)  
-  - Args= predicitons file from vowpal | categories.list from WriteCategoryCorpus  | outputDir | path to skos_categories | nr of clusters
-  - you will be asked to assign labels to clusters- those will be the final topics
+  - Args= vowpal input file created by WriteCategoryCorpus | vowpal rest-input file created by WriteCategoryCorpus | rest.categories.list from WriteCategoryCorpus  | categories.list from WriteCategoryCorpus  | path where flattened hierarchy should be written | path to temporary working directory
+  - this process will cluster the input and automatically assign labels to clusters or recluster if label assignment is too fuzzy
 
 #### Topic Corpus Generation 
 (for the time being, classes can be found at org.dbpedia.spotlight.topic.wikipedia )
 
 - [SplitOccsByTopics](https://github.com/D9891/dbpedia-spotlight/blob/master/index/src/main/scala/org/dbpedia/spotlight/topic/wikipedia/SplitOccsByTopics.scala)
-  - Args= path to flattened hierarchy directory | path to sorted articles_categories file | path to sorted occs file | path to output directory
+  - Args=  indexing.properties | path to sorted occs file | path to output directory
 - [GenerateWikiTopicCorpus] (https://github.com/D9891/dbpedia-spotlight/blob/master/index/src/main/scala/org/dbpedia/spotlight/topic/wikipedia/GenerateWikiTopicCorpus.scala)
-  - Args= path to splitted occs | path to sorted articles_categories file | path to skos_categories | path to flattened hierarchy dir | number of examples per category | output file
+  - Args= indexing.properties | path to splitted occs | number of examples per category | output file (corpus.tsv)
 - shuf corpus.tsv > shuffled_corpus.tsv
 - [TextCorpusToInputCorpus] (https://github.com/D9891/dbpedia-spotlight/blob/master/index/src/main/scala/org/dbpedia/spotlight/topic/convert/TextCorpusToInputCorpus.scala)
   - Args= -i input-file/directory, -o outputdir, -d dictionary file, -c categoryinfo file, -a if tagged (with topic: "topic23\tthis is example blablabla...), -s if testset, -t if data should be transformed, -ct type of corpus ('arff' or default:'vowpal')
