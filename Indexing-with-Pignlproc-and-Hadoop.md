@@ -19,9 +19,11 @@ git clone git@github.com:chrishokamp/pignlproc /your/local/dir
 ```
 mvn assembly:assembly
 ```
-**this will compile the project and run the tests
-     
-     
+**this will compile the project and run the tests. If you want to skip tests:
+```
+mvn assembly:assembly -DskipTests=true
+```
+          
 3. Set JAVA_HOME to the location of your JDK:  
 i.e.
 ```
@@ -75,7 +77,6 @@ pig -p PIGNLPROC_JAR=/local/pignlproc/pignlproc-0.1.0-SNAPSHOT.jar -p LANG=en -p
 3- Once indexing has finished, to get the files back on to your local machine, do:    
 hadoop fs -get /path/to/hadoop/output /path/to/local
      
-
 
 
 
