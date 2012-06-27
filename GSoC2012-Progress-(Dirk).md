@@ -120,7 +120,21 @@ Results on new corpus from portals:
 - just an idea: maybe work would have been easier if
   - I trained a model on newsfeeds in the first place (because they already provide topical metainformation)
   - and split occs by topics using the trained model, i.e. determine the topic(s) of an occ and put the occ to the specific topic splits
- 
+
+### June 21, 2012
+- **new idea of flattening**: Taking the obvious categories for each topic, training a topical classifier on them, assign yet unassigned categories to topics utilizing the model (repeat those steps until it converges)
+  - why?: well, using classification rather than clustering makes the whole process supervised, thus giving results that we aim for
+- implementation of new idea 
+
+### June 22-25, 2012
+- Flattening the hierarchy in a semi-supervised fashion
+  - results are much clearer
+  - implementation was much easier (and shorter)
+  - much more intuitive procedure
+
+### June 26, 2012
+- trained final model before midterm evaluations
+- implemented  and executed splitting of not yet to topics assigned occs utilizing the trained 
 
 ## Workflow
 
@@ -134,7 +148,7 @@ Results on new corpus from portals:
   - Args= $INDEX_CONFIG_FILE | output/occs.tsv
 - sort -t $'\t' -k2,2 -k1,1 output/occs.tsv > output/occs.uriSorted.tsv
 
-#### Topic Selection
+#### Topic Selection and Topical Category Assignment
 Either handpicked or from clustering. This part explains creation of category (word vector) corpus for clustering.
 
 - [WriteCategoryCorpus](https://github.com/D9891/dbpedia-spotlight/blob/master/index/src/main/scala/org/dbpedia/spotlight/topic/wikipedia/WriteCategoryCorpus.scala) -- write temporary vector file
@@ -152,15 +166,20 @@ Either handpicked or from clustering. This part explains creation of category (w
 
 #### Hierarchy Flattening
 ##### Handpicked topics
-- [FlattenWikipediaHierarchy](https://github.com/D9891/dbpedia-spotlight/blob/master/index/src/main/scala/org/dbpedia/spotlight/topic/wikipedia/FlattenWikipediaHierarchy.scala)
+- [FlattenWikipediaHierarchy](https://github.com/D9891/dbpedia-spotlight/blob/master/index/src/main/scala/org/dbpedia/spotlight/topic/wikipedia/flattening/FlattenWikipediaHierarchy.scala) (**OLD**)
   - Args= articles_categories.nt | outputDir  | maximal depth [ | categories file path ]
   - categories file structure: each line: "topiclabel=category1,category2..." (eg "culture_arts=Culture,Arts")
   - maximal depth is the maximal distance allowed from a top category to its subcategory, everything that does not belong to one of the top categories (given by the topics' categories) within this max depth belongs to a new topic others 
 
-##### Topics from clustering
-- [FlattenHierarchyByClusters](https://github.com/D9891/dbpedia-spotlight/blob/master/index/src/main/scala/org/dbpedia/spotlight/topic/wikipedia/clustering/FlattenHierarchyByClusters.scala)  
+##### From Clustering
+- [FlattenHierarchyByClusters](https://github.com/D9891/dbpedia-spotlight/blob/master/index/src/main/scala/org/dbpedia/spotlight/topic/wikipedia/flattening/FlattenHierarchyByClusters.scala)  (**OLD**)
   - Args= vowpal input file created by WriteCategoryCorpus | vowpal rest-input file created by WriteCategoryCorpus | rest.categories.list from WriteCategoryCorpus  | categories.list from WriteCategoryCorpus  | path where flattened hierarchy should be written | path to temporary working directory
   - this process will cluster the input and automatically assign labels to clusters or recluster if label assignment is too fuzzy
+
+##### From obvious candidates and subsequently trained model
+- [FlattenHierarchyByTopics](https://github.com/D9891/dbpedia-spotlight/blob/master/index/src/main/scala/org/dbpedia/spotlight/topic/wikipedia/flattening/FlattenHierarchyByTopics.scala)
+  - best approach, see June 22-26 above for closer description
+  - path to indexing properties, path to training corpus, path to training corpus' categories, path to evaluation corpus, path to evaluation corpus' categories, path to temporary dir, confidence threshold for assigning a category to a topic (should be high, prob. at least 0.8)
 
 #### Topic Corpus Generation 
 (for the time being, classes can be found at org.dbpedia.spotlight.topic.wikipedia )
