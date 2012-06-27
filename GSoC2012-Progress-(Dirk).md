@@ -121,12 +121,12 @@ Results on new corpus from portals:
   - I trained a model on newsfeeds in the first place (because they already provide topical metainformation)
   - and split occs by topics using the trained model, i.e. determine the topic(s) of an occ and put the occ to the specific topic splits
 
-### June 21, 2012
+### June 22, 2012
 - **new idea of flattening**: Taking the obvious categories for each topic, training a topical classifier on them, assign yet unassigned categories to topics utilizing the model (repeat those steps until it converges)
   - why?: well, using classification rather than clustering makes the whole process supervised, thus giving results that we aim for
 - implementation of new idea 
 
-### June 22-25, 2012
+### June 23-25, 2012
 - Flattening the hierarchy in a semi-supervised fashion
   - results are much clearer
   - implementation was much easier (and shorter)
