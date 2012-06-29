@@ -10,6 +10,8 @@ This page explains the steps required to generate an index in the format (URI,{(
 [Hadoop](http://hadoop.apache.org/) >= 0.20.x  (tested with 0.20.2)
      - if you only want to test the scripts in local mode, you won't need to install Hadoop, as Pig comes with a bundled Hadoop installation for local mode. 
 
+A stopword list with one word per line, such as the one used by [DBpedia-Spotlight](http://spotlight.dbpedia.org/download/release-0.4/stopwords.en.list)
+
 ## Steps
 1. Clone this fork of pignlproc
 ```
@@ -42,7 +44,7 @@ $INPUT - the location of the wikipedia XML dump (see below for more info)
 $PIGNLPROC_JAR - the location of the pignlproc jar    
 $LANG - the language of the Wikidump (only English (en) is currently supported)    
 
-   To test in local mode, run **examples/nerd-stats/indexer_local.pig** in the following manner:   
+   To test in local mode, run **examples/nerd-stats/indexer_small_cluster.pig** in the following manner:   
    From top dir of pignlproc:    
    ```   
    pig -x local -p PIGNLPROC_JAR=target/pignlproc-0.1.0-SNAPSHOT.jar -p LANG=en -p INPUT=src/test/resources /enwiki-pages-articles-sample.xml -p DIR=/tmp/output/test examples/nerd-stats/indexer_local.pig
