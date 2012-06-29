@@ -78,7 +78,7 @@ examples/nerd-stats/indexer_small_cluster.pig
 1) Run indexing using a script written for smaller clusters which counts tokens inside a UDF: indexer_small_cluster.pig       
 2) Run indexing using a script written to take maximum advantage of parallelization, but requiring much more intermediate storage: indexer_lucene.pig        
 
-     - Testing has shown that option (1) is **much more** efficient than (2) on small/mid-sized clusters (up to mappers and 15 reducers), but these scripts have not been tested on a very large cluster.    
+-- Testing has shown that option (1) is **much more** efficient than (2) on small/mid-sized clusters (up to 45 mappers and 15 reducers), but these scripts have not yet been tested on a very large cluster.    
       
 Make sure that $HADOOP_HOME is set to the location of your local Hadoop installation.     
 ```
