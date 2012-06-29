@@ -47,7 +47,7 @@ $MIN_COUNT - the minumum count for a token to be included in the index (i.e. '2'
 $PIGNLPROC_JAR - the location of the pignlproc jar        
 $LANG - the language of the Wikidump (only English (en) is currently supported)        
 
-   To test in local mode, run **examples/nerd-stats/indexer_small_cluster.pig** in the following manner:   
+   To test in local mode, run **examples/nerd-stats/indexer_small_cluster.pig** using parameters similar to the following:   
    From top dir of pignlproc:    
    ```   
 pig -x local \    
@@ -55,7 +55,8 @@ pig -x local \
 -p STOPLIST_PATH=/home/chris/projects/pignlproc/resources/ \    
 -p STOPLIST_NAME=stopwords.en.list \    
 -p PIGNLPROC_JAR=target/pignlproc-0.1.0-SNAPSHOT.jar \    
--p LANG=en -p INPUT=src/test/resources/enwiki-pages-articles-sample.xml \    
+-p LANG=en \ 
+-p INPUT=src/test/resources/enwiki-pages-articles-sample.xml \    
 -p MIN_COUNT=1 \    
 examples/nerd-stats/indexer_small_cluster.pig     
    ```
