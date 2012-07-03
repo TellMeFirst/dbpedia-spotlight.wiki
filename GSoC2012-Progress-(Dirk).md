@@ -2,7 +2,7 @@
 ## Links
 [Repository](https://github.com/D9891/dbpedia-spotlight)  
 [Proposal](https://docs.google.com/document/d/1eERDyZUcDjaWKPx1w_sJPXS1cN2q9kgW54dmyJ2tMa0/edit)  
-Rest service: http://160.45.137.73:2222/rest/topic?text="This%20is%20a%20text" (if it is not running, just contact me)
+Rest service: http://160.45.137.73:2222/rest/topic?text="Here comes the text" (if it is not running, just contact me)
 
 ## Summary
 ### Midterm Evaluation
