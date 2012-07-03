@@ -2,6 +2,18 @@
 ## Repository
 [Repository](https://github.com/D9891/dbpedia-spotlight)  
 [Proposal](https://docs.google.com/document/d/1eERDyZUcDjaWKPx1w_sJPXS1cN2q9kgW54dmyJ2tMa0/edit)
+
+## Summary
+### Midterm Evaluation
+#### Corpus generation
+The simple approach, which was flattening wikis hierarchy utilizing the distances of a wiki category to the topic's main categories, which were defined manually before, did work ok, but it was not satisfying. That goes for wikipedias main_topic_categorization and also the wiki main portals, on which I both tested the approach.  
+Clustering over wikipedia's categories utilizing extracted TF-IDF vectors for each one of them resulted in a much better flattening of wikipedia categories to their main topics, but there was still too much confusion within the clusters, because clustering doesn't know which topics to discriminate. Hierarchical clustering, i.e. in this case clustering clusters that were still too fuzzy again, was the next step to remove confusion and results actually got less fuzzy, but still some clusters did not match any 'good' topic and of course there were too many clusters to label. Therefore I implemented an automatical cluster labeling mechanism, which did work well. Anyway, as much as clustering seemed appropriate for the task of fattening wikipedia's categories, it still left too much confusion.  
+The last approach was kind of a [semi-supervised](http://en.wikipedia.org/wiki/Semi-supervised_learning) procedure which evolved from the clustering approach. The fact that wikipedia categories are often strongly related by keywords in their titles to a certain topic, e.g. Rocky_Mountains -> Keywords: rocky, mountains -> topic: geography, because 'mountain' is a keyword for geography, could be exploited by labeling those categories with their obvious topics and then training a topical classifier with those obvious examples (categories) for each topic. Note that there were over 200k obvious category assignments (to topics) possible. After training the classifier, it was easy to apply the classifier to yet unassignment wiki categories and estimate the topic to which it should belong. Then it was possible to repeat that procedure with the newly assigned categories as examples for training as well.  
+  
+With categories assigned to topics, it is then easily possible to assign topics to dbpedia resources by evaluating their categories they belong to. Like this it was possible to split the extracted occurences from dbpedia-spotlight to their main topics, which allowed me to generate a topically labeled corpus consisting of dbpedia-spotlight occs.  
+  
+### Modeling and Training
+
 ## Progress
 
 ### Apr 24 – May 20, 2012
@@ -136,6 +148,10 @@ Results on new corpus from portals:
 - trained final model before midterm evaluations
 - implemented  and executed splitting of not yet to topics assigned occs utilizing the trained 
 
+### July 03, 2012
+- implemented multilabel topical classification (training a model for each topic)
+- training of the model (can be found on biggy, deployed on rest server)
+
 ## Workflow
 
 ### Corpus Generation
@@ -193,4 +209,8 @@ Either handpicked or from clustering. This part explains creation of category (w
   - Args= -i input-file/directory, -o outputdir, -d dictionary file, -c categoryinfo file, -a if tagged (with topic: "topic23\tthis is example blablabla...), -s if testset, -t if data should be transformed, -ct type of corpus ('arff' or default:'vowpal')
 
 ### Training
+#### [SingleLabelClassifier](https://github.com/D9891/dbpedia-spotlight/blob/master/core/src/main/scala/org/dbpedia/spotlight/topic/WekaSingleLabelClassifier.scala)
 - java -cp weka.jar weka.classifiers.bayes.NaiveBayesMultinomialUpdateable -t training.arff -T test.arff -d model.dat > weka.out
+
+#### [MultiLabelClassifier](https://github.com/D9891/dbpedia-spotlight/blob/master/core/src/main/scala/org/dbpedia/spotlight/topic/WekaMultiLabelClassifier.scala)
+- mvn scala:run -DmainClass=org.dbpedia.spotlight.topic.WekaMultiLabelClassifier "-DaddArgs=/.../train.corpus.arff|/.../multilabel-model"
