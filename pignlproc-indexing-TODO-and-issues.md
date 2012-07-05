@@ -24,6 +24,14 @@ The page titles that pignlproc produces do not match the DBpedia URI encoding sc
  
 Disambiguation pages are included in the sf → {(URI)} index
 
+Notes on compression:
+-- using compression in intermediary files --> the following options generally work, and may substantially decrease the space taken up by the intermediate output of mappers, but may also significantly slow down clusters where gzip decompression is a bottleneck:   
+SET mapred.output.compress true;     
+SET mapred.output.compression.codec org.apache.hadoop.io.compress.GzipCodec;    
+SET pig.tmpfilecompression true;     
+SET pig.tmpfilecompression.codec gz;      
+
+
 ## Long Term
 For disambiguation methods taking into account the position of the surrounding words, it would be good to
   1. include the average distance of the context word to the surface form (for each entity)     
