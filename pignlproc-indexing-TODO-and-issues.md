@@ -12,6 +12,7 @@ This page was created to track the TODO list for Hadoop indexing using Apache Pi
 * Attempt to make context window size flexible
 * Parse bullet points as context on disambiguation pages
 * Modify [ParsingWikipediaLoader] (https://github.com/chrishokamp/pignlproc/blob/master/src/main/java/pignlproc/storage/ParsingWikipediaLoader.java) to allow bzipped input - some attempts at this have already been made, but enabling compressed input for custom loaders is not as straightforward as it might seem.    
+* Update indexing How-To on DBpedia-Spotlight wiki to reflect new changes in indexing scripts
  
 
 ## Issues
