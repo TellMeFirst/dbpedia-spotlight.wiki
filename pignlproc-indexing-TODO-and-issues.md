@@ -35,7 +35,7 @@ SET pig.tmpfilecompression.codec gz;
 
 
 ## Long Term
-For disambiguation methods taking into account the position of the surrounding words, it would be good to
+For disambiguation methods taking into account the position of the surrounding words, it would be good to:
   1. include the average distance of the context word to the surface form (for each entity)     
   2. just save the complete sentence (in the way that ExtractOccsFromWikipedia does).     
 
