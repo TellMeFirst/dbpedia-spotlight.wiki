@@ -17,12 +17,12 @@ This page was created to track the TODO list for Hadoop indexing using Apache Pi
 ## Issues
 
 - The calculation of 'keyphraseness' in [nerd-stats.pig](https://github.com/chrishokamp/pignlproc/blob/master/examples/nerd-stats/nerd-stats.pig) is currently rather inefficient, because generating the Ngrams requires parsing through each article multiple times to generate all possible surface forms up to MAX_NGRAM_LENGTH. A better way could be to store each surface form observed as anchor text, then then count the total number of times each string occurred in a second run through the data. This approach could cause memory issues, however, because the set of surface forms is very large (currently 7,154,437 in index).    
-* see [NGramGenerator.java](https://github.com/chrishokamp/pignlproc/blob/master/src/main/java/pignlproc/helpers/NGramGenerator.java) as well 
+        *** see [NGramGenerator.java](https://github.com/chrishokamp/pignlproc/blob/master/src/main/java/pignlproc/helpers/NGramGenerator.java) as well 
 
 - There is a bug somewhere in the tokenization process (may also be in the gtwiki bliki engine) that outputs the token {(...),**(2,3,7,4**)(...)} for the URI http://en.wikipedia.org/wiki/0 where the schema of the bag is {(token1, count1), (token2, count2),...}. This would appear to be the token "2,3,7" with count=4, but we have checked all contexts (via original pages) for this token, and it does not exist. Tokens with commas also are indicative of another issue that could make parsing of the output of scripts such as [indexer_small_cluster.pig](https://github.com/chrishokamp/pignlproc/blob/master/examples/nerd-stats/indexer_small_cluster.pig) more tricky, because the atoms in the tuples are comma-delimited. This is an issue that requires more thought and investigation. 
 
 - The page titles that pignlproc produces do not match the DBpedia URI encoding scheme. When we compare URIs from DBpedia with Wikipedia page titles, we will fail. We will have to encode the latter 
-* [see WikiUtil.scala](http://dbpedia.hg.sourceforge.net/hgweb/dbpedia/extraction_framework/file/138aea041928/core/src/main/scala/org/dbpedia/extraction/util/WikiUtil.scala#l49). This applies to all of the current indexing scripts in pignlproc.     
+        *** [see WikiUtil.scala](http://dbpedia.hg.sourceforge.net/hgweb/dbpedia/extraction_framework/file/138aea041928/core/src/main/scala/org/dbpedia/extraction/util/WikiUtil.scala#l49). This applies to all of the current indexing scripts in pignlproc.     
 
 - Disambiguation pages are included in the sf → {(URI)} index
 
