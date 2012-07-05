@@ -38,14 +38,15 @@ export PATH=/home/chris/programs/pig-0.10.0/bin:$PATH
 ```
 
 4. You're now ready to test in local mode.
-There are seven parameters that you'll need to supply to Pig - these are required for both local and distributed mode:   
+There are eight parameters that you'll need to supply to Pig - these are required for both local and distributed mode:   
 $DIR - the directory where the output files should be stored       
 $STOPLIST_PATH - the path to the directory containing the stoplist in HDFS, or on your local filesystem    
 $STOPLIST_NAME - the filename of the stoplist    
 $INPUT - the location of the wikipedia XML dump (see below for more info)    
 $MIN_COUNT - the minumum count for a token to be included in the index (i.e. '2' means that all counts >= 2 will be included)      
 $PIGNLPROC_JAR - the location of the pignlproc jar        
-$LANG - the language of the Wikidump (only English (en) is currently supported)        
+$LANG - the language of the Wikidump (only English (en) is currently supported) 
+$MAX_SPAN_LENGTH - the maximum length for a paragraph span       
 
    To test in local mode, run **examples/nerd-stats/indexer_small_cluster.pig** using parameters similar to the following:   
    From top dir of pignlproc:    
