@@ -15,14 +15,14 @@ This page was created to track the TODO list for Hadoop indexing using Apache Pi
 ## Issues
 
 
-The calculation of 'keyphraseness' in [nerd-stats.pig](https://github.com/chrishokamp/pignlproc/blob/master/examples/nerd-stats/nerd-stats.pig) is currently rather inefficient, because generating the Ngrams requires parsing through each article multiple times to generate all possible surface forms up to MAX_NGRAM_LENGTH. A better way could be to store each surface form observed as anchor text, then then count the total number of times each string occurred in a second run through the data. This approach could cause memory issues, however, because the set of surface forms is very large (currently 7,154,437 in index).    
+--> The calculation of 'keyphraseness' in [nerd-stats.pig](https://github.com/chrishokamp/pignlproc/blob/master/examples/nerd-stats/nerd-stats.pig) is currently rather inefficient, because generating the Ngrams requires parsing through each article multiple times to generate all possible surface forms up to MAX_NGRAM_LENGTH. A better way could be to store each surface form observed as anchor text, then then count the total number of times each string occurred in a second run through the data. This approach could cause memory issues, however, because the set of surface forms is very large (currently 7,154,437 in index).    
 * see [NGramGenerator.java](https://github.com/chrishokamp/pignlproc/blob/master/src/main/java/pignlproc/helpers/NGramGenerator.java) as well 
 
 
-The page titles that pignlproc produces do not match the DBpedia URI encoding scheme [3]. When we compare URIs of the dataset just mentioned with the Wikipedia page titles, we will fail. We will have to encode the latter 
+--> The page titles that pignlproc produces do not match the DBpedia URI encoding scheme [3]. When we compare URIs of the dataset just mentioned with the Wikipedia page titles, we will fail. We will have to encode the latter 
 * [see WikiUtil.scala](http://dbpedia.hg.sourceforge.net/hgweb/dbpedia/extraction_framework/file/138aea041928/core/src/main/scala/org/dbpedia/extraction/util/WikiUtil.scala#l49).    
  
-Disambiguation pages are included in the sf → {(URI)} index
+--> Disambiguation pages are included in the sf → {(URI)} index
 
 Notes on compression:
 -- using compression in intermediary files --> the following options generally work, and may substantially decrease the space taken up by the intermediate output of mappers, but may also significantly slow down clusters where gzip decompression is a bottleneck:   
