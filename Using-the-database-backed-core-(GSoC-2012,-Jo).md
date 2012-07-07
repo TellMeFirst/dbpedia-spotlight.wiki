@@ -49,10 +49,22 @@ When creating the in-memory version, the import should be run with enough Heap s
 	 19M tokens.mem
 	4.4G context.mem
 
+The memory consumption after loading each store (the stores are loaded one after the other):
+
+| Store                      | Used heap space
+| ---------------------------| -----------------:
+| 1. MemorySurfaceFormStore  | 798MB
+| 2. MemoryResourceStore     | 1526MB
+| 3. MemoryCandidateMapStore | 2188MB
+| 4. MemoryTokenStore        | 2016MB
+| 5. MemoryContextStore      | 6762MB
+
 # Using the data
 
 All data stores follow the interfaces in `org.dbpedia.spotlight.db.model`.
 The elements in a data store can usually be queried by their internal ID or by their name (e.g. the URI without prefix for DBpedia resources):
+
+## Interfaces
 
 	ResourceStore
 	  def getResource(id: Int): DBpediaResource
@@ -121,3 +133,11 @@ and for using __only TF*ICF__ :
 The accuracy for TF*ICF only is very low, it is likely that there are still issues with the calculation of the TF*ICF score.
 
 Evaluations including TF*ICF will be added here as soon as I have re-estimated the weights for mixing the prior and the TF*ICF score.
+
+
+# Issues and TODO
+
+- re-estimate the weights for the disambiguator, combine the scores using a log-linear model?
+- the disk-based stores still need work
+- 
+
