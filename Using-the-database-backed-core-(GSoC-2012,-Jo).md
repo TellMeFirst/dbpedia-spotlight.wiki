@@ -116,6 +116,8 @@ The following table shows the time performance on the Wikify dataset (this is no
 
 ## Evaluation
 
+*Update: Note that the test dataset still contains disambiguation pages and redirects are not all resolved, so the final result will be slightly better than the results below. I will update the results once I have rebased my branch and can run the latest evaluation.*
+
 The accuracy and global MRR for __only  P(res|sf)__ derived from the pig data and using the Wikify dataset:
 
 	Disambiguator: Database-backed 2 Step TF*ICF disambiguator (k=0)
