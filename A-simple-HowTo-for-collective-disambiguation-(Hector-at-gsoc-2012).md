@@ -35,7 +35,7 @@ __NOTE: The date generation will take quite a few hours, remember to backup freq
 
 To shorten the running time, the current implementation finish all basic graph and semantic calculation at indexing time. There are a few steps need to be run to generate all the files.
 
-Or you can download my graph files here (Not ready yet).
+Or you can download my graph files here: http://dl.dropbox.com/u/9546713/downloads/graph.tar.gz
 
 1. Generate occs.tsv using ```ExtractOccsFromWikipedia```
 ```
