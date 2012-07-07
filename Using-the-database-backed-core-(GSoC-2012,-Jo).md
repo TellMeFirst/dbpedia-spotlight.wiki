@@ -140,4 +140,4 @@ Evaluations including TF*ICF will be added here as soon as I have re-estimated t
 - re-estimate the weights for the disambiguator, try to combine the scores using a log-linear model?
 - the disk-based stores still need some work
 - WikipediaToDBpediaClosure should ultimately be moved to Pig
-- 
+- check and improve performance of TF*ICF calculation
