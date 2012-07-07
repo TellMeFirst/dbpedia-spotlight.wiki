@@ -1,5 +1,6 @@
 This page describes the workflow and steps on how to run the collective disambiguation module on this [branch] (https://github.com/hunterhector/dbpedia-spotlight). Please note that the module is currently under experimental and subject to change. The module was tested on ARCH-3.3.8.1. The pig scripts were only tested on a pseudo-distributive mode.
 
+
 ## Prerequisites (based on the testing environment)
 The followings are the settings of the tested environment:
 
@@ -30,6 +31,8 @@ git clone https://github.com/hunterhector/dbpedia-spotlight
     * The other properties directories are all relevant paths to the root directory ```org.dbpedia.spotlight.graph.dir```. The simple way is to leave them as they are.
 
 ## Graph generation
+__NOTE: The date generation will take quite a few hours, remember to backup frequently to prevent lost of work__
+
 To shorten the running time, the current implementation finish all basic graph and semantic calculation at indexing time. There are a few steps need to be run to generate all the files.
 
 Or you can download my graph files here (Not ready yet).
