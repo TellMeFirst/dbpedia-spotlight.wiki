@@ -49,7 +49,7 @@ When creating the in-memory version, the import should be run with enough Heap s
 	 19M tokens.mem
 	4.4G context.mem
 
-The memory consumption after loading each store (the stores are loaded one after the other):
+The data (except for context.mem) can be downloaded [here](https://www.dropbox.com/sh/k0b9qavy57h1i1p/7S2wRIlRov). The memory consumption after loading each store (the stores are loaded one after the other):
 
 | Store                      | Used heap space
 | ---------------------------| -----------------:
