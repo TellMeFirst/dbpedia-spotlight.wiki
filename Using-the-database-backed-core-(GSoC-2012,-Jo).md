@@ -1,4 +1,8 @@
-The current version of the database-backed core can be found in my branch: [dbpedia-spotlight-db](https://github.com/jodaiber/dbpedia-spotlight-db)
+***
+
+The current version of the database-backed core can be found in my branch: [**dbpedia-spotlight-db**](https://github.com/jodaiber/dbpedia-spotlight-db)
+
+***
 
 # Data Import
 
@@ -86,7 +90,7 @@ Disk-based stores can be used like this:
 The `ParagraphDisambiguator` [DBTwoStepDisambiguator](https://github.com/jodaiber/dbpedia-spotlight-db/blob/master/core/src/main/scala/org/dbpedia/spotlight/db/DBTwoStepDisambiguator.scala) relies only on the Store interfaces defined above and uses TF*ICF as the [measure for context similarity](https://github.com/jodaiber/dbpedia-spotlight-db/blob/master/core/src/main/scala/org/dbpedia/spotlight/db/similarity/TFICFSimilarity.scala). 
 
 
-## Performance and Evaluation
+## Performance and Early Results
 
 The following table shows the time performance on the Wikify dataset (this is not a thorough evaluation, but an indication, so the table shows only a single run). TF*ICF was calculated only for the best k candidates for each surface form, as measured by the prior probability of the candidate P(res|sf).
 
