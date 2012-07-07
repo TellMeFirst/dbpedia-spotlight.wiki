@@ -92,7 +92,7 @@ The `ParagraphDisambiguator` [DBTwoStepDisambiguator](https://github.com/jodaibe
 
 ## Performance and Early Results
 
-The following table shows the time performance on the Wikify dataset (this is not a thorough evaluation, but an indication, so the table shows only a single run). TF*ICF was calculated only for the best k candidates for each surface form, as measured by the prior probability of the candidate P(res|sf).
+The following table shows the time performance on the Wikify dataset (this is not a thorough evaluation but an indication, so the table shows only a single run each). TF*ICF was calculated only for the best k candidates for each surface form, as measured by the prior probability of the candidate P(res|sf).
 
 | k                   | dataset                                         | time |
 | ------------------- | ----------------------------------------------- | -----:
@@ -104,11 +104,20 @@ The following table shows the time performance on the Wikify dataset (this is no
 
 ## Evaluation
 
-The accuracy and global MRR for only the prior probability derived from the pig data and using the Wikify dataset:
+The accuracy and global MRR for __only  P(res|sf)__ derived from the pig data and using the Wikify dataset:
 
-	Disambiguator: Database-backed 2 Step TF*ICF disambiguator
+	Disambiguator: Database-backed 2 Step TF*ICF disambiguator (k=0)
 	Correct URI not found = 115 / 706 = 0.163
 	Accuracy = 528 / 706 = 0.748
 	Global MRR: 0.7808735541769214
+
+and for using __only TF*ICF__ :
+
+	Disambiguator: Database-backed 2 Step TF*ICF disambiguator
+	Correct URI not found = 123 / 706 = 0.174
+	Accuracy = 356 / 706 = 0.504
+	Global MRR: 0.6227541921588945
+
+The accuracy for TF*ICF only is very low, it is likely that there are still issues with the calculation of the TF*ICF score.
 
 Evaluations including TF*ICF will be added here as soon as I have re-estimated the weights for mixing the prior and the TF*ICF score.
