@@ -1,0 +1,80 @@
+The current version of the database-backed core can be found in my branch: [dbpedia-spotlight-db](https://github.com/jodaiber/dbpedia-spotlight-db)
+
+# Data Import
+
+## Data Sources
+There are Source objects for the following datasets in `org.dbpedia.spotlight.db.io`:
+
+| Data                        | Required datasets  (pig only) | Required objects |
+| --------------------------- | ----------------------------- | -----------------:
+| SurfaceForm                 | sfCounts, phrasesCounts       ||
+| DBpediaResource             | uriCounts, instanceTypes.tsv  | [WikipediaToDBPediaClosure](https://github.com/jodaiber/dbpedia-spotlight-db/blob/master/index/src/main/scala/org/dbpedia/spotlight/db/WikipediaToDBPediaClosure.scala) |
+| CandidateMap                | pairCounts                    | [WikipediaToDBPediaClosure](https://github.com/jodaiber/dbpedia-spotlight-db/blob/master/index/src/main/scala/org/dbpedia/spotlight/db/WikipediaToDBPediaClosure.scala), SurfaceFormStore, ResourceStore |
+| Tokens                      | token_counts*.tsv             | |
+| TokenOccurrences            | token_counts*.tsv             | [WikipediaToDBPediaClosure](https://github.com/jodaiber/dbpedia-spotlight-db/blob/master/index/src/main/scala/org/dbpedia/spotlight/db/WikipediaToDBPediaClosure.scala), TokenStore  |
+
+- the file `instanceTypes.tsv` contains DBpedia, Schema.org and Freebase types for each DBpediaResource, it is produced by [types.sh](https://github.com/jodaiber/dbpedia-spotlight-db/blob/master/index/src/main/scripts/DBpediaResource/types.sh).
+- each source can be created from the legacy files (TSV) or from Pig (note however, that the pig version are more up-to-date).
+
+## Indexers
+
+The interfaces for indexing the data sources are specified in `org.dbpedia.spotlight.model` in the index module. There are currently two indexers implementing the interfaces:
+
+- in-memory indexer (`org.dbpedia.spotlight.db.MemoryStoreIndexer`, uses Kryo for serializiation)
+- disk-based indexer (`org.dbpedia.spotlight.db.JDBMStoreIndexer`, uses [JDBM3](https://github.com/jankotek/JDBM3), but this is still in development since I focused on having a running in-memory version first)
+
+### Running the import
+
+Currently, there are two Scala objects for running the import: `org.dbpedia.spotlight.db.ImportPig`, `org.dbpedia.spotlight.db.ImportTSV`, which need to have the correct data paths and can be run with:
+
+	mvn exec:java -pl index -Dexec.mainClass=org.dbpedia.spotlight.db.ImportPig
+
+(needs mvn package first but has less overhead) or
+
+	mvn scala:run -DmainClass=org.dbpedia.spotlight.db.ImportPig
+
+The full pig-based import takes about 1.5h (mainly due to reading the token occurrence file) for in-memory and 6-7h for disk-based.
+
+### Creating the in-memory version
+When creating the in-memory version, the import should be run with enough Heap space. SurfaceForms, DBpediaResource, CandidateMap can be run with `-Xmx5GB` or `-Xmx6GB`, but TokenOccurrences should be run with at least `-Xmx12GB`. The resulting serialized files will be written to disk and require ~7GB of memory when fully loaded (`-Xmx10GB` worked well for me).
+
+	135M sf.mem
+	187M res.mem
+	204M candmap.mem
+	 19M tokens.mem
+	4.4G context.mem
+
+# Using the data
+
+All data stores follow the interfaces in `org.dbpedia.spotlight.db.model`. As an example, the CandidateMapStore interface defines:
+
+	def getCandidates(surfaceform: SurfaceForm): Set[Candidate]
+
+The elements in a store can usually be queried by their internal ID or by their name (e.g. the URI without prefix for DBpedia resources):
+
+	def getResource(id: Int): DBpediaResource
+	def getResourceByName(name: String): DBpediaResource
+
+## Using the in-memory stores
+
+The in-memory stores can be used as follows:
+
+	val sfStore = MemoryStore.loadSurfaceFormStore(new FileInputStream("data/sf.mem"))
+	val cm = MemoryStore.loadCandidateMapStore(new FileInputStream("data/candmap.mem"), resStore)
+	[...]
+
+Disk-based stores can be used like this:
+
+	val diskContext = new DiskContextStore("data/context.disk")
+
+# Databased-backed TF*ICF disambiguator
+
+The `ParagraphDisambiguator` [DBTwoStepDisambiguator](https://github.com/jodaiber/dbpedia-spotlight-db/blob/master/core/src/main/scala/org/dbpedia/spotlight/db/DBTwoStepDisambiguator.scala) relies only on the Store interfaces defined above and uses TF*ICF as the [measure for context similarity](https://github.com/jodaiber/dbpedia-spotlight-db/blob/master/core/src/main/scala/org/dbpedia/spotlight/db/similarity/TFICFSimilarity.scala)
+
+## Performance
+
+...
+
+## Evaluation
+
+...
