@@ -8,13 +8,14 @@ There are Source objects for the following datasets in `org.dbpedia.spotlight.db
 | Data                        | Required datasets  (pig only) | Required objects |
 | --------------------------- | ----------------------------- | -----------------:
 | SurfaceForm                 | sfCounts, phrasesCounts       ||
-| DBpediaResource             | uriCounts, instanceTypes.tsv  | [WikipediaToDBPediaClosure](https://github.com/jodaiber/dbpedia-spotlight-db/blob/master/index/src/main/scala/org/dbpedia/spotlight/db/WikipediaToDBPediaClosure.scala) |
-| CandidateMap                | pairCounts                    | [WikipediaToDBPediaClosure](https://github.com/jodaiber/dbpedia-spotlight-db/blob/master/index/src/main/scala/org/dbpedia/spotlight/db/WikipediaToDBPediaClosure.scala), SurfaceFormStore, ResourceStore |
+| DBpediaResource             | uriCounts, instanceTypes.tsv  | [WikipediaToDBpediaClosure](https://github.com/jodaiber/dbpedia-spotlight-db/blob/master/index/src/main/scala/org/dbpedia/spotlight/db/WikipediaToDBPediaClosure.scala) |
+| CandidateMap                | pairCounts                    | [WikipediaToDBpediaClosure](https://github.com/jodaiber/dbpedia-spotlight-db/blob/master/index/src/main/scala/org/dbpedia/spotlight/db/WikipediaToDBPediaClosure.scala), SurfaceFormStore, ResourceStore |
 | Tokens                      | token_counts*.tsv             | |
-| TokenOccurrences            | token_counts*.tsv             | [WikipediaToDBPediaClosure](https://github.com/jodaiber/dbpedia-spotlight-db/blob/master/index/src/main/scala/org/dbpedia/spotlight/db/WikipediaToDBPediaClosure.scala), TokenStore  |
+| TokenOccurrences            | token_counts*.tsv             | [WikipediaToDBpediaClosure](https://github.com/jodaiber/dbpedia-spotlight-db/blob/master/index/src/main/scala/org/dbpedia/spotlight/db/WikipediaToDBPediaClosure.scala), TokenStore  |
 
 - the file `instanceTypes.tsv` contains DBpedia, Schema.org and Freebase types for each DBpediaResource, it is produced by [types.sh](https://github.com/jodaiber/dbpedia-spotlight-db/blob/master/index/src/main/scripts/DBpediaResource/types.sh).
 - each source can be created from the legacy files (TSV) or from Pig (note however, that the pig version are more up-to-date).
+- WikipediaToDBpediaClosure converts the Wikipedia URL to the DBpedia format and then follows the transitive closure of redirects in DBpedia to the final URI. If the DBpedia resource is a disambiguation page, it throws a `NotADBpediaResourceException`. This class requires the DBpedia triple files `redirects_en.nt` and `disambiguations_en.nt`.
 
 ## Indexers
 
@@ -46,14 +47,27 @@ When creating the in-memory version, the import should be run with enough Heap s
 
 # Using the data
 
-All data stores follow the interfaces in `org.dbpedia.spotlight.db.model`. As an example, the CandidateMapStore interface defines:
-
-	def getCandidates(surfaceform: SurfaceForm): Set[Candidate]
-
+All data stores follow the interfaces in `org.dbpedia.spotlight.db.model`.
 The elements in a store can usually be queried by their internal ID or by their name (e.g. the URI without prefix for DBpedia resources):
 
-	def getResource(id: Int): DBpediaResource
-	def getResourceByName(name: String): DBpediaResource
+	ResourceStore
+	  def getResource(id: Int): DBpediaResource
+	  def getResourceByName(name: String): DBpediaResource
+	
+	SurfaceFormStore
+	  def getSurfaceForm(surfaceform: String): SurfaceForm
+	
+	CandidateMapStore
+	  def getCandidates(surfaceform: SurfaceForm): Set[Candidate]
+	
+	TokenStore
+	  def getToken(token: String): Token
+	  def getTokenByID(id: Int): Token
+	
+	ContextStore
+	  def getContextCount(resource: DBpediaResource, token: Token): Int
+	  def getContextCounts(resource: DBpediaResource): Map[Token, Int]
+
 
 ## Using the in-memory stores
 
@@ -67,14 +81,14 @@ Disk-based stores can be used like this:
 
 	val diskContext = new DiskContextStore("data/context.disk")
 
-# Databased-backed TF*ICF disambiguator
+# Database-backed TF*ICF disambiguator
 
-The `ParagraphDisambiguator` [DBTwoStepDisambiguator](https://github.com/jodaiber/dbpedia-spotlight-db/blob/master/core/src/main/scala/org/dbpedia/spotlight/db/DBTwoStepDisambiguator.scala) relies only on the Store interfaces defined above and uses TF*ICF as the [measure for context similarity](https://github.com/jodaiber/dbpedia-spotlight-db/blob/master/core/src/main/scala/org/dbpedia/spotlight/db/similarity/TFICFSimilarity.scala)
+The `ParagraphDisambiguator` [DBTwoStepDisambiguator](https://github.com/jodaiber/dbpedia-spotlight-db/blob/master/core/src/main/scala/org/dbpedia/spotlight/db/DBTwoStepDisambiguator.scala) relies only on the Store interfaces defined above and uses TF*ICF as the [measure for context similarity](https://github.com/jodaiber/dbpedia-spotlight-db/blob/master/core/src/main/scala/org/dbpedia/spotlight/db/similarity/TFICFSimilarity.scala). 
+
 
 ## Performance
 
-...
+
 
 ## Evaluation
 
-...
