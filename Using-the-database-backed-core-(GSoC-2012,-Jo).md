@@ -15,7 +15,7 @@ There are Source objects for the following datasets in `org.dbpedia.spotlight.db
 
 - the file `instanceTypes.tsv` contains DBpedia, Schema.org and Freebase types for each DBpediaResource, it is produced by [types.sh](https://github.com/jodaiber/dbpedia-spotlight-db/blob/master/index/src/main/scripts/DBpediaResource/types.sh).
 - each source can be created from the legacy files (TSV) or from Pig (note however, that the pig version are more up-to-date).
-- WikipediaToDBpediaClosure converts the Wikipedia URL to the DBpedia format and then follows the transitive closure of redirects in DBpedia to the final URI. If the DBpedia resource is a disambiguation page, it throws a `NotADBpediaResourceException`. This class requires the DBpedia triple files `redirects_en.nt` and `disambiguations_en.nt`.
+- `WikipediaToDBpediaClosure` converts the Wikipedia URL to the DBpedia format and then follows the transitive closure of redirects in DBpedia to the final URI. If the DBpedia resource is a disambiguation page, it throws a `NotADBpediaResourceException`. This class requires the DBpedia triple files `redirects_en.nt` and `disambiguations_en.nt`.
 
 ## Indexers
 
@@ -37,7 +37,7 @@ Currently, there are two Scala objects for running the import: `org.dbpedia.spot
 The full pig-based import takes about 1.5h (mainly due to reading the token occurrence file) for in-memory and 6-7h for disk-based.
 
 ### Creating the in-memory version
-When creating the in-memory version, the import should be run with enough Heap space. SurfaceForms, DBpediaResource, CandidateMap can be run with `-Xmx5GB` or `-Xmx6GB`, but TokenOccurrences should be run with at least `-Xmx12GB`. The resulting serialized files will be written to disk and require ~7GB of memory when fully loaded (`-Xmx10GB` worked well for me).
+When creating the in-memory version, the import should be run with enough Heap space. SurfaceForms, DBpediaResource, CandidateMap can be run with `-Xmx5GB` or `-Xmx6GB`, but TokenOccurrences should be run with at least `-Xmx12GB`. The resulting serialized files will be written to disk and require ~7GB of memory when fully loaded (`-Xmx10GB` worked well for me). The following files will be written to disk:
 
 	135M sf.mem
 	187M res.mem
@@ -48,7 +48,7 @@ When creating the in-memory version, the import should be run with enough Heap s
 # Using the data
 
 All data stores follow the interfaces in `org.dbpedia.spotlight.db.model`.
-The elements in a store can usually be queried by their internal ID or by their name (e.g. the URI without prefix for DBpedia resources):
+The elements in a data store can usually be queried by their internal ID or by their name (e.g. the URI without prefix for DBpedia resources):
 
 	ResourceStore
 	  def getResource(id: Int): DBpediaResource
@@ -74,7 +74,7 @@ The elements in a store can usually be queried by their internal ID or by their 
 The in-memory stores can be used as follows:
 
 	val sfStore = MemoryStore.loadSurfaceFormStore(new FileInputStream("data/sf.mem"))
-	val cm = MemoryStore.loadCandidateMapStore(new FileInputStream("data/candmap.mem"), resStore)
+	val candMap = MemoryStore.loadCandidateMapStore(new FileInputStream("data/candmap.mem"), resStore)
 	[...]
 
 Disk-based stores can be used like this:
@@ -86,9 +86,25 @@ Disk-based stores can be used like this:
 The `ParagraphDisambiguator` [DBTwoStepDisambiguator](https://github.com/jodaiber/dbpedia-spotlight-db/blob/master/core/src/main/scala/org/dbpedia/spotlight/db/DBTwoStepDisambiguator.scala) relies only on the Store interfaces defined above and uses TF*ICF as the [measure for context similarity](https://github.com/jodaiber/dbpedia-spotlight-db/blob/master/core/src/main/scala/org/dbpedia/spotlight/db/similarity/TFICFSimilarity.scala). 
 
 
-## Performance
+## Performance and Evaluation
 
+The following table shows the time performance on the Wikify dataset (this is not a thorough evaluation, but an indication, so the table shows only a single run). TF*ICF was calculated only for the best k candidates for each surface form, as measured by the prior probability of the candidate P(res|sf).
 
+| k                   | dataset                                         | time |
+| ------------------- | ----------------------------------------------- | -----:
+| 0 (uses only prior) | Wikify, 50 paragraphs, 706 disambiguations      | 6 sec
+| 10                  | Wikify, 50 paragraphs, 706 disambiguations      | 18 sec
+| 25                  | Wikify, 50 paragraphs, 706 disambiguations      | 47 sec
+| 50                  | Wikify, 50 paragraphs, 706 disambiguations      | 109 sec
+| 100                 | Wikify, 50 paragraphs, 706 disambiguations      | 244 sec
 
 ## Evaluation
 
+The accuracy and global MRR for only the prior probability derived from the pig data and using the Wikify dataset:
+
+	Disambiguator: Database-backed 2 Step TF*ICF disambiguator
+	Correct URI not found = 115 / 706 = 0.163
+	Accuracy = 528 / 706 = 0.748
+	Global MRR: 0.7808735541769214
+
+Evaluations including TF*ICF will be added here as soon as I have re-estimated the weights for mixing the prior and the TF*ICF score.
