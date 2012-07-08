@@ -26,7 +26,7 @@ This page was created to track the TODO list for Hadoop indexing using Apache Pi
 - The page titles that pignlproc produces do not match the DBpedia URI encoding scheme. When we compare URIs from DBpedia with Wikipedia page titles, we will fail. We will have to encode the latter 
         *** [see WikiUtil.scala](http://dbpedia.hg.sourceforge.net/hgweb/dbpedia/extraction_framework/file/138aea041928/core/src/main/scala/org/dbpedia/extraction/util/WikiUtil.scala#l49). This applies to all of the current indexing scripts in pignlproc.     
 
-- Disambiguation pages are included in the sf → {(URI)} index
+- Disambiguation pages are included in the sf → {(URI)} and the URI → {(contextToken,count)} datasets 
 
 Notes on compression:
 - **using compression in intermediary files** --> the following options generally work, and may substantially decrease the space taken up by the intermediate output of mappers, but may also significantly slow down clusters where gzip decompression is a bottleneck:   
