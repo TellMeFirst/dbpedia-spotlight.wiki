@@ -1,5 +1,7 @@
 This page was created to track the TODO list for Hadoop indexing using Apache Pig, and to document known issues.
 
+We might want to fork pignlproc inside the dbpedia-spotlight account. Then, when someone wants to work on one of the things below, a GitHub issue can be opened and assigned. Or we could move all these things into GitHub issues anyways.
+
 ## TODO   
 - Refactor scripts to eliminate duplicate code (making use of macros & imports where possible), and eliminate any non-essential scripts from repo     
 - Create default config file to simplify indexing for new users      
