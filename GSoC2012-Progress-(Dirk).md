@@ -155,11 +155,11 @@ Results on new corpus from portals:
 - training of the model (can be found on biggy, deployed on rest server)
 
 ### July 04, 2012
-- implementation of another occ splitting method, which is semi-supervised
-  1) assign occurences of resources that obviously belong to a certain topic (using keywords for each topic and match them against resource names)
-  2) train a topical classifier on these assigned occurences
-  3) split occurences using the trained model
-  4) repeat steps 2-3 for specified number of iterations
+- implementation of another occ splitting method, which is semi-supervised  
+  1.  assign occurences of resources that obviously belong to a certain topic (using keywords for each topic and match them against resource names)
+  2.  train a topical classifier on these assigned occurences
+  3.  split occurences using the trained model
+  4.  repeat steps 2-3 for specified number of iterations
 
 ### July 05, 2012
 - meeting with pablo
