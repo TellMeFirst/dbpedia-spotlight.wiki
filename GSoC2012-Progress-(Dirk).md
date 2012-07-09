@@ -148,7 +148,7 @@ Results on new corpus from portals:
 
 ### June 26, 2012
 - trained final model before midterm evaluations
-- implemented  and executed splitting of not yet to topics assigned occs utilizing the trained 
+- implemented  and executed splitting of not yet to topics assigned occs utilizing the trained model 
 
 ### July 03, 2012
 - implemented multilabel topical classification (training a model for each topic)
