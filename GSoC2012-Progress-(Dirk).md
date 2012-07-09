@@ -154,6 +154,20 @@ Results on new corpus from portals:
 - implemented multilabel topical classification (training a model for each topic)
 - training of the model (can be found on biggy, deployed on rest server)
 
+### July 04, 2012
+- implementation of another occ splitting method, which is semi-supervised
+  1) assign occurences of resources that obviously belong to a certain topic (using keywords for each topic and match them against resource names)
+  2) train a topical classifier on these assigned occurences
+  3) split occurences using the trained model
+  4) repeat steps 2-3 for specified number of iterations
+
+### July 05, 2012
+- meeting with pablo
+- training on new occurences split -> results look really good 
+
+### July 07, 2012
+- implementation of rss-feed and incremental training, not yet tested
+
 ## Workflow
 
 ### Corpus Generation
@@ -166,7 +180,7 @@ Results on new corpus from portals:
   - Args= $INDEX_CONFIG_FILE | output/occs.tsv
 - sort -t $'\t' -k2,2 -k1,1 output/occs.tsv > output/occs.uriSorted.tsv
 
-#### Topic Selection and Topical Category Assignment
+#### Topic Selection and Topical Category Assignment  (just needed for indirect splitting)
 Either handpicked or from clustering. This part explains creation of category (word vector) corpus for clustering.
 
 - [WriteCategoryCorpus](https://github.com/D9891/dbpedia-spotlight/blob/master/index/src/main/scala/org/dbpedia/spotlight/topic/wikipedia/WriteCategoryCorpus.scala) -- write temporary vector file
@@ -182,7 +196,7 @@ Either handpicked or from clustering. This part explains creation of category (w
 - shuf -o shuffled.scaled.category.corpus scaled.category.corpus
 - download and install [vowpal](https://github.com/JohnLangford/vowpal_wabbit/wiki/Latent-Dirichlet-Allocation) and define path to executable in the indexing.properties
 
-#### Hierarchy Flattening
+#### Hierarchy Flattening (just needed for indirect splitting)
 ##### Handpicked topics
 - [FlattenWikipediaHierarchy](https://github.com/D9891/dbpedia-spotlight/blob/master/index/src/main/scala/org/dbpedia/spotlight/topic/wikipedia/flattening/FlattenWikipediaHierarchy.scala) (**OLD**)
   - Args= articles_categories.nt | outputDir  | maximal depth [ | categories file path ]
@@ -194,21 +208,28 @@ Either handpicked or from clustering. This part explains creation of category (w
   - Args= vowpal input file created by WriteCategoryCorpus | vowpal rest-input file created by WriteCategoryCorpus | rest.categories.list from WriteCategoryCorpus  | categories.list from WriteCategoryCorpus  | path where flattened hierarchy should be written | path to temporary working directory
   - this process will cluster the input and automatically assign labels to clusters or recluster if label assignment is too fuzzy
 
-##### From obvious candidates and subsequently trained model
+##### From obvious categories and subsequently trained model
 - [FlattenHierarchyByTopics](https://github.com/D9891/dbpedia-spotlight/blob/master/index/src/main/scala/org/dbpedia/spotlight/topic/wikipedia/flattening/FlattenHierarchyByTopics.scala)
   - best approach, see June 22-26 above for closer description
   - path to indexing properties, path to training corpus, path to training corpus' categories, path to evaluation corpus, path to evaluation corpus' categories, path to temporary dir, confidence threshold for assigning a category to a topic (should be high, prob. at least 0.8)
 
 #### Topic Corpus Generation 
-(for the time being, classes can be found at org.dbpedia.spotlight.topic.wikipedia )
+##### Utilizing flattened hierarchy (indirect splitting through wikipedia categories)
 
-- [SplitOccsByTopics](https://github.com/D9891/dbpedia-spotlight/blob/master/index/src/main/scala/org/dbpedia/spotlight/topic/wikipedia/SplitOccsByTopics.scala)
+- [SplitOccsByTopics](https://github.com/D9891/dbpedia-spotlight/blob/master/index/src/main/scala/org/dbpedia/spotlight/topic/SplitOccsByTopics.scala)
   - Args=  indexing.properties | path to sorted occs file | path to output directory
-- [GenerateWikiTopicCorpus] (https://github.com/D9891/dbpedia-spotlight/blob/master/index/src/main/scala/org/dbpedia/spotlight/topic/wikipedia/GenerateWikiTopicCorpus.scala)
-  - Args= indexing.properties | path to splitted occs | number of examples per category | output file (corpus.tsv)
+
+##### Without flattened hierarchy (direct splitting)
+- [SplitOccsSemiSupervised](https://github.com/D9891/dbpedia-spotlight/blob/master/index/src/main/scala/org/dbpedia/spotlight/topic/SplitOccsSemiSupervised.scala)
+  - Args=  1st: indexing.properties 2nd: path to (sorted) occs file, 3rd: temporary path (same partition as output), 4th: minimal confidence of assigning an occ to a topic, 5th: #iterations, 6th: path to output directory
+
+##### Corpus Generation
+- [GenerateOccTopicCorpus] (https://github.com/D9891/dbpedia-spotlight/blob/master/index/src/main/scala/org/dbpedia/spotlight/topic/GenerateOccTopicCorpus.scala)
+  - Args= indexing.properties | path to splitted occs | number of examples per category (<= 0, maximum number) | output file (corpus.tsv) [| 'false', if generation without flattened hierarchy]
 - shuf corpus.tsv > shuffled_corpus.tsv
 - [TextCorpusToInputCorpus] (https://github.com/D9891/dbpedia-spotlight/blob/master/index/src/main/scala/org/dbpedia/spotlight/topic/convert/TextCorpusToInputCorpus.scala)
   - Args= -i input-file/directory, -o outputdir, -d dictionary file, -c categoryinfo file, -a if tagged (with topic: "topic23\tthis is example blablabla...), -s if testset, -t if data should be transformed, -ct type of corpus ('arff' or default:'vowpal')
+
 
 ### Training
 #### [SingleLabelClassifier](https://github.com/D9891/dbpedia-spotlight/blob/master/core/src/main/scala/org/dbpedia/spotlight/topic/WekaSingleLabelClassifier.scala)
