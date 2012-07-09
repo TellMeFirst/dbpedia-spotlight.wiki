@@ -185,7 +185,7 @@ Results on new corpus from portals:
 #### Topic Selection and Topical Category Assignment  (just needed for indirect splitting)
 Either handpicked or from clustering. This part explains creation of category (word vector) corpus for clustering.
 
-- [WriteCategoryCorpus](https://github.com/D9891/dbpedia-spotlight/blob/master/index/src/main/scala/org/dbpedia/spotlight/topic/wikipedia/WriteCategoryCorpus.scala) -- write temporary vector file
+- [ExtractCategoryCorpus](https://github.com/D9891/dbpedia-spotlight/blob/master/index/src/main/scala/org/dbpedia/spotlight/topic/wikipedia/flattening/ExtractCategoryCorpus.scala) -- write temporary vector file
   - Args = "extract" | path to sorted articles_categories.nt | path to sorted occs | output path of temporary wordvectors | offset
   - there was a problem between the 29.200.000-th and 29.700.000-th occ -- solution extract until 29.200.000 occs then extract from (offset=) 29.700.000 th occ
 - sort temporary vectors by first column
