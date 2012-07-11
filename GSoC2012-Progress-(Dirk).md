@@ -170,6 +170,10 @@ Results on new corpus from portals:
 ### July 07, 2012
 - implementation of rss-feed and incremental training, not yet tested
 
+### July 08-10, 2012
+- integration of wikifeed
+- tested implemented feed framework within dbpedia spotlight
+
 ## Workflow
 
 ### Corpus Generation
@@ -239,3 +243,8 @@ Either handpicked or from clustering. This part explains creation of category (w
 
 #### [MultiLabelClassifier](https://github.com/D9891/dbpedia-spotlight/blob/master/core/src/main/scala/org/dbpedia/spotlight/topic/WekaMultiLabelClassifier.scala)
 - mvn scala:run -DmainClass=org.dbpedia.spotlight.topic.WekaMultiLabelClassifier "-DaddArgs=/.../train.corpus.arff|/.../multilabel-model"
+
+### Live
+- [IncrementalTrainer](https://github.com/D9891/dbpedia-spotlight/blob/master/index/src/main/scala/org/dbpedia/spotlight/incremental/IncrementalTrainer.scala)
+  - Args: topical classifier configuration file (like server.properties), topic descriptions (in resources folder), language tag ("en"), rss feed update interval (in ms)
+  - Configuration of Wiki update feed through this [file](https://github.com/D9891/dbpedia-spotlight/blob/master/index/src/main/resources/pedia_uima_harvester/descriptors/CPE/HTTPCR_parser_wst_category_externalConsumer_CPE.xml)
