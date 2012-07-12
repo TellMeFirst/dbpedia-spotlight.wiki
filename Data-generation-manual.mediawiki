@@ -14,6 +14,8 @@ Summary of the data generation guidelines
 For more details on how to run each step, see the latest version of this file:
 https://github.com/dbpedia-spotlight/dbpedia-spotlight/blob/master/bin/index.sh
 
+We are also creating a page to catalog [[Internationalization]] issues.
+
 Finally, if you plan to change the source code, please consider committing it back to our repository so that other people can also benefit from it - and you can be acknowledged as awesome contributor!
 
 === Checking the Generated Data ==== 
