@@ -12,6 +12,7 @@ If you are a **developer**:
 * See some tips on how to [Join the Community](wiki/Joining-the-Community)
 * How to set up your dev environment with [IntelliJ](wiki/Setting-up-IntelliJ-IDEA) or [Eclipse](wiki/Setting-up-eclipse)
 * More [[Installation]] instructions.
+* Want to [use the tool with your own data](Data-generation-manual) or help with [internationalization](Internationalization)?
 
 If you are a **researcher**:
 * [[Publications]]
