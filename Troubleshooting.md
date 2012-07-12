@@ -1,4 +1,3 @@
-
 Some frequently observed errors are collected below.
 
 ## Whatever build error you get, check maven version
@@ -19,12 +18,14 @@ The only required modules for running indexing are: core and index. You can remo
 Error:
   Memory error, heap space
 
-You may need to update your pom.xml with adequate heap space for the dictionary file you are using.
+You may need to update your pom.xml with adequate [heap space](http://docs.oracle.com/cd/E19146-01/821-1834/ggkge/index.html) for the dictionary file you are using.
 
   <properties>
     <heapspace.Xmx.server>-Xmx16g</heapspace.Xmx.server>
   </properties>
   
+
+
 ## How much memory?
 
 The memory requirements are directly tied to your target lexicon, as our most rudimentary implementation loads the entire lexicon into memory in order to speed up spotting.
