@@ -3,6 +3,7 @@ This page was created to track the TODO list for Hadoop indexing using Apache Pi
 We might want to fork pignlproc inside the dbpedia-spotlight account. Then, when someone wants to work on one of the things below, a GitHub issue can be opened and assigned. Or we could move all these things into GitHub issues anyways.
 
 ## TODO   
+- output compressed JSON
 - Refactor scripts to eliminate duplicate code (making use of macros & imports where possible), and eliminate any non-essential scripts from repo     
 - Create default config file to simplify indexing for new users      
 - Allow user-provided language argument to specify the correct analyzer for the given language, optionally including a user-provided Stoplist.     
@@ -16,8 +17,7 @@ We might want to fork pignlproc inside the dbpedia-spotlight account. Then, when
 * Modify [ParsingWikipediaLoader] (https://github.com/chrishokamp/pignlproc/blob/master/src/main/java/pignlproc/storage/ParsingWikipediaLoader.java) to allow bzipped input - some attempts at this have already been made, but enabling compressed input for custom loaders is not as straightforward as it might seem.    
 * Update indexing How-To on DBpedia-Spotlight wiki to reflect new changes in indexing scripts
 * Write quality tests using PigUnit for new classes in pignlproc - [GetCountsLucene](https://github.com/chrishokamp/pignlproc/blob/master/src/main/java/pignlproc/index/GetCountsLucene.java) and [ParagraphsWithLink](https://github.com/chrishokamp/pignlproc/blob/master/src/main/java/pignlproc/evaluation/ParagraphsWithLink.java) especially.      
-* output standard format, preferably JSON 
- 
+
 
 ## Issues
 
