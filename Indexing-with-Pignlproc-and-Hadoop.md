@@ -45,7 +45,7 @@ $STOPLIST_NAME - the filename of the stoplist
 $INPUT - the location of the wikipedia XML dump (see below for more info)    
 $MIN_COUNT - the minumum count for a token to be included in the index (i.e. '2' means that all counts >= 2 will be included)      
 $PIGNLPROC_JAR - the location of the pignlproc jar        
-$LANG - the language of the Wikidump (only English (en) is currently supported) 
+$LANG - the language of the Wikidump (only English (en) is currently supported)     
 $MAX_SPAN_LENGTH - the maximum length for a paragraph span       
 
    To test in local mode, run **examples/nerd-stats/indexer_small_cluster.pig** using parameters similar to the following:   
