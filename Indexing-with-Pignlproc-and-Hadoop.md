@@ -46,7 +46,7 @@ $INPUT - the location of the wikipedia XML dump (see below for more info)
 $MIN_COUNT - the minumum count for a token to be included in the index (i.e. '2' means that all counts >= 2 will be included)      
 $PIGNLPROC_JAR - the location of the pignlproc jar        
 $LANG - the language of the Wikidump (only English (en) is currently supported)     
-$MAX_SPAN_LENGTH - the maximum length for a paragraph span       
+$MAX_SPAN_LENGTH - the maximum length for a paragraph span (in chars)            
 
    To test in local mode, run **examples/nerd-stats/indexer_small_cluster.pig** using parameters similar to the following:   
    From top dir of pignlproc:    
@@ -58,7 +58,7 @@ pig -x local \
 -p PIGNLPROC_JAR=target/pignlproc-0.1.0-SNAPSHOT.jar \    
 -p LANG=en \ 
 -p INPUT=src/test/resources/enwiki-pages-articles-sample.xml \    
--p MIN_COUNT=1 \    
+-p MIN_COUNT=2 \    
 examples/nerd-stats/indexer_small_cluster.pig     
    ```
      -Note: change $DIR if necessary to point to an output dir that works for you, and $STOPLIST_PATH to point to the directory containing your stoplist. When the script finishes, check to $DIR to confirm output.        
@@ -93,7 +93,7 @@ pig \
 -p STOPLIST_PATH=/user/hadoop/input \    
 -p STOPLIST_NAME=stopwords.en.list \    
 -p INPUT=/user/hadoop/wikidump/enwiki-latest-pages-articles.xml \    
--p MIN_COUNT=1 \    
+-p MIN_COUNT=2 \    
 -p PIGNLPROC_JAR=pignlproc-0.1.0-SNAPSHOT.jar \    
 -p LANG=en \      
 -p MAX_SPAN_LENGTH=5000 \        
