@@ -13,3 +13,5 @@ If you would like to run DBpedia Spotlight form an IDE, please see:
 * [[Setting-up-eclipse]]
 
 DBpedia Spotlight can also be used with other datasets, your own text, in custom domains, etc. This will require that you rebuild the models using our [https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Data-generation-manual Data Generation] pipeline.
+
+If you are having problems with the installation, please check our [[Troubleshooting]] page.
