@@ -14,11 +14,12 @@ If you are a **developer**:
 * More [[Installation]] instructions.
 
 If you are a **researcher**:
-* Publications
-* Known uses
+* [[Publications]]
+* [[Known uses]]
 * Related work
 
-If you are a Google Summer of Code student:
+If you are a **Google Summer of Code** student:
+* [[GSoC2012]]
 * [[Warm-up-tasks]]
 
 ## Support and Feedback
@@ -44,14 +45,16 @@ Prof. Dr. [Chris Bizer](http://www.wiwiss.fu-berlin.de/en/institute/pwo/bizer/te
 #### Collaborators
 [Andrés García-Silva](http://grafias.dia.fi.upm.es/Sem4Tags/about.html) (Universidad Politécnica de Madrid), Jul-Dec 2010.
 
-[Rohana Rajapakse](http://www.linkedin.com/pub/rohana-rajapakse/3/9a1/8) (Goss Interactive Ltd.), Oct-2011.
+[Rohana Rajapakse](http://www.linkedin.com/pub/rohana-rajapakse/3/9a1/8) (Goss Interactive Ltd.), Oct-2011, Jun-Jul2012.
 
-#### Google Summer of Code
+Iavor Jelev, May-Jun 2012.
 
-**Students**
+**Google Summer of Code Students**
+
 * [Chris Hokamp](http://dataflood.wordpress.com/) (University of North Texas)
-
-**Mentors**
+* Hector
+* Dirk Weissenborn
+* Jo Daiber
 
 ## Acknowledgements
 
