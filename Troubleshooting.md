@@ -20,11 +20,11 @@ Error:
 
 You may need to update your pom.xml with adequate [heap space](http://docs.oracle.com/cd/E19146-01/821-1834/ggkge/index.html) for the dictionary file you are using.
 
-  <properties>
-    <heapspace.Xmx.server>-Xmx16g</heapspace.Xmx.server>
-  </properties>
-  
-
+```xml
+    <properties>
+      <heapspace.Xmx.server>-Xmx16g</heapspace.Xmx.server>
+    </properties>
+```
 
 ## How much memory?
 
