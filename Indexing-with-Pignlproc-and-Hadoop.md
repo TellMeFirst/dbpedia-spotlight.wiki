@@ -95,17 +95,19 @@ pig \
 -p INPUT=/user/hadoop/wikidump/enwiki-latest-pages-articles.xml \    
 -p MIN_COUNT=1 \    
 -p PIGNLPROC_JAR=pignlproc-0.1.0-SNAPSHOT.jar \    
--p LANG=en \    
+-p LANG=en \      
+-p MAX_SPAN_LENGTH=5000 \        
 indexer_small_cluster.pig    
     
 --- substitute 'indexer_small_cluster.pig' with 'indexer_lucene.pig' to try the script that maximizes parallelization for large clusters.    
     
-**Notes:      
-1- the speed of indexing obviously depends upon the size of your cluster. Constraints such as the size of hadoop.tmp.dir may also affect performance. This code has been tested on up to 1/3 of the full English Wikipedia with (relatively) good performance on a five-node cluster.      
+**Notes:**      
+1- the speed of indexing obviously depends upon the size of your cluster. Constraints such as the size of hadoop.tmp.dir may also affect performance. This code has been tested on the full English Wikipedia with (relatively) good performance on a five-node cluster.      
 2- you only need the pignlproc JAR and the example scripts to use this code with Hadoop. You can just copy examples/nerd-stats/indexer_small_cluster.pig, examples/nerd-stats/indexer_lucene.pig and target/pignlproc-0.1.0-SNAPSHOT.jar to a client machine configured for your cluster if you built the project on a different machine (you'll need Apache Pig though).  
 3- Once indexing has finished, to get the files back on to your local machine, do:    
-hadoop fs -get /path/to/hadoop/output /path/to/local
-     
+hadoop fs -get /path/to/hadoop/output /path/to/local      
+if you want one big file instead of the part-* files, do:     
+hadoop fs **-getmerge** /path/to/hadoop/output /path/to/local     
 
 
 
