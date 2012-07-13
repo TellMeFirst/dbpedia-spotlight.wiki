@@ -36,7 +36,7 @@ More from Google Scholar:
 [citations to ISEM2011 paper](http://scholar.google.com/scholar?cites=2620648894488692818&as_sdt=2005&sciodt=0,5)
 
 ## Videos
-  * [Named Entity statistics using Apache Pig](http://vimeo.com/album/1968418/video/45123391) by our very own Max Jakob.
+  * [Named Entity statistics using Apache Pig](http://vimeo.com/album/1968418/video/45123391) at [Berlin Buzzwords](berlinbuzzwords.de/), June 4-5th 2012, by our very own Max Jakob.
   * [Knowledge-Based Application Design Patterns](((http://io12-knowledge.appspot.com/#20). Google IO 2012 Talk by Shawn Simister.
 
 ## Ideas
