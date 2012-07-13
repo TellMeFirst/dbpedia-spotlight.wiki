@@ -1,4 +1,3 @@
-
 This page catalogs some projects that we know are using DBpedia Spotlight.
 
   * [EuropeanaConnect Media Annotation Prototype](http://dme.ait.ac.at/annotation) contributed by [Rainer Simon](http://userver.ftw.at/~simon/) from [FTW.at](http://ftw.at) and [EuropeanaConnect](http://www.europeanaconnect.eu/) on [Feb 16th, 2011](http://twitter.com/aboutgeo/statuses/37801912745066496).
@@ -18,23 +17,27 @@ This page catalogs some projects that we know are using DBpedia Spotlight.
   * [PySpotlight](https://github.com/newsgrape/pyspotlight) is a thin Python wrapper around the DBpedia Spotlight REST Interface created/used by [NewsGrape.com](http://newsgrape.com).
 
 ## Citations
-  * Simon, R., Jung, J., Haslhofer, B. The YUMA Media Annotation Framework. Research and Advanced Technology for Digital Libraries http://dx.doi.org/10.1007/978-3-642-24469-8_43
-  * Fabian Abel, Ilknur Celik, Geert-Jan Houben and Patrick Siehndel. [Leveraging the Semantics of Tweets for Adaptive Faceted Search on Twitter](http://fabianabel.de/papers/2011-wis-twitter-faceted-search-iswc.pdf). In the 10th International Semantic Web Conference (ISWC2011), Bonn, Germany.
-  * Kristian Slabbekoorn, Laura Hollink, Geert-Jan Houben. [Domain-aware Matching of Events to DBpedia](http://iswc2011.semanticweb.org/fileadmin/iswc/Papers/Workshops/DeRiVE/derive2011_submission_15.pdf). Accepted for publication at the DeRiVE workshop on Detection, Representation, and Exploitation of Events in the Semantic Web (ISWC2011), Bonn, Germany.
-  * K Tao, F Abel, C Hauff [WISTUD at TREC 2011: Microblog Track}}](http://59.64.138.216/wp-content/uploads/2011/TREC2011/notebook.papers/wis_tudelft.microblog.pdf)
-  * Edgar Meij, W. Weerkamp, and M. de Rijke, [Adding Seman­tics to Microblog Posts](http://edgar.meij.pro/wp-content/papercite-data/pdf/wsdm-2012-meij.pdf), in Pro­ceed­ings of the fifth ACM inter­na­tional con­fer­ence on Web search and data min­ing (WSDM2012), New York, NY, USA, 2012.  
-  * Yves Raimond, Chris Lowis. [Automated interlinking of speech radio archives.](http://events.linkeddata.org/ldow2012/papers/ldow2012-paper-11.pdf) Linked Data On the Web (LDOW2012) Workshop at the World Wide Web Conference (WWW2012), Lyon, France.
-  * Giuseppe Rizzo , Raphael Troncy , Sebastian Hellmann , Martin Bruemmer. [NERD meets NIF: Lifting NLP Extraction Results to the Linked Data Cloud](http://nerd.eurecom.fr/ui/paper/Rizzo_Troncy_Hellmann_Bruemmer-ldow2012.pdf) Linked Data On the Web (LDOW2012) Workshop at the World Wide Web Conference (WWW2012), Lyon, France.
-  * G. Rizzo and R. Troncy. [NERD: Evaluating Named Entity Recognition Tools in the Web of Data.](http://nerd.eurecom.fr/ui/paper/Rizzo_Troncy_Hellmann_Bruemmer-ldow2012.pdf) In Workshop on Web Scale Knowledge Extraction (WEKEX'11), pages 1{16, Bonn, Germany, 2011.
-  * Nadine Ludwig, Harald Sack. [Named Entity Recognition for User-Generated Tags](http://www.hpi.uni-potsdam.de/fileadmin/hpi/FG_ITS/Semantic-Technologies/paper/Ludwig_TIR_2011.pdf). TIR'2011
-  * Amparo E. Cano, Gregoire Burel, Aba-sah Dadzie, Fabio Ciravegna. [Topica: Modelling Point of Interest through Social Awareness Streams](https://docs.google.com/viewer?a=v&pid=sites&srcid=ZmgtaGFubm92ZXIuZGV8YWltYXNodXAxMXxneDo2M2I2MWEwMjEzOGNkZWQ3). AIMashup'2011
-  * Luca Panziera, Marco Comerio, Matteo Palmonari, Flavio De Paoli: Distributed matchmaking and ranking of Web APIs exploiting descriptions from Web sources. SOCA 2011: 1-8
-  * Gianluca Demartini, Djellel Eddine Difallah, and Philippe Cudré-Mauroux. 2012. ZenCrowd: leveraging probabilistic reasoning and crowdsourcing techniques for large-scale entity linking. In Proceedings of the 21st international conference on World Wide Web (WWW '12). http://doi.acm.org/10.1145/2187836.2187900
-  *  Ke Tao, Fabian Abel, Claudia Hauff, GeertJan Houben: What makes a tweet relevant for a topic? Making Sense of Microposts #MSM2012 Workshop at WWW2012. http://www2012.wwwconference.org/proceedings/nocompanion/MSM2012_paper_08.pdf
   * [Knowledge-Based Application Design Patterns](((http://io12-knowledge.appspot.com/#20). Google IO 2012 Talk by Shawn Simister.
+  *  Ke Tao, Fabian Abel, Claudia Hauff, GeertJan Houben: What makes a tweet relevant for a topic? Making Sense of Microposts #MSM2012 Workshop at WWW2012. http://www2012.wwwconference.org/proceedings/nocompanion/MSM2012_paper_08.pdf
+  * Gianluca Demartini, Djellel Eddine Difallah, and Philippe Cudré-Mauroux. 2012. ZenCrowd: leveraging probabilistic reasoning and crowdsourcing techniques for large-scale entity linking. In Proceedings of the 21st international conference on World Wide Web (WWW '12). http://doi.acm.org/10.1145/2187836.2187900
+  * Luca Panziera, Marco Comerio, Matteo Palmonari, Flavio De Paoli: Distributed matchmaking and ranking of Web APIs exploiting descriptions from Web sources. SOCA 2011: 1-8
+  * Amparo E. Cano, Gregoire Burel, Aba-sah Dadzie, Fabio Ciravegna. [Topica: Modelling Point of Interest through Social Awareness Streams](https://docs.google.com/viewer?a=v&pid=sites&srcid=ZmgtaGFubm92ZXIuZGV8YWltYXNodXAxMXxneDo2M2I2MWEwMjEzOGNkZWQ3). AIMashup'2011
+  * Nadine Ludwig, Harald Sack. [Named Entity Recognition for User-Generated Tags](http://www.hpi.uni-potsdam.de/fileadmin/hpi/FG_ITS/Semantic-Technologies/paper/Ludwig_TIR_2011.pdf). TIR'2011
+  * G. Rizzo and R. Troncy. [NERD: Evaluating Named Entity Recognition Tools in the Web of Data.](http://nerd.eurecom.fr/ui/paper/Rizzo_Troncy_Hellmann_Bruemmer-ldow2012.pdf) In Workshop on Web Scale Knowledge Extraction (WEKEX'11), pages 1{16, Bonn, Germany, 2011.
+  * Giuseppe Rizzo , Raphael Troncy , Sebastian Hellmann , Martin Bruemmer. [NERD meets NIF: Lifting NLP Extraction Results to the Linked Data Cloud](http://nerd.eurecom.fr/ui/paper/Rizzo_Troncy_Hellmann_Bruemmer-ldow2012.pdf) Linked Data On the Web (LDOW2012) Workshop at the World Wide Web Conference (WWW2012), Lyon, France.
+  * Yves Raimond, Chris Lowis. [Automated interlinking of speech radio archives.](http://events.linkeddata.org/ldow2012/papers/ldow2012-paper-11.pdf) Linked Data On the Web (LDOW2012) Workshop at the World Wide Web Conference (WWW2012), Lyon, France.
+  * Edgar Meij, W. Weerkamp, and M. de Rijke, [Adding Seman­tics to Microblog Posts](http://edgar.meij.pro/wp-content/papercite-data/pdf/wsdm-2012-meij.pdf), in Pro­ceed­ings of the fifth ACM inter­na­tional con­fer­ence on Web search and data min­ing (WSDM2012), New York, NY, USA, 2012.  
+  * K Tao, F Abel, C Hauff [WISTUD at TREC 2011: Microblog Track}}](http://59.64.138.216/wp-content/uploads/2011/TREC2011/notebook.papers/wis_tudelft.microblog.pdf)
+  * Kristian Slabbekoorn, Laura Hollink, Geert-Jan Houben. [Domain-aware Matching of Events to DBpedia](http://iswc2011.semanticweb.org/fileadmin/iswc/Papers/Workshops/DeRiVE/derive2011_submission_15.pdf). Accepted for publication at the DeRiVE workshop on Detection, Representation, and Exploitation of Events in the Semantic Web (ISWC2011), Bonn, Germany.
+  * Fabian Abel, Ilknur Celik, Geert-Jan Houben and Patrick Siehndel. [Leveraging the Semantics of Tweets for Adaptive Faceted Search on Twitter](http://fabianabel.de/papers/2011-wis-twitter-faceted-search-iswc.pdf). In the 10th International Semantic Web Conference (ISWC2011), Bonn, Germany.
+  * Simon, R., Jung, J., Haslhofer, B. The YUMA Media Annotation Framework. Research and Advanced Technology for Digital Libraries http://dx.doi.org/10.1007/978-3-642-24469-8_43
 
 More from Google Scholar: 
 [citations to ISEM2011 paper](http://scholar.google.com/scholar?cites=2620648894488692818&as_sdt=2005&sciodt=0,5)
+
+## Videos
+  * [Named Entity statistics using Apache Pig](http://vimeo.com/album/1968418/video/45123391) by our very own Max Jakob.
+  * [Knowledge-Based Application Design Patterns](((http://io12-knowledge.appspot.com/#20). Google IO 2012 Talk by Shawn Simister.
 
 ## Ideas
 
