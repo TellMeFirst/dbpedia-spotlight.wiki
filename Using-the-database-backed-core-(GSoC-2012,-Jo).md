@@ -125,6 +125,16 @@ The accuracy and global MRR for __only  P(res|sf)__ derived from the pig data an
 	Accuracy = 528 / 706 = 0.748
 	Global MRR: 0.7808735541769214
 
+**UPDATE: after resolving redirects and excluding disambiguation pages**
+
+	Corpus: MilneWitten
+	Number of occs: 706 (original), 638 (processed)
+	Disambiguator: Database-backed 2 Step TF*ICF disambiguator (k=0)
+	Correct URI not found = 58 / 638 = 0.091
+	Accuracy = 526 / 638 = 0.824
+	Global MRR: 0.7724539606704485
+
+
 and for using __only TF*ICF__ :
 
 	Disambiguator: Database-backed 2 Step TF*ICF disambiguator
