@@ -170,9 +170,16 @@ Results on new corpus from portals:
 ### July 07, 2012
 - implementation of rss-feed and incremental training, not yet tested
 
-### July 08-10, 2012
+### July 08-11, 2012
 - integration of wikifeed
 - tested implemented feed framework within dbpedia spotlight
+
+### July 12-13, 2012
+- indexing splitted occs on biggy (splitted index)
+
+### July 14, 2012
+- discussion with pablo about KBA TREC as evaluation corpus for dbpedia spotlight live
+- sketch of possible workflow of our "KBA"-system
 
 ## Workflow
 
