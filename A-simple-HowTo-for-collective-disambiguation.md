@@ -87,5 +87,3 @@ or calling it directly
 ```
 mvn scala:run -DmainClass=org.dbpedia.spotlight.disambiguate.GraphBasedDisambiguatorRunner
 ```
-
-NOTE: There are still some problems at the final stage of graph based disambiguator that the PageRank will probably return NaN values for ranks (especially when the number of iteration becomes larger). The cause of this problem is still under inspection.
