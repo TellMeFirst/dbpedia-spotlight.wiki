@@ -13,7 +13,7 @@ You will quickly fall in love with the elegance of Scala's functional programmin
 
 ## Would be cool to have
 
-Look for tasks in our [bugtracker](https://sourceforge.net/tracker/?group_id=399595&atid=1657035).
+Look for tasks in our [bugtracker](https://github.com/dbpedia-spotlight/dbpedia-spotlight/issues/).
 
 As of April 2012, here are some ideas:
 * Design some "powered by dbpedia spotlight" logos. Size suggestions: 80x20 ([example](http://assets.okfn.org/images/ok_buttons/ok_80x15_blue.png)), 200x80, 140x56, 100x40, and 70x28 ([example](http://www.python.org/community/logos/))
@@ -22,8 +22,7 @@ As of April 2012, here are some ideas:
 * Create new data splitters for indexing: [Test/Train](https://sourceforge.net/tracker/?func=detail&aid=3520352&group_id=399595&atid=1657035), [By Type](https://sourceforge.net/tracker/?func=detail&aid=3520353&group_id=399595&atid=1657035), [By Category](https://sourceforge.net/tracker/?func=detail&aid=3520354&group_id=399595&atid=1657035).
 * Run indexing for one or two entity types or categories (small data set).
 * Run indexing for another language besides English (as long as you have working knowledge of that language)
-* Port to latest Maven, remove warnings
-* Based on existing /annotate and /candidates endpoints, create also a /spot endpoint
+* Port to [latest Maven](https://github.com/dbpedia-spotlight/dbpedia-spotlight/issues/71), remove warnings
 * Enable a public [Maven repository at Sonatype](https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide) (free for open source projects)
 * Setup the [Maven Release Plugin](http://maven.apache.org/plugins/maven-release-plugin/)
   * [release:prepare](http://maven.apache.org/plugins/maven-release-plugin/examples/prepare-release.html)
