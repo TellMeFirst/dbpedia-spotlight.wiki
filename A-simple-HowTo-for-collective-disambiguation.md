@@ -33,7 +33,7 @@ git clone https://github.com/hunterhector/dbpedia-spotlight
 ## Run Disambiguation Only
 To run the disambiguation task only, you need to download two files and uncompressed them (processing under compression have not yet been implemented), remember to edit the properties to point to the location of these files.
 
-1. uriMap.tsv (45.8 MB, 110.5MB uncompressed)
+1. [uriMap.tsv](https://dl.dropbox.com/u/9546713/downloads/uriMap.tsv.tar.gz) (45.8 MB, 110.5MB uncompressed)
 2. semantic graph folder (168 MB, 205.7 MB uncompressed)
 
 You can then skip the Graph Generation section and run the disambiguator at the disambiguation section.
