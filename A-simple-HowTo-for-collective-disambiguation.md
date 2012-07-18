@@ -30,12 +30,18 @@ git clone https://github.com/hunterhector/dbpedia-spotlight
     * Set graph ```org.dbpedia.spotlight.graph.offline``` to true will make the program to read graph on disk, which consumes less memory but would make the process slower
     * The other properties directories are all relevant paths to the root directory ```org.dbpedia.spotlight.graph.dir```. The simple way is to leave them as they are.
 
+## Run Disambiguation Only
+To run the disambiguation task only, you need to download two files and uncompressed them (processing under compression have not yet been implemented), remember to edit the properties to point to the location of these files.
+
+1. uriMap.tsv (45.8 MB, 110.5MB uncompressed)
+2. semantic graph folder (168 MB, 205.7 MB uncompressed)
+
+You can then skip the Graph Generation section and run the disambiguator at the disambiguation section.
+
 ## Graph generation
 __NOTE: The date generation will take quite a few hours, remember to backup frequently to prevent lost of work__
 
 To shorten the running time, the current implementation finish all basic graph and semantic calculation at indexing time. There are a few steps need to be run to generate all the files.
-
-Or you can download my graph files here: http://dl.dropbox.com/u/9546713/downloads/graph.tar.gz
 
 1. Generate occs.tsv using ```ExtractOccsFromWikipedia```
 ```
