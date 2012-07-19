@@ -35,6 +35,9 @@ To run the disambiguation task only, you need to download two files and uncompre
 
 1. [uriMap.tsv](https://dl.dropbox.com/u/9546713/downloads/uriMap.tsv.tar.gz) (45.8 MB, 110.5MB uncompressed)
 2. [semantic graph folder](http://dl.dropbox.com/u/9546713/downloads/semantic.tar.gz) (168 MB, 205.7 MB uncompressed)
+(all files should be under the same folder)
+
+You need to edit semanticGraph.properties and set the path for ```underlyinggraph```. (**Hector??**)
 
 You can then skip the Graph Generation section and run the disambiguator at the disambiguation section.
 
