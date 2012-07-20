@@ -181,6 +181,9 @@ Results on new corpus from portals:
 - discussion with pablo about KBA TREC as evaluation corpus for dbpedia spotlight live
 - sketch of possible workflow of our "KBA"-system
 
+### July 15-19
+- implementation of training for [trec-kba](http://trec-kba.org/kba-ccr-2012.shtml) task, which can be found in package [live](https://github.com/D9891/dbpedia-spotlight/tree/master/index/src/main/scala/org/dbpedia/spotlight/live) of module index  
+
 ## Workflow
 
 ### Corpus Generation
