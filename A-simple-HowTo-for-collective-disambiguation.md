@@ -44,6 +44,8 @@ You can then skip the Graph Generation section and run the disambiguator at the 
 ## Graph generation
 __NOTE: The date generation will take quite a few hours, remember to backup frequently to prevent lost of work__
 
+You can also download the full set of [graphs](https://dl.dropbox.com/u/9546713/downloads/graph.tar.gz) generated to perform experiments from any point during the process.
+
 To shorten the running time, the current implementation finish all basic graph and semantic calculation at indexing time. There are a few steps need to be run to generate all the files.
 
 1. Generate occs.tsv using ```ExtractOccsFromWikipedia```
