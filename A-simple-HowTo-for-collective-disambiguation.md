@@ -37,7 +37,7 @@ To run the disambiguation task only, you need to download two files and uncompre
 2. [semantic graph folder](http://dl.dropbox.com/u/9546713/downloads/semantic.tar.gz) (168 MB, 205.7 MB uncompressed)
 (all files should be under the same folder)
 
-Currently you need to edit semanticGraph.properties and set the path for ```underlyinggraph```. (But in the newest code there will not be absolute paths anymore. But the new graph archives are still being generating.)
+With the old semantic graph folder you need to edit semanticGraph.properties and set the path for ```underlyinggraph```. The newest file will use relevant path which will save the effort.
 
 You can then skip the Graph Generation section and run the disambiguator at the disambiguation section.
 
