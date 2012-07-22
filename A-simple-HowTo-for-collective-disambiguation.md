@@ -44,7 +44,7 @@ You can then skip the Graph Generation section and run the disambiguator at the 
 ## Graph generation
 __NOTE: The date generation will take quite a few hours, remember to backup frequently to prevent lost of work__
 
-You can also download the full set of [graphs](https://dl.dropbox.com/u/9546713/downloads/graph.tar.gz) generated to perform experiments from any point during the process. The download size is 1.5GB, the uncompressed files will take 3.8GB disk space.
+You can also download the full set of [graphs](https://dl.dropbox.com/u/9546713/downloads/graph.tar.gz)(download size: 1.5GB; uncompressed size: 3.8GB) and [co-occurrences file](https://dl.dropbox.com/u/9546713/downloads/co-occs-count.tsv.tar.gz)(download size: 295.5MB; uncompressed size:772.3MB) generated to perform experiments from any point during the process.
 
 To shorten the running time, the current implementation finish all basic graph and semantic calculation at indexing time. There are a few steps need to be run to generate all the files.
 
