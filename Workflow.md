@@ -25,7 +25,7 @@ Workflows for DBpedia Spotlight, taking into account two major stages: training/
 * Training Disambiguator: no training (ranking approach, based on Lucene)
 * Training Linker: currently based on thresholding (discarding low-scored disambiguations) trained together with EvalDisambiguationOnly. To be separated soon for 0.6.
 
-New flow for GSoC 2012:
+**New flow for GSoC 2012**:
 * DBpedia Extraction: same (being improved separately from our projects)
  * Flattening category hierarchy (Dirk)
 * Context Extraction: map-reduce via Pig/Hadoop (Max/Chris)
@@ -49,7 +49,7 @@ New flow for GSoC 2012:
 
 ## Project interactions
 
-Dirk works on topic classification
+**Dirk** works on topic classification
 - setup: 
  - flattens Wikipedia hierarchy to top 20-30 categories (topics) 
  - associates every DBpedia URI to each of the topics 
@@ -58,7 +58,7 @@ Dirk works on topic classification
 - execution: 
  - topic classification: input=text, output=topics (categories)
 
-Jo works on a DB-backed core supporting the Entity-Mention generative model:
+**Jo** works on a DB-backed core supporting the Entity-Mention generative model:
 - setup:
  - run from jar -> load needed files from stream instead of files
  - reorganizes configuration
@@ -67,7 +67,7 @@ Jo works on a DB-backed core supporting the Entity-Mention generative model:
 - execution:
  - computing probabilities from smoothed counts and using them for disambiguation
 
-Chris works on complementary vector space models of words/URIs
+**Chris** works on complementary vector space models of words/URIs
 - setup:
  - extract (on Pig) one TSV file per resource type (people, org, etc.)
  - compute statistics of word-resource and resource-word vectors on pig/hadoop
@@ -75,7 +75,7 @@ Chris works on complementary vector space models of words/URIs
  - explicit semantic analysis: input=text, output=vector of weighted DBpedia resources
  - disambiguation: input=text+surface_form, output=uri (using ESA from above)
 
-Hector works on collective disambiguation:
+**Hector** works on collective disambiguation:
 - setup:
  - basic entity-entity statistics computed from occs.tsv
  - loads resource association statistics 
