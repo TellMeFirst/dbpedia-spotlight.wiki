@@ -4,7 +4,7 @@ Workflows for DBpedia Spotlight, taking into account two major stages: training/
 
 ### Data Preprocessing
 
-Generic flow
+**Generic flow**
 * DBpedia Extraction: create resource URIs, extract properties from infoboxes, extract categories, extract redirects, disambiguations, perform redirect TC
 * Context Extraction: extract occurrences (paragraphs with wikilinks), articles and definitions.
 * CandidateMap Extraction: built from titles, redirects, disambiguates and anchor links
@@ -14,7 +14,7 @@ Generic flow
 * Training Disambiguator: based on the statistics above, train an algorithm that chooses the most likely URI based on surface form, context and topic
 * Training Linker: based on the statistics above, and a test run, train a linker to detect NILs and to adjust to different annotation styles
 
-Current flow as of v0.5
+**Current flow as of v0.5**
 * DBpedia Extraction: single machine, with the DEF batch and streaming.
  * categories are not used yet.
 * Context Extraction: single machine, with ExtractOccsFromWikipedia. Batch only.
@@ -32,12 +32,12 @@ New flow for GSoC 2012:
 * CandidateMap Extraction: map-reduce via Pig/Hadoop (Max/Chris)
 * Computing Statistics: 
  * co-occurrences of (sf,uri,context): map-reduce via Pig/Hadoop (Chris)
- * co-occurrences of cat x (sf,uri,context): map-reduce via Pig/Hadoop (Yorker or Dirk)
+ * co-occurrences of category x (sf,uri,context,cat): map-reduce via Pig/Hadoop (Dirk)
  * co-occurrences of entities: map-reduce via Pig/Hadoop (Hector)
-* Storage: HSQL (Jo), Other?
-* Training Spotter: (Pablo to train new spotter based on stats computed here)
+* Storage: JDBM3, Mem (Jo), Lucene (Pablo,Max), Other?
+* Training Spotter: Train new spotter based on stats computed here
 * Training Disambiguator: train disambiguators based on probabilities computed above (Pablo and Jo)
-* Training Linker: find good decision functions
+* Training Linker: find good decision functions (Pablo)
 
 ## Execution Time
 
@@ -51,16 +51,16 @@ New flow for GSoC 2012:
 
 Dirk works on topic classification
 - setup: 
- - flattens Wikipedia hierarchy to top 20-30 categories (supercats) (warm up)
- - associates every DBpedia URI to each of the supercats (warm up)
- - extracts one TSV file (or one lucene index) per supercat (warm up)
- - topic classifier training based on latent topics and labelling based on categories
+ - flattens Wikipedia hierarchy to top 20-30 categories (topics) 
+ - associates every DBpedia URI to each of the topics 
+ - extracts one TSV file (or one lucene index) per topic
+ - topic classifier training (updateable/streaming)
 - execution: 
  - topic classification: input=text, output=topics (categories)
 
-Jo works on a topic-enabled DB-backed core:
+Jo works on a DB-backed core supporting the Entity-Mention generative model:
 - setup:
- - run from jar -> load needed files from stream instead of files (warm up)
+ - run from jar -> load needed files from stream instead of files
  - reorganizes configuration
  - loading count statistics to database (counts come TSV files)
  - smoothing counts (e.g. truncate count<5, add 5, smooth at query time)
@@ -69,7 +69,7 @@ Jo works on a topic-enabled DB-backed core:
 
 Chris works on complementary vector space models of words/URIs
 - setup:
- - extract (on Pig) one TSV file per resource type (people, org, etc.)  (warm up)
+ - extract (on Pig) one TSV file per resource type (people, org, etc.)
  - compute statistics of word-resource and resource-word vectors on pig/hadoop
 -  execution
  - explicit semantic analysis: input=text, output=vector of weighted DBpedia resources
@@ -77,17 +77,9 @@ Chris works on complementary vector space models of words/URIs
 
 Hector works on collective disambiguation:
 - setup:
- - basic entity-entity statistics computed from occs.tsv (warm up)
+ - basic entity-entity statistics computed from occs.tsv
  - loads resource association statistics 
  - other association statistics may come from different strategies as discussed above.
  - builds (weighted) graphs of interconnections between entities
 - execution:
  - reweights candidate scores based on other candidates in the same context
-
-Yorker works on other latent semantics-based topic classification
-- setup:
- - resource clustering based on latent-semantics
- - can be used for graph dimensionality reduction
- - can be used for input text segmentation
-- execution:
- - runs clustering
