@@ -255,6 +255,5 @@ Either handpicked or from clustering. This part explains creation of category (w
 - mvn scala:run -DmainClass=org.dbpedia.spotlight.topic.WekaMultiLabelClassifier "-DaddArgs=/.../train.corpus.arff|/.../multilabel-model"
 
 ### Live
-- [IncrementalTrainer](https://github.com/D9891/dbpedia-spotlight/blob/master/index/src/main/scala/org/dbpedia/spotlight/incremental/IncrementalTrainer.scala)
-  - Args: topical classifier configuration file (like server.properties), topic descriptions (in resources folder), language tag ("en"), rss feed update interval (in ms)
-  - Configuration of Wiki update feed through this [file](https://github.com/D9891/dbpedia-spotlight/blob/master/index/src/main/resources/pedia_uima_harvester/descriptors/CPE/HTTPCR_parser_wst_category_externalConsumer_CPE.xml)
+- [RunTrecKBA](https://github.com/D9891/dbpedia-spotlight/blob/master/index/src/main/scala/org/dbpedia/spotlight/live/RunTrecKBA.scala)
+  - Args: spotlight configuration, trec corpus dir, trecJudgmentsFile, training start date (yyyy-MM-dd-hh), end date, minimal confidence of assigning topic to a list of resources, path to trec target entity classifier model dir, evaluation folder (evaluation, if folder exists, no evaluation otherwise), clear (optional, start training from scratch except of topical classifier)
