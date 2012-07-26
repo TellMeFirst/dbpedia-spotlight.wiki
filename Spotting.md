@@ -41,6 +41,12 @@ Supported spotters:
 
 See: [org.dbpedia.spotlight.model.SpotterConfiguration.SpotterPolicy](https://github.com/dbpedia-spotlight/dbpedia-spotlight/blob/master/core/src/main/java/org/dbpedia/spotlight/model/SpotterConfiguration.java)
 
+If no value is specified in the ```&spotter=``` parameter, the first spotter in the list of loaded spotters in the configuration file is used. For instance, if server.properties contains this line:
+
+    org.dbpedia.spotlight.spot.spotters = LingPipeSpotter,WikiMarkupSpotter,NESpotter
+
+...then requests made with no &spotter parameter will use LingPipeSpotter as default.
+
 Output types:
 * text/xml
 * application/json
