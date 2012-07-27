@@ -44,6 +44,9 @@ You can then skip the Graph Generation section and run the disambiguator at the 
 ## Graph generation
 __NOTE: The date generation will take quite a few hours, remember to backup frequently to prevent lost of work__
 
+__Before running any of these launchers, check if the argument of the launcher in the pom.xml file points to the correct "properties file" ```<arg>../conf/graph.properties</arg>```
+ (I created different properties file to create graph on different languages).__
+
 You can also download the full set of [graphs](https://dl.dropbox.com/u/9546713/downloads/graph.tar.gz)(download size: 1.5GB; uncompressed size: 3.8GB) and [co-occurrences file](https://dl.dropbox.com/u/9546713/downloads/co-occs-count.tsv.tar.gz)(download size: 295.5MB; uncompressed size:772.3MB) generated to perform experiments from any point during the process.
 
 To shorten the running time, the current implementation finish all basic graph and semantic calculation at indexing time. There are a few steps need to be run to generate all the files.
@@ -62,7 +65,7 @@ hadoop fs -getmerge co-occs-count.tsv path/to/store/result/co-occs-count.tsv
 ```
 cd collective
 ```
-4. For simplicity and test purpose, there are launchers defined in pom. So the simplest way to generate the graphs is to use the launchers. First you need to create the occs, cooccs, occsTranspose graph by running: 
+4. There are launchers defined in pom. So the simplest way to generate the graphs is to use the launchers. First you need to create the occs, cooccs, occsTranspose graph by running: 
     * ```mvn scala:run -Dlauncher=makegraph```
 
     This launcher runs the ```GraphMaker``` class to generate both the co-occurrence graph and occurrence graph at one time. ```GraphMaker``` is essentially a wrapper that calls ```org.dbpedia.spotlight.graph.WikipediaCooccurrencesGraph``` to generate the co-occurrence graph and ```org.dbpedia.spotlight.graph.WikipediaOccurrenceGraph``` to generate the occurrence graph. The transpose graph was generated through ```transpose``` method in ```GraphUtils```. You can write your own class to create these graphs seperately.
@@ -83,9 +86,9 @@ You can change the jvm settings by edit the pom file.
 </jvmArgs>
 ```
 
-Alternatively, you could run the classes by simply calling the class, but make sure you have set sufficient memory for JVM (about 3 to 4 Gigabytes)
+Alternatively, you could run the classes by simply calling the class, but make sure you have set sufficient memory for JVM (about 3 to 4 Gigabytes). The argument is the graph.properties file mention before.
    * ```mvn scala:run -DmainClass=org.dbpedia.spotlight.graph.GraphMaker -DaddArgs=../conf/graph.properties```
-   * ```mvn scala:run -DmainClass=org.dbpedia.spotlight.graph.SemanticGraph```
+   * ```mvn scala:run -DmainClass=org.dbpedia.spotlight.graph.SemanticGraph -DaddArgs=../conf/graph.properties```
 
 Now the graph generation process is done. You could start using the disambiguation.
 
@@ -96,5 +99,5 @@ mvn scala:run -Dlauncher=disambiguate
 ```
 or calling it directly
 ```
-mvn scala:run -DmainClass=org.dbpedia.spotlight.disambiguate.GraphBasedDisambiguatorRunner
+mvn scala:run -DmainClass=org.dbpedia.spotlight.disambiguate.GraphBasedDisambiguatorRunner -DaddArgs=../conf/server.properties -DaddArgs=../conf/graph.properties
 ```
