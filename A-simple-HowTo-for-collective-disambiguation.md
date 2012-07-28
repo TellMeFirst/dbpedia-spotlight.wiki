@@ -112,5 +112,4 @@ There are a few files available for public download to save the time:
    * [The compressed graph folder] (https://dl.dropbox.com/u/9546713/downloads/graph.tar.gz) (Has everything except the co-occs-count.tsv)
 
 2. __Spanish Files__
-   * [The compressed graph folder] (https://dl.dropbox.com/u/9546713/downloads/graph-es.tar.gz) (Has   everything except the co-occs-count.tsv)
    * [Co-occs-count.tsv in Spanish](https://dl.dropbox.com/u/9546713/downloads/co-occs-count.es.tsv.tar.gz)
