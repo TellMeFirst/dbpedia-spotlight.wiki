@@ -101,3 +101,16 @@ or calling it directly
 ```
 mvn scala:run -DmainClass=org.dbpedia.spotlight.disambiguate.GraphBasedDisambiguatorRunner -DaddArgs=../conf/server.properties -DaddArgs=../conf/graph.properties
 ```
+
+## List of downloads
+There are a few files available for public download to save the time:
+
+1. __English Files__
+   * [UriMap.tsv] (https://dl.dropbox.com/u/9546713/downloads/uriMap.tsv.tar.gz)
+   * [co-occs-count.tsv] (https://dl.dropbox.com/u/9546713/downloads/co-occs-count.tsv.tar.gz)
+   * [Semantic graph only] (https://dl.dropbox.com/u/9546713/downloads/semantic.tar.gz)
+   * [The compressed graph folder] (https://dl.dropbox.com/u/9546713/downloads/graph.tar.gz) (Has everything except the co-occs-count.tsv)
+
+2. __Spanish Files__
+   * [The compressed graph folder] (https://dl.dropbox.com/u/9546713/downloads/graph-es.tar.gz) (Has   everything except the co-occs-count.tsv)
+   * [Co-occs-count.tsv in Spanish](https://dl.dropbox.com/u/9546713/downloads/co-occs-count.es.tsv.tar.gz)
