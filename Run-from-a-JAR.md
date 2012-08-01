@@ -1,4 +1,4 @@
-This page describes how to run DBpedia Spotlight in your own server. We assume that you are running these commands on a bash command line (Linux) and has wget,curl and java installed.
+This page describes how to run DBpedia Spotlight in your own server. We assume that you are running these commands on a bash command line (Linux) and have wget, curl and java installed.
 
 Shortcuts to the repository:
 <pre>
