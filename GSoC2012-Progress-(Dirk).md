@@ -184,6 +184,11 @@ Results on new corpus from portals:
 ### July 15-19
 - implementation of training for [trec-kba](http://trec-kba.org/kba-ccr-2012.shtml) task, which can be found in package [live](https://github.com/D9891/dbpedia-spotlight/tree/master/index/src/main/scala/org/dbpedia/spotlight/live) of module index  
 
+### July 19 - ongoing
+- refactoring
+- documentation
+- testing
+
 ## Workflow
 
 ### Corpus Generation
