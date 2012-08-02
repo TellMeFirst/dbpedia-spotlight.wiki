@@ -187,6 +187,7 @@ Results on new corpus from portals:
 ### July 19 - ongoing
 - refactoring
 - documentation
+  - [sketch](http://www.lucidchart.com/invitations/accept/501a92d7-1e10-40e8-be7f-102b0a7c36ea) of whole indexing and training part
 - testing
 
 ## Workflow
