@@ -3,9 +3,9 @@ This page was created to track the TODO list for Hadoop indexing using Apache Pi
 We might want to fork pignlproc inside the dbpedia-spotlight account. Then, when someone wants to work on one of the things below, a GitHub issue can be opened and assigned. Or we could move all these things into GitHub issues anyways.
 
 ## TODO   
-- output compressed JSON
+- output compressed JSON - Update: fixed using JsonCompressedStorage(https://github.com/chrishokamp/pignlproc/blob/master/src/main/java/pignlproc/storage/JsonCompressedStorage.java) 
 - Refactor scripts to eliminate duplicate code (making use of macros & imports where possible), and eliminate any non-essential scripts from repo     
-- Create default config file to simplify indexing for new users      
+- Create default config file to simplify indexing for new users - Update: see indexer-local.pig.params(https://github.com/chrishokamp/pignlproc/blob/master/indexer-local.pig.params) and indexer.pig.params(https://github.com/chrishokamp/pignlproc/blob/master/indexer.pig.params)     
 - Allow user-provided language argument to specify the correct analyzer for the given language, optionally including a user-provided Stoplist.     
 *Note → for consistency, the parameter should probably be the _exact_ Analyzer name (eg. ‘EnglishAnalyzer’) as used in org.apache.lucene.analysis - otherwise we’ll need to implement rather messy heuristics to figure out which analyzer the user wants.    
         → the Lucene mailing list probably has some good advice on this
@@ -24,7 +24,7 @@ We might want to fork pignlproc inside the dbpedia-spotlight account. Then, when
 - The calculation of 'keyphraseness' in [nerd-stats.pig](https://github.com/chrishokamp/pignlproc/blob/master/examples/nerd-stats/nerd-stats.pig) is currently rather inefficient, because generating the Ngrams requires parsing through each article multiple times to generate all possible surface forms up to MAX_NGRAM_LENGTH. A better way could be to store each surface form observed as anchor text, then then count the total number of times each string occurred in a second run through the data. This approach could cause memory issues, however, because the set of surface forms is very large (currently 7,154,437 in index).    
         *** see [NGramGenerator.java](https://github.com/chrishokamp/pignlproc/blob/master/src/main/java/pignlproc/helpers/NGramGenerator.java) as well 
 
-- There is a bug somewhere in the tokenization process (may also be in the gtwiki bliki engine) that outputs the token {(...),**(2,3,7,4**)(...)} for the URI http://en.wikipedia.org/wiki/0 where the schema of the bag is {(token1, count1), (token2, count2),...}. This would appear to be the token "2,3,7" with count=4, but we have checked all contexts (via original pages) for this token, and it does not exist. Tokens with commas also are indicative of another issue that could make parsing of the output of scripts such as [indexer_small_cluster.pig](https://github.com/chrishokamp/pignlproc/blob/master/examples/nerd-stats/indexer_small_cluster.pig) more tricky, because the atoms in the tuples are comma-delimited. This is an issue that requires more thought and investigation. 
+- There is a bug somewhere in the tokenization process (may also be in the gtwiki bliki engine) that outputs the token {(...),**(2,3,7,4**)(...)} for the URI http://en.wikipedia.org/wiki/0 where the schema of the bag is {(token1, count1), (token2, count2),...}. This would appear to be the token "2,3,7" with count=4, but we have checked all contexts (via original pages) for this token, and it does not exist. Tokens with commas also are indicative of another issue that could make parsing of the output of scripts such as [indexer_small_cluster.pig](https://github.com/chrishokamp/pignlproc/blob/master/examples/nerd-stats/indexer_small_cluster.pig) more tricky, because the atoms in the tuples are comma-delimited. When JSON output is used, this issue is eliminated, but JSON makes the index size considerably larger, because field names are included with every item. 
 
 - The page titles that pignlproc produces do not match the DBpedia URI encoding scheme. When we compare URIs from DBpedia with Wikipedia page titles, we will fail. We will have to encode the latter 
         *** [see WikiUtil.scala](http://dbpedia.hg.sourceforge.net/hgweb/dbpedia/extraction_framework/file/138aea041928/core/src/main/scala/org/dbpedia/extraction/util/WikiUtil.scala#l49). This applies to all of the current indexing scripts in pignlproc.     
@@ -43,7 +43,6 @@ SET pig.tmpfilecompression.codec gz;
 For disambiguation methods taking into account the position of the surrounding words, it would be good to:
   1. include the average distance of the context word to the surface form (for each entity)     
   2. just save the complete sentence (in the way that ExtractOccsFromWikipedia does).     
-
 
 
 
