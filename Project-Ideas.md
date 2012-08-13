@@ -1,4 +1,3 @@
-
 If you are interested in collaborating with DBpedia Spotlight's page describes some project ideas on which we'd like to work with you
 
   * Project Ideas for the ISSLOD 2011
@@ -12,6 +11,10 @@ If you are interested in collaborating with DBpedia Spotlight's page describes s
     * Project sizes: 3-4 days, part-time
 
 # Project Ideas for the AISLOD 2012
+
+  0. Testing the deployed demo
+
+     curl -H "application/json" "http://spotlight.dbpedia.org/related/?uri=Berlin"
 
   1. Getting the code 
 
