@@ -30,9 +30,7 @@ http://dbpedia-spotlight.github.com/demo/dbpedia-spotlight-0.3.js
 
 ## rel8
 
-Given one URI, provides a list of other related URIs based on DBpedia Spotlight's definition of semantic relatedness (similar contexts). Let's say you are interested in things related to Biofuel:
-
-    http://spotlight.dbpedia.org/related/?uri=Berlin
+Given one URI, provides a list of other related URIs based on DBpedia Spotlight's definition of semantic relatedness (similar contexts). Let's say you are interested in things related to Biofuel: http://spotlight.dbpedia.org/related/?uri=Berlin
 
 This has been computed by looking at DBpedia Spotlight's model of a resource based on the words that appear around them in Wikipedia. You could enhance this by using SPARQL queries to obtain more info and refine this definition.
 
