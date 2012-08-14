@@ -12,18 +12,24 @@ If you are interested in collaborating with DBpedia Spotlight's page describes s
 
 # Project Ideas for the AISLOD 2012
 
-  0. Testing the deployed demo
+Testing the deployed demo
 
      curl -H "application/json" "http://spotlight.dbpedia.org/related/?uri=Berlin"
 
-  1. Getting the code 
+Getting the code 
 
 
-  2. Starting the server
+Starting the server
 
-    mvn scala:run -DmainClass="org.dbpedia.spotlight.web.rest.RelatedResources"
+      mvn scala:run -DmainClass="org.dbpedia.spotlight.web.rest.RelatedResources"
 
-  3. Using the server
+Using the server
 
-     curl -H "application/json" "http://localhost:2222/related/?uri=Berlin"
+      curl -H "application/json" "http://localhost:2222/related/?uri=Berlin"
+
+Using the sparql endpoint with GSoC projects
+
+The command below uses cURL to execute a SPARQL query that retrieves all GSoC projects tagged with the string "css".
+
+    curl http://spotlight.dbpedia.org/sparql/ -d "query=select * where { ?s  <http://spotlight.dbpedia.org/gsoc/vocab#taggedString> \"css\"@en } limit 5"
 
