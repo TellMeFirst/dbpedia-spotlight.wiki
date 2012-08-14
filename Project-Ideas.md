@@ -30,7 +30,15 @@ http://dbpedia-spotlight.github.com/demo/dbpedia-spotlight-0.3.js
 
 ## rel8
 
-Given one URI, provides a list of other related URIs based on DBpedia Spotlight's definition of semantic relatedness (similar contexts), also try to use SPARQL queries to obtain more info such as type, links to other entities, categories, etc.
+Given one URI, provides a list of other related URIs based on DBpedia Spotlight's definition of semantic relatedness (similar contexts). Let's say you are interested in things related to Biofuel:
+
+    http://spotlight.dbpedia.org/related/?uri=Berlin
+
+This has been computed by looking at DBpedia Spotlight's model of a resource based on the words that appear around them in Wikipedia. You could enhance this by using SPARQL queries to obtain more info and refine this definition.
+
+* type: only allow URIs that are similar AND belong to the same class in the DBpedia ontology
+* links to other entities: use DBpedia wikiPageLinks relation to compute how many DBpedia Resources link to both resources and count those as a measure of similarity
+* categories: use the skos:subject property to compute how many categories are shared by both resources
 
 ## Bits and pieces that are already done
 
