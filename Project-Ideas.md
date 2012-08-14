@@ -22,7 +22,8 @@ Given a list of textual HTML elements (e.g. news articles), automatically organi
   * create menus to filter content
   * as users click on menus, filter the content appropriately
 
-An example facet browser (for interface inspiration) is here: http://dbpedia.neofonie.de/
+An example facet browser is here: 
+http://www.simile-widgets.org/exhibit/
 
 Suggestion: use jQuery (there is a jQuery plugin for DBpedia Spotlight)
 http://dbpedia-spotlight.github.com/demo/dbpedia-spotlight-0.3.js
