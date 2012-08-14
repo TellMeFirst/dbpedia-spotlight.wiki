@@ -16,6 +16,17 @@ If you are interested in collaborating with DBpedia Spotlight's page describes s
 
 Given a list of textual HTML elements (e.g. news articles), automatically organize them by topic, by person mentioned, etc. -- providing a menu of facets to browse through them
 
+  * send text to DBpedia Spotlight
+  * collect the annotations for each text item
+  * optionally, enhance annotations by fetching more information (e.g. categories using SPARQL query to DBpedia endpoint -- property is probably skos:subject)
+  * create menus to filter content
+  * as users click on menus, filter the content appropriately
+
+An example facet browser (for interface inspiration) is here: http://dbpedia.neofonie.de/
+
+Suggestion: use jQuery (there is a jQuery plugin for DBpedia Spotlight)
+http://dbpedia-spotlight.github.com/demo/dbpedia-spotlight-0.3.js
+
 ## rel8
 
 Given one URI, provides a list of other related URIs based on DBpedia Spotlight's definition of semantic relatedness (similar contexts), also try to use SPARQL queries to obtain more info such as type, links to other entities, categories, etc.
