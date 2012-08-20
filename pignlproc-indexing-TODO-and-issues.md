@@ -10,7 +10,7 @@ We might want to fork pignlproc inside the dbpedia-spotlight account. Then, when
 - Allow user-provided language argument to specify the correct analyzer for the given language, optionally including a user-provided Stoplist.      
 *Note → for consistency, the parameter should probably be the _exact_ Analyzer name (eg. ‘EnglishAnalyzer’) as used in org.apache.lucene.analysis - otherwise we’ll need to implement rather messy heuristics to figure out which analyzer the user wants.    
         _Update_: implemented for pignlproc.index.{LuceneTokenizer, GetCountsLucene}. User must specify language code and analyzer corresponding to the namespace structure of Lucene 3.6 org.apache.lucene.analysis 
-* Resolve redirects - Update: redirect resolution has been implemented by Pablo in dbpedia-spotlight in 
+* Resolve redirects - Update: redirect resolution has been implemented by Pablo in dbpedia-spotlight, using RedirectResolveFilter, but this still requires the user to first run ExtractCandidateMap. It would be better to do this directly during Hadoop indexing.   
 * Extract the paragraph on a page X as context for concept X
 * Compute total (Wikipedia-wide) token counts
 * Attempt to make context window size flexible
