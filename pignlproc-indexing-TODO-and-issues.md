@@ -7,10 +7,10 @@ We might want to fork pignlproc inside the dbpedia-spotlight account. Then, when
 - Refactor scripts to eliminate duplicate code (making use of macros & imports where possible), and eliminate any non-essential scripts from repo     
 - Create default config file to simplify indexing for new users - Update: see      
 [indexer-local.pig.params](https://github.com/chrishokamp/pignlproc/blob/master/indexer-local.pig.params) and [indexer.pig.params](https://github.com/chrishokamp/pignlproc/blob/master/indexer.pig.params)     
-- Allow user-provided language argument to specify the correct analyzer for the given language, optionally including a user-provided Stoplist.     
+- Allow user-provided language argument to specify the correct analyzer for the given language, optionally including a user-provided Stoplist.      
 *Note → for consistency, the parameter should probably be the _exact_ Analyzer name (eg. ‘EnglishAnalyzer’) as used in org.apache.lucene.analysis - otherwise we’ll need to implement rather messy heuristics to figure out which analyzer the user wants.    
-        → the Lucene mailing list probably has some good advice on this
-* Resolve redirects
+        _Update_: implemented for pignlproc.index.{LuceneTokenizer, GetCountsLucene}. User must specify language code and analyzer corresponding to the namespace structure of Lucene 3.6 org.apache.lucene.analysis 
+* Resolve redirects - Update: redirect resolution has been implemented by Pablo in dbpedia-spotlight in 
 * Extract the paragraph on a page X as context for concept X
 * Compute total (Wikipedia-wide) token counts
 * Attempt to make context window size flexible
