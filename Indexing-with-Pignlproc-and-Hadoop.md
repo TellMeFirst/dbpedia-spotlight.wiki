@@ -10,7 +10,8 @@ This page explains the steps required to generate an index in the format (URI,{(
 [Hadoop](http://hadoop.apache.org/) >= 0.20.x  (tested with 0.20.2)
      - if you only want to test the scripts in local mode, you won't need to install Hadoop, as Pig comes with a bundled Hadoop installation for local mode. 
 
-A stopword list with one word per line, such as [the one used by DBpedia-Spotlight](http://spotlight.dbpedia.org/download/release-0.4/stopwords.en.list)
+*Optional:
+A stopword list with one word per line, such as [the one used by DBpedia-Spotlight] (http://spotlight.dbpedia.org/download/release-0.4/stopwords.en.list)
 
 ## Steps
 1. Clone this fork of pignlproc
