@@ -22,7 +22,7 @@ git clone git@github.com:chrishokamp/dbpedia-spotlight-db
 ```
 ```      
 cd dbpedia-spotlight-db 
-git branch esaAndLsa    
+git checkout esaAndLsa    
 mvn install -DskipTests=true        
 ```
 Now you can either load into your IDE (import maven project), or run from command line. You'll need at least 14Gb of memory (set -Xmx14g) for the test to run without paging.            
