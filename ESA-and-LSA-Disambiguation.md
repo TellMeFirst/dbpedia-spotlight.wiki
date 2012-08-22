@@ -29,7 +29,7 @@ From command line:
 cd index         
 mvn scala:run -DmainClass=org.dbpedia.spotlight.db.IndexEsa "-DaddArgs=/path/to/the/files/ESAandLSA/"     
 ```     
--- Indexing is set to run with only the top 15 docs/term, and only the top 60 resources/resource so that memory requirements are not too high. This is just a demonstration, and does not show the best performance of the system.
+-- Indexing is set to run with only the top 15 resources/term, and only the top 60 resources/resource so that memory requirements are not too high. This is just a demonstration, and does not show the best performance of the system.
 -- Every 25,000 resources, you'll also see a ranked list of the most important dimensions for the particular resource. This demonstrates another very useful aspect of ESA - the capacity to rank relevant dimensions in a human-readable format.      
          
 ##Latent Semantic Analysis(LSA)
