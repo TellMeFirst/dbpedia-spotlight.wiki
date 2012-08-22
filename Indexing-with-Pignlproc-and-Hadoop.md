@@ -38,18 +38,33 @@ i.e.
 export PATH=/home/chris/programs/pig-0.10.0/bin:$PATH
 ```
 
-4. You're now ready to test in local mode.
-There are eight parameters that you'll need to supply to Pig - these are required for both local and distributed mode:   
-$DIR - the directory where the output files should be stored       
-$STOPLIST_PATH - the path to the directory containing the stoplist in HDFS, or on your local filesystem    
-$STOPLIST_NAME - the filename of the stoplist    
-$INPUT - the location of the wikipedia XML dump (see below for more info)    
-$MIN_COUNT - the minumum count for a token to be included in the index (i.e. '2' means that all counts >= 2 will be included)      
-$PIGNLPROC_JAR - the location of the pignlproc jar        
-$LANG - the language of the Wikidump (only English (en) is currently supported)     
-$MAX_SPAN_LENGTH - the maximum length for a paragraph span (in chars)            
+4. You're now ready to test in local mode. Modify the parameters in indexer-local.pig.params to control the indexing scripts. Note that not all params are used in all scripts - you can look at the top of each script to find the params that it uses. 
 
-   To test in local mode, run **examples/nerd-stats/indexer_small_cluster.pig** using parameters similar to the following:   
+| Param             | Function                                                                 |    
+|-------------------|--------------------------------------------------------------------------|                
+| **Input/Output**  ||                                                                         |     
+| $INPUT            | Specifies the path to the xml wikidump                                   |
+| $OUTPUT_DIR       | Specifies the directory for output         
+| **Configuration** ||                                                                         |
+| $MAX_SPAN_LENGTH  | The maximum span in chars for individual (not aggregate) contexts        |          
+| $MIN_COUNT        | The minimum count for a token to be included in a resource's token index |     
+| $MIN_CONTEXTS     | The minimum number of contexts a resource must have to be included       |     
+| $NUM_DOCS         | The number of resources in the wikidump (used to approximate idf)        |    
+| $N                | A cutoff param to keep only the top N tokens for a resource              |    
+| **Language-Specific**||
+| $LANG             | The lowercase language code ('en', 'fr', 'de', etc...)                   |
+| $ANALYZER_NAME*   | The name of the Lucene Analyzer to use (EnglishAnalyzer, FrenchAnalyzer, etc...|
+| $STOPLIST_NAME    | The filename of the stopwords file to use (i.e. 'stopwords.en.list')     |
+| $STOPLIST_PATH    | The path to the dir containing the stoplist (i.e. /user/hadoop/stoplists |
+| $PIGNLPROC_JAR    | The local path to the JAR containing the Pignlproc UDFs                  |
+| **Hadoop Configuration**||                                                                   |
+| $DEFAULT_PARALLEL | The default number of reducers to use (may be overridden by your cluster config|
+
+* The redirect patterns must be manually added to pignlproc.markup.AnnotatingMarkupParser getRedirectPatterns()
+      - currently only English, French, and German are supported           
+         
+
+   To test in local mode, modify indexer-local.pig.params for your local setup, then run **examples/indexing/indexer_small_cluster.pig**
    From top dir of pignlproc:    
    ```   
 pig -x local \    
@@ -109,8 +124,6 @@ indexer_small_cluster.pig
 hadoop fs -get /path/to/hadoop/output /path/to/local      
 if you want one big file instead of the part-* files, do:     
 hadoop fs **-getmerge** /path/to/hadoop/output /path/to/local     
-
-
 
 
 
