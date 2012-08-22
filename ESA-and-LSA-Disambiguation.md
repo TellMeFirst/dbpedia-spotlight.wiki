@@ -11,10 +11,10 @@ This disambiguation method requires two special indexes:
 In practice, the EsaVectorStore quickly grows very large if no filtering is implemented - thus the indexes had to be filtered at several points to keep things at a manageable size. More on this in the full report.
 
 **How to run the EsaIndexing example:**      
-First download this directory      
-Unzip everything
+First download this whole directory, maintaining the file structure      
+Decompress all compressed files and place where you like, but maintain the directory structure so that you don't have to change any paths in the code.      
 
-clone the this fork of dbpedia-spotlight-db: 
+Clone this fork of dbpedia-spotlight-db: 
 ```        
 git clone git@github.com:chrishokamp/dbpedia-spotlight-db
 ```
@@ -23,19 +23,26 @@ cd dbpedia-spotlight-db
 git branch esaAndLsa    
 mvn install -DskipTests=true        
 ```
-Now you can either load into your IDE (import maven project), or run from command line
- 
-
-
-You can run from inside your IDE,  
- 
-  
-
+Now you can either load into your IDE (import maven project), or run from command line. You'll need at least 14Gb of memory (set -Xmx14g) for the test to run without paging.            
+From command line:
+```     
+cd index         
+mvn scala:run -DmainClass=org.dbpedia.spotlight.db.IndexEsa "-DaddArgs=/path/to/the/files/ESAandLSA/"     
+```     
+-- Indexing is set to run with only the top 15 docs/term, and only the top 60 resources/resource so that memory requirements are not too high. This is just a demonstration, and does not show the best performance of the system.
+-- Every 25,000 docs, you'll also see a ranked list of the most important dimensions for the particular resource. This demonstrates a very useful aspect of ESA - the capacity to rank relevant dimensions in a human-readable format.      
+         
 ##Latent Semantic Analysis(LSA)
 LSA uses the Singular Value Decomposition (SVD) to greatly reduce the dimensions in a matrix by 'folding' similar dimensions together. However, one problem with pure LSA is that new documents and queries must be folded into the reduced-dimensional space, which requires storing the V_t matrix of term vectors and multiplying each query vector with this matrix. For large corpora, this quickly becomes infeasible, and it cancels out the main benefit of LSA, which is compressing very large matrices to more manageable sizes.
 
-One way of going around this is to conceptualize each resource as the centroid of its terms. This is very efficient in LSA, because all term vectors have the exact same dimensionality, and all dimensions are non-zero in general. After many failures at scaling up the vector folding process to the full corpus, the centroid approach was implemented as a test.
+One way of going around this is to conceptualize each resource as the centroid of its terms. This is very efficient in LSA, because all term vectors have the exact same dimensionality, and all dimensions are non-zero in general. After many failures at scaling up the vector folding process to the full corpus, the centroid approach was implemented as a test. The demo here has the top ten dimensions from the SVD, but its performance is only slightly better than random.     
 
-Note that the dimensions in V_t are scaled by SIGMA^(0.5). Mahout's SSVD has a command-line option to output V in this format, although it can also be done post-SVD.   
+Note that the dimensions in V_t are scaled by SIGMA^(0.5). Mahout's SSVD has a command-line option to output V in this format, although it can also be done post-SVD. 
+
+The instructions for running the LSA demo are the same as above, except the main class is IndexLsa.     
+```     
+cd index         
+mvn scala:run -DmainClass=org.dbpedia.spotlight.db.indexLsa "-DaddArgs=/path/to/the/files/ESAandLSA/"     
+```       
 
   
