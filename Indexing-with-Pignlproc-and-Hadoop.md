@@ -54,7 +54,7 @@ export PATH=/home/chris/programs/pig-0.10.0/bin:$PATH
 | $URI_LIST         | For filtering scripts, the location of the uri whitelist                 |    
 | **Language-Specific**||
 | $LANG             | The lowercase language code ('en', 'fr', 'de', etc...)                   |
-| $ANALYZER_NAME*   | The name of the Lucene Analyzer to use (EnglishAnalyzer, FrenchAnalyzer, etc...|
+| $ANALYZER_NAME*   | The name of the Lucene Analyzer to use (EnglishAnalyzer, FrenchAnalyzer, etc...)|
 | $STOPLIST_NAME    | The filename of the stopwords file to use (i.e. 'stopwords.en.list')     |
 | $STOPLIST_PATH    | The path to the dir containing the stoplist (i.e. /user/hadoop/stoplists)|
 | $PIGNLPROC_JAR    | The local path to the JAR containing the Pignlproc UDFs                  |
