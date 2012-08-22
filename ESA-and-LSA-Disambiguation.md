@@ -8,10 +8,17 @@ This disambiguation method requires two special indexes:
     - a Vector store (resource --> resources) which stores a vector for each resource, where the weights are obtained by taking the centroid of all of the token-->resources vectors from the context of that resource (provided by the inverted index).         
          *if this is confusing, just think of a matrix with docs as rows, and resources as columns, instead of tokens as columns as in classic tf*idf.
 
-In practice, the EsaVector store quickly grows very large if no filtering is implemented - thus the indexes had to be filtered at several points to keep things at a manageable size. More on this in the full report.
+In practice, the EsaVectorStore quickly grows very large if no filtering is implemented - thus the indexes had to be filtered at several points to keep things at a manageable size. More on this in the full report.
 
 How to run the EsaIndexing example:
-    
+
+clone the this fork of dbpedia-spotlight-db:
+git clone git@github.com:chrishokamp/dbpedia-spotlight-db 
+cd dbpedia-spotlight-db
+mvn install -DskipTests=true  
+
+
+You can run from inside your IDE,  
  
   
 
