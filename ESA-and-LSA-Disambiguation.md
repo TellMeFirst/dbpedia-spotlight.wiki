@@ -30,7 +30,7 @@ cd index
 mvn scala:run -DmainClass=org.dbpedia.spotlight.db.IndexEsa "-DaddArgs=/path/to/the/files/ESAandLSA/"     
 ```     
 -- Indexing is set to run with only the top 15 docs/term, and only the top 60 resources/resource so that memory requirements are not too high. This is just a demonstration, and does not show the best performance of the system.
--- Every 25,000 docs, you'll also see a ranked list of the most important dimensions for the particular resource. This demonstrates a very useful aspect of ESA - the capacity to rank relevant dimensions in a human-readable format.      
+-- Every 25,000 resources, you'll also see a ranked list of the most important dimensions for the particular resource. This demonstrates another very useful aspect of ESA - the capacity to rank relevant dimensions in a human-readable format.      
          
 ##Latent Semantic Analysis(LSA)
 LSA uses the Singular Value Decomposition (SVD) to greatly reduce the dimensions in a matrix by 'folding' similar dimensions together. However, one problem with pure LSA is that new documents and queries must be folded into the reduced-dimensional space, which requires storing the V_t matrix of term vectors and multiplying each query vector with this matrix. For large corpora, this quickly becomes infeasible, and it cancels out the main benefit of LSA, which is compressing very large matrices to more manageable sizes.
