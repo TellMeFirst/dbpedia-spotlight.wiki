@@ -3,7 +3,7 @@ This page describes the implementations of Explicit Semantic Analysis and Latent
 ##Explicit Semantic Analysis
 The basic intuition behind explicit semantic analysis is that Wikipedia pages represent concepts, and a document can be represented as a vector of Wikipedia concepts with weights indicating their importance or relatedness to the document. In the ESA implementation for DBpedia-Spotlight, we replace Wikipedia pages with DBpedia Resources - instead of using the text on each Wikipedia page, we use the aggregated context obtained by taking the context around each occurrence of the resource in Wikipedia. 
 
-This disambiguation method requires two special indexes:
+This disambiguation method requires two special indexes:        
     - an Inverted Index (token --> resources) which stores each resource where the token (key) occurs, along with its tf*idf weight for that resource         
     - a Vector store (resource --> resources) which stores a vector for each resource, where the weights are obtained by taking the centroid of all of the token-->resources vectors from the context of that resource (provided by the inverted index).         
          *if this is confusing, just think of a matrix with docs as rows, and resources as columns, instead of tokens as columns as in classic tf*idf.
