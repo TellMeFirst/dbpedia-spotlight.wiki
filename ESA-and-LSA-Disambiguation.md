@@ -11,8 +11,8 @@ This disambiguation method requires two special indexes:
 In practice, the EsaVectorStore quickly grows very large if no filtering is implemented - thus the indexes had to be filtered at several points to keep things at a manageable size. More on this in the full report.
 
 **How to run the EsaIndexing example:**      
-First download [these directories](https://www.dropbox.com/sh/doyolo4vph4c9t0/obL-WuJH5y), maintaining the file structure      
-Decompress all compressed files and place where you like, but maintain the directory structure so that you don't have to change any paths in the code.      
+First download [these directories](https://www.dropbox.com/sh/doyolo4vph4c9t0/obL-WuJH5y), maintaining the file structure.              
+Decompress all compressed files and place both directories in the same location, but maintain the internal directory structure so that you don't have to change any paths in the code.      
 
 Clone this fork of dbpedia-spotlight-db: 
 ```        
