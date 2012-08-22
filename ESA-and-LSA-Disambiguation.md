@@ -4,14 +4,14 @@ This page describes the implementations of Explicit Semantic Analysis and Latent
 The basic intuition behind explicit semantic analysis is that Wikipedia pages represent concepts, and a document can be represented as a vector of Wikipedia concepts with weights indicating their importance or relatedness to the document. In the ESA implementation for DBpedia-Spotlight, we replace Wikipedia pages with DBpedia Resources, but instead of using the text on each Wikipedia page, we use the aggregated context obtained by taking the context around each occurrence of the resource in Wikipedia. 
 
 This disambiguation method requires two special indexes:        
-    - an **Inverted Index** (token --> resources) which stores each resource where the token (key) occurs, along with its tf*idf weight for that resource         
+    - an **Inverted Index** (token --> resources) which stores each resource where the token (key) occurs, along with its tf-idf weight for that resource         
     - a **Vector store** (resource --> resources) which stores a vector for each resource, where the weights are obtained by taking the centroid of all of the token-->resources vectors from the context of that resource (provided by the inverted index).         
             *if this is confusing, just think of a matrix with docs as rows, and resources as columns, instead of tokens as columns as in classic tf*idf.        
 
 In practice, the EsaVectorStore quickly grows very large if no filtering is implemented - thus the indexes had to be filtered at several points to keep things at a manageable size. More on this in the full report.
 
 **How to run the EsaIndexing example:**      
-First download this whole directory, maintaining the file structure      
+First download [these directories](https://www.dropbox.com/sh/doyolo4vph4c9t0/obL-WuJH5y), maintaining the file structure      
 Decompress all compressed files and place where you like, but maintain the directory structure so that you don't have to change any paths in the code.      
 
 Clone this fork of dbpedia-spotlight-db: 
