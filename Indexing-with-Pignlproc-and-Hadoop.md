@@ -84,15 +84,16 @@ pig -x local -m indexer-local.pig.params
    Note also that the parameters containing paths must now be paths in HDFS     
    
 
-6.  There are currently six possibilities for indexing:           
-| **Script**                           |  **Function**                                                  |     
-|--------------------------------------|----------------------------------------------------------------|       
-|(1) indexer_small_cluster.pig         | create an index {URI, {(term, count),...}} - count in UDF      |          
-|(2) indexer_lucene.pig                | create an index of {URI, {(term, count),...}} - count in MapRed|
-|(3) tfidf.pig                         | create a tfidf index: {URI, {(term, weight),...}}              |
-|(4) uri_to_context_indexer.pig        | create an index {URI, aggregated context} (one long chararray) |
-|(5) uri_to_context_indexer_filter.pig | same as above, except filter by a user-provided list of URIs   | 
-|(6) sf_group.pig                      | create an index {SurfaceForm, {(URI),...}, count}              |
+There are currently six possibilities for indexing:
+           
+| Script                               | Function                                                       |                                                                                 
+|--------------------------------------|----------------------------------------------------------------|                          
+|indexer_small_cluster.pig             | create an index {URI, {(term, count),...}} - count in UDF      |                     
+|indexer_lucene.pig                    | create an index of {URI, {(term, count),...}} - count in MapRed|           
+|tfidf.pig                             | create a tfidf index: {URI, {(term, weight),...}}              |          
+|uri_to_context_indexer.pig            | create an index {URI, aggregated context} (one long chararray) |         
+|uri_to_context_indexer_filter.pig     | same as above, except filter by a user-provided list of URIs   |           
+|sf_group.pig                          | create an index {SurfaceForm, {(URI),...}, count}              |          
  
 -- Testing has shown that option (1) is **much more** efficient than (2) on small/mid-sized clusters (up to 45 mappers and 15 reducers), but these scripts have not yet been tested on a very large cluster.    
       
@@ -114,5 +115,4 @@ pig -m indexer.pig.params indexer_small_cluster.pig
 hadoop fs -get /path/to/hadoop/output /path/to/local      
 if you want one big file instead of the part-* files, do:     
 hadoop fs **-getmerge** /path/to/hadoop/output /path/to/local     
-
 
