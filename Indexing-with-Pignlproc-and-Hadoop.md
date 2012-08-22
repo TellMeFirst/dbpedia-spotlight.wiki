@@ -68,17 +68,9 @@ export PATH=/home/chris/programs/pig-0.10.0/bin:$PATH
    To test in local mode, modify indexer-local.pig.params for your local setup, then run **examples/indexing/indexer_small_cluster.pig**
    From top dir of pignlproc:    
    ```   
-pig -x local \    
--p DIR=/tmp/output \    
--p STOPLIST_PATH=/home/chris/projects/pignlproc/resources/ \    
--p STOPLIST_NAME=stopwords.en.list \    
--p PIGNLPROC_JAR=target/pignlproc-0.1.0-SNAPSHOT.jar \    
--p LANG=en \ 
--p INPUT=src/test/resources/enwiki-pages-articles-sample.xml \    
--p MIN_COUNT=2 \    
-examples/nerd-stats/indexer_small_cluster.pig     
+pig -x local -m indexer-local.pig.params
    ```
-     -Note: change $DIR if necessary to point to an output dir that works for you, and $STOPLIST_PATH to point to the directory containing your stoplist. When the script finishes, check to $DIR to confirm output.        
+     -Note: change $OUTPUT_DIR if necessary to point to an output dir that works for you, and $STOPLIST_PATH to point to the directory containing your stoplist. When the script finishes, check to $DIR to confirm output.        
 
 5. If you want to run indexing on an actual Hadoop cluster, you'll first need to put your wikidump and stoplist into the Hadoop File System (HDFS).     
    ```
@@ -92,10 +84,16 @@ examples/nerd-stats/indexer_small_cluster.pig
    Note also that the parameters containing paths must now be paths in HDFS     
    
 
-6.  There are currently two possibilities for indexing:           
-1) Run indexing using a script written for smaller clusters which counts tokens inside a UDF: indexer_small_cluster.pig       
-2) Run indexing using a script written to take maximum advantage of parallelization, but requiring much more intermediate storage: indexer_lucene.pig        
-
+6.  There are currently six possibilities for indexing:           
+| **Script**                           |  **Function**                                                  |     
+|--------------------------------------|----------------------------------------------------------------|       
+|(1) indexer_small_cluster.pig         | create an index {URI, {(term, count),...}} - count in UDF      |          
+|(2) indexer_lucene.pig                | create an index of {URI, {(term, count),...}} - count in MapRed|
+|(3) tfidf.pig                         | create a tfidf index: {URI, {(term, weight),...}}              |
+|(4) uri_to_context_indexer.pig        | create an index {URI, aggregated context} (one long chararray) |
+|(5) uri_to_context_indexer_filter.pig | same as above, except filter by a user-provided list of URIs   | 
+|(6) sf_group.pig                      | create an index {SurfaceForm, {(URI),...}, count}              |
+ 
 -- Testing has shown that option (1) is **much more** efficient than (2) on small/mid-sized clusters (up to 45 mappers and 15 reducers), but these scripts have not yet been tested on a very large cluster.    
       
 Make sure that $HADOOP_HOME is set to the location of your local Hadoop installation.     
@@ -105,18 +103,9 @@ echo $HADOOP_HOME
 ```
 From your client machine you can now run the script using something like the following:        
 
-pig \   
--p DIR=/user/hadoop/output \    
--p STOPLIST_PATH=/user/hadoop/input \    
--p STOPLIST_NAME=stopwords.en.list \    
--p INPUT=/user/hadoop/wikidump/enwiki-latest-pages-articles.xml \    
--p MIN_COUNT=2 \    
--p PIGNLPROC_JAR=pignlproc-0.1.0-SNAPSHOT.jar \    
--p LANG=en \      
--p MAX_SPAN_LENGTH=5000 \        
-indexer_small_cluster.pig    
+pig -m indexer.pig.params indexer_small_cluster.pig    
     
---- substitute 'indexer_small_cluster.pig' with 'indexer_lucene.pig' to try the script that maximizes parallelization for large clusters.    
+--- substitute 'indexer_small_cluster.pig' with 'tfidf.pig' to try the script that creates a tfidf index.        
     
 **Notes:**      
 1- the speed of indexing obviously depends upon the size of your cluster. Constraints such as the size of hadoop.tmp.dir may also affect performance. This code has been tested on the full English Wikipedia with (relatively) good performance on a five-node cluster.      
@@ -125,6 +114,5 @@ indexer_small_cluster.pig
 hadoop fs -get /path/to/hadoop/output /path/to/local      
 if you want one big file instead of the part-* files, do:     
 hadoop fs **-getmerge** /path/to/hadoop/output /path/to/local     
-
 
 
