@@ -42,7 +42,7 @@ Note that the dimensions in V_t are scaled by SIGMA^(0.5). Mahout's SSVD has a c
 The instructions for running the LSA demo are the same as above, except the main class is IndexLsa.     
 ```     
 cd index         
-mvn scala:run -DmainClass=org.dbpedia.spotlight.db.indexLsa "-DaddArgs=/path/to/the/files/ESAandLSA/"     
+mvn scala:run -DmainClass=org.dbpedia.spotlight.db.IndexLsa "-DaddArgs=/path/to/the/files/ESAandLSA/"     
 ```       
 
   
