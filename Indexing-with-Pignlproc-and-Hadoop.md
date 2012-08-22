@@ -95,7 +95,7 @@ There are currently six possibilities for indexing:
 |uri_to_context_indexer_filter.pig     | same as above, except filter by a user-provided list of URIs   |           
 |sf_group.pig                          | create an index {SurfaceForm, {(URI),...}, count}              |          
  
--- Testing has shown that option (1) is **much more** efficient than (2) on small/mid-sized clusters (up to 45 mappers and 15 reducers), but these scripts have not yet been tested on a very large cluster.    
+-- Testing has shown that indexer_small_cluster.pig is **much more** efficient than indexer_lucene.pig on small/mid-sized clusters (up to 35 mappers and 15 reducers), but these scripts have not yet been tested on a very large cluster.    
       
 Make sure that $HADOOP_HOME is set to the location of your local Hadoop installation.     
 ```
