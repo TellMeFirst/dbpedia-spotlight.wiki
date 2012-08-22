@@ -70,7 +70,7 @@ export PATH=/home/chris/programs/pig-0.10.0/bin:$PATH
    ```   
 pig -x local -m indexer-local.pig.params indexer_small_cluster.pig
    ```
-     -Note: change $OUTPUT_DIR if necessary to point to an output dir that works for you, and $STOPLIST_PATH to point to the directory containing your stoplist. When the script finishes, check to $DIR to confirm output.        
+     -Note: change $OUTPUT_DIR if necessary to point to an output dir that works for you, and $STOPLIST_PATH to point to the directory containing your stoplist. When the script finishes, check $OUTPUT_DIR to confirm output.        
 
 5. If you want to run indexing on an actual Hadoop cluster, you'll first need to put your wikidump and stoplist into the Hadoop File System (HDFS).     
    ```
