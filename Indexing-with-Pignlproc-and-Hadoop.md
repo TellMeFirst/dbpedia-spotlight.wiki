@@ -50,7 +50,8 @@ export PATH=/home/chris/programs/pig-0.10.0/bin:$PATH
 | $MIN_COUNT        | The minimum count for a token to be included in a resource's token index |     
 | $MIN_CONTEXTS     | The minimum number of contexts a resource must have to be included       |     
 | $NUM_DOCS         | The number of resources in the wikidump (used to approximate idf)        |    
-| $N                | A cutoff param to keep only the top N tokens for a resource              |    
+| $N                | A cutoff param to keep only the top N tokens for a resource              |
+| $URI_LIST         | For filtering scripts, the location of the uri whitelist                 |    
 | **Language-Specific**||
 | $LANG             | The lowercase language code ('en', 'fr', 'de', etc...)                   |
 | $ANALYZER_NAME*   | The name of the Lucene Analyzer to use (EnglishAnalyzer, FrenchAnalyzer, etc...|
