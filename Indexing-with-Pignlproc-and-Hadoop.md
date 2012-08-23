@@ -1,4 +1,4 @@
-This page explains the steps required to generate an index in the format (URI,{(token_1, count_1),...,(token_N, count_N)}) from an XML dump of Wikipedia using Apache Pig and Hadoop. Some of this code is still in the testing phase, but each of the steps described here have been tested successfully using clients running Ubuntu 10.04 and 12.04, and a Hadoop cluster of five machines running Ubuntu 10.04, as well as in local and pseudo-distributed modes on a single machine. Please keep in mind that this code is changing every day, so expect some of these instructions to change quickly.
+This page explains the steps required to generate several types of indexes from an XML dump of Wikipedia using Apache Pig and Hadoop. Some of this code is still in the testing phase, but each of the steps described here have been tested successfully using clients running Ubuntu 10.04 and 12.04, and a Hadoop cluster of five machines running Ubuntu 10.04, as well as in local and pseudo-distributed modes on a single machine. 
 
 ## What You'll Need
 [JDK >= 1.6](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
