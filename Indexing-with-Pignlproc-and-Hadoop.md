@@ -111,14 +111,18 @@ pig -m indexer.pig.params indexer_small_cluster.pig
 ##Output##
 Support for bz2 compressed JSON output has been added using pignlproc.storage.JsonCompressedStorage. If you want to change the output format, modify the last line of the scripts.
 i.e.
-```
+
+```            
 STORE counts INTO '$OUTPUT_DIR/token_counts_big_cluster.TSV.bz2' USING PigStorage();
-```
+```            
+
 or
-```
+
+```             
 DEFINE JsonCompressedStorage pignlproc.storage.JsonCompressedStorage();
 STORE counts INTO '$OUTPUT_DIR/token_counts_big_cluster.TSV.bz2' USING JsonCompressedStorage();
-```     
+```                  
+         
 **Notes:**      
 1- the speed of indexing obviously depends upon the size of your cluster. Constraints such as the size of hadoop.tmp.dir may also affect performance. This code has been tested on the full English Wikipedia with (relatively) good performance on a five-node cluster.      
 2- you only need the pignlproc JAR and the example scripts to use this code with Hadoop. You can just copy examples/indexing/indexer_small_cluster.pig, examples/indexing/indexer_lucene.pig and target/pignlproc-0.1.0-SNAPSHOT.jar to a client machine configured for your cluster if you built the project on a different machine (you'll need Apache Pig though).  
@@ -127,9 +131,10 @@ hadoop fs -get /path/to/hadoop/output /path/to/local
 if you want one big file instead of the part-* files, do:     
 hadoop fs **-getmerge** /path/to/hadoop/output /path/to/local        
 *if you used JsonCompressedStorage(), you'll need to delete the automatically generated header and schema files before using -getmerge, otherwise the file will not be recognized as bz2.      
-Example:     
-```
+Example:
+     
+```             
 hadoop fs -rm /user/hadoop/output/tfidf_token_weights.json.bz2/.pig_header
 hadoop fs -rm /user/hadoop/output/tfidf_token_weights.json.bz2/.pig_schema
-```       
+```                       
 
