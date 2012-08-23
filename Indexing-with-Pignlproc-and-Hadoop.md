@@ -68,7 +68,7 @@ export PATH=/home/chris/programs/pig-0.10.0/bin:$PATH
    To test in local mode, modify indexer-local.pig.params for your local setup, then run **examples/indexing/indexer_small_cluster.pig**
    From top dir of pignlproc:    
    ```   
-pig -x local -m indexer-local.pig.params indexer_small_cluster.pig
+pig -x local -m indexer-local.pig.params examples/indexing/indexer_small_cluster.pig
    ```
      -Note: change $OUTPUT_DIR if necessary to point to an output dir that works for you, and $STOPLIST_PATH to point to the directory containing your stoplist. When the script finishes, check $OUTPUT_DIR to confirm output.        
 
