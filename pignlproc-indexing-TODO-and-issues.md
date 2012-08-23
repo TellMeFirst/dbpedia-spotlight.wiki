@@ -4,7 +4,7 @@ We might want to fork pignlproc inside the dbpedia-spotlight account. Then, when
 
 ## TODO   
 - output compressed JSON - Update: fixed using [JsonCompressedStorage](https://github.com/chrishokamp/pignlproc/blob/master/src/main/java/pignlproc/storage/JsonCompressedStorage.java) 
-- Refactor scripts to eliminate duplicate code (making use of macros & imports where possible), and eliminate any non-essential scripts from repo     
+- Refactor scripts to eliminate duplicate code (making use of macros & imports where possible), and eliminate any non-essential scripts from repo. **Update:** non-essential scripts have been eliminated, but we still need to add macros for the Wikipedia .xml dump processing part of the scripts and deal with some duplicate code.           
 - Create default config file to simplify indexing for new users - Update: see      
 [indexer-local.pig.params](https://github.com/chrishokamp/pignlproc/blob/master/indexer-local.pig.params) and [indexer.pig.params](https://github.com/chrishokamp/pignlproc/blob/master/indexer.pig.params)     
 - Allow user-provided language argument to specify the correct analyzer for the given language, optionally including a user-provided Stoplist.      
