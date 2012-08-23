@@ -121,9 +121,15 @@ STORE counts INTO '$OUTPUT_DIR/token_counts_big_cluster.TSV.bz2' USING JsonCompr
 ```     
 **Notes:**      
 1- the speed of indexing obviously depends upon the size of your cluster. Constraints such as the size of hadoop.tmp.dir may also affect performance. This code has been tested on the full English Wikipedia with (relatively) good performance on a five-node cluster.      
-2- you only need the pignlproc JAR and the example scripts to use this code with Hadoop. You can just copy examples/nerd-stats/indexer_small_cluster.pig, examples/nerd-stats/indexer_lucene.pig and target/pignlproc-0.1.0-SNAPSHOT.jar to a client machine configured for your cluster if you built the project on a different machine (you'll need Apache Pig though).  
+2- you only need the pignlproc JAR and the example scripts to use this code with Hadoop. You can just copy examples/indexing/indexer_small_cluster.pig, examples/indexing/indexer_lucene.pig and target/pignlproc-0.1.0-SNAPSHOT.jar to a client machine configured for your cluster if you built the project on a different machine (you'll need Apache Pig though).  
 3- Once indexing has finished, to get the files back on to your local machine, do:    
 hadoop fs -get /path/to/hadoop/output /path/to/local      
 if you want one big file instead of the part-* files, do:     
-hadoop fs **-getmerge** /path/to/hadoop/output /path/to/local     
+hadoop fs **-getmerge** /path/to/hadoop/output /path/to/local        
+*if you used JsonCompressedStorage(), you'll need to delete the automatically generated header and schema files before using -getmerge, otherwise the file will not be recognized as bz2.      
+Example:     
+```
+hadoop fs -rm /user/hadoop/output/tfidf_token_weights.json.bz2/.pig_header
+hadoop fs -rm /user/hadoop/output/tfidf_token_weights.json.bz2/.pig_schema
+```       
 
