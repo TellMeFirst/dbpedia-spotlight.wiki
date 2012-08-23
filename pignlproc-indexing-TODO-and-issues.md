@@ -3,20 +3,19 @@ This page was created to track the TODO list for Hadoop indexing using Apache Pi
 We might want to fork pignlproc inside the dbpedia-spotlight account. Then, when someone wants to work on one of the things below, a GitHub issue can be opened and assigned. Or we could move all these things into GitHub issues anyways.
 
 ## TODO   
-- output compressed JSON - Update: fixed using [JsonCompressedStorage](https://github.com/chrishokamp/pignlproc/blob/master/src/main/java/pignlproc/storage/JsonCompressedStorage.java) 
+- output compressed JSON - **Update:** fixed using [JsonCompressedStorage](https://github.com/chrishokamp/pignlproc/blob/master/src/main/java/pignlproc/storage/JsonCompressedStorage.java) 
 - Refactor scripts to eliminate duplicate code (making use of macros & imports where possible), and eliminate any non-essential scripts from repo. **Update:** non-essential scripts have been eliminated, but we still need to add macros for the Wikipedia .xml dump processing part of the scripts and deal with some duplicate code.           
-- Create default config file to simplify indexing for new users - Update: see      
+- Create default config file to simplify indexing for new users - **Update:** see      
 [indexer-local.pig.params](https://github.com/chrishokamp/pignlproc/blob/master/indexer-local.pig.params) and [indexer.pig.params](https://github.com/chrishokamp/pignlproc/blob/master/indexer.pig.params)     
 - Allow user-provided language argument to specify the correct analyzer for the given language, optionally including a user-provided Stoplist.      
 *Note → for consistency, the parameter should probably be the _exact_ Analyzer name (eg. ‘EnglishAnalyzer’) as used in org.apache.lucene.analysis - otherwise we’ll need to implement rather messy heuristics to figure out which analyzer the user wants.    
-        _Update_: implemented for pignlproc.index.{LuceneTokenizer, GetCountsLucene}. User must specify language code and analyzer corresponding to the namespace structure of Lucene 3.6 org.apache.lucene.analysis 
-* Resolve redirects - Update: redirect resolution has been implemented by Pablo in dbpedia-spotlight, using RedirectResolveFilter, but this still requires the user to first run ExtractCandidateMap. It would be better to do this directly during Hadoop indexing.   
+        **Update:** implemented for pignlproc.index.{LuceneTokenizer, GetCountsLucene}. User must specify language code and analyzer corresponding to the namespace structure of Lucene 3.6 org.apache.lucene.analysis 
+* Resolve redirects - **Update:** redirect resolution has been implemented by Pablo in dbpedia-spotlight, using RedirectResolveFilter, but this still requires the user to first run ExtractCandidateMap. It would be better to do this directly during Hadoop indexing.   
 * Extract the paragraph on a page X as context for concept X
 * Compute total (Wikipedia-wide) token counts
 * Attempt to make context window size flexible
 * Parse bullet points as context on disambiguation pages
 * Modify [ParsingWikipediaLoader] (https://github.com/chrishokamp/pignlproc/blob/master/src/main/java/pignlproc/storage/ParsingWikipediaLoader.java) to allow bzipped input - some attempts at this have already been made, but enabling compressed input for custom loaders is not as straightforward as it might seem.    
-* Update indexing How-To on DBpedia-Spotlight wiki to reflect new changes in indexing scripts
 * Write quality tests using PigUnit for new classes in pignlproc - [GetCountsLucene](https://github.com/chrishokamp/pignlproc/blob/master/src/main/java/pignlproc/index/GetCountsLucene.java) and [ParagraphsWithLink](https://github.com/chrishokamp/pignlproc/blob/master/src/main/java/pignlproc/evaluation/ParagraphsWithLink.java) especially.      
 
 
