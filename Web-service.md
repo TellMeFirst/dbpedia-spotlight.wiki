@@ -1,6 +1,7 @@
 This page gives an introduction on how to use the DBpedia Spotlight Web Service. The available service endpoints are listed below and described in more details in the [User's Manual](http://dbpedia.org/spotlight/usersmanual).
-  * http://spotlight.dbpedia.org/rest/annotate : takes text as input, recognizes entities/concepts to annotate and chooses an identifier for each recognized entity/concept given the context.
-  * http://spotlight.dbpedia.org/rest/disambiguate : takes wiki markup as input, where entities/concepts have already been recognized and marked with square brackets. Chooses an identifier for each recognized entity/concept given the context.
+  * [http://spotlight.dbpedia.org/rest/spot](Spotting) : takes text as input and recognizes entities/concepts to annotate. Several spotting techniques are available, such as dictionary lookup and Named Entity Recognition (NER) as described [here](Spotting). 
+  * http://spotlight.dbpedia.org/rest/disambiguate : takes spotted text input, where entities/concepts have already been recognized and marked as wiki markup or xml. Chooses an identifier for each recognized entity/concept given the context. More info [here](Disambiguation).
+  * http://spotlight.dbpedia.org/rest/annotate : runs spotting and disambiguation. Takes text as input, recognizes entities/concepts to annotate and chooses an identifier for each recognized entity/concept given the context. More info [here](Annotation).
   * http://spotlight.dbpedia.org/rest/candidates : similar to annotate, but returns a ranked list of candidates instead of deciding on one.
 
 The WADL (Web Application Description Language) file describing our endpoint is available at: http://spotlight.dbpedia.org/rest/application.wadl
