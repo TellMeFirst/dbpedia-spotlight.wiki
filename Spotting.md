@@ -30,14 +30,15 @@ Example output:
 
 ## Parameters
 
-Supported spotters:
-* Default,
-* LingPipeSpotter,
-* AtLeastOneNounSelector,
-* CoOccurrenceBasedSelector,
-* NESpotter,
-* WikiMarkupSpotter
-* KeyphraseSpotter
+You can change the strategy using for spotting by changing the value of the ```&spotter=``` parameter passed to our web service. Supported spotters:
+* ```Default```, picks the first spotter informed in the configuration file
+* ```LingPipeSpotter```, uses a dictionary of known names to spot
+* ```AtLeastOneNounSelector```, uses the dictionary and removes spots that do not contain a noun
+* ```CoOccurrenceBasedSelector```, uses the dictionary and removes spots that "look like" a non-entity (as trained by feature co-occurrence statistics)
+* ```NESpotter```, uses the OpenNLP default models for Named Entity Recognition (NER)
+* ```KeyphraseSpotter```, uses the Kea default models for Keyphrase Extraction
+* ```WikiMarkupSpotter```, assumes that another tool has performed spotting and encoded the spots as WikiMarkup
+* ```SpotXmlParser```, assumes that another tool has performed spotting and encoded the spots as [[SpotXml]].
 
 See: [org.dbpedia.spotlight.model.SpotterConfiguration.SpotterPolicy](https://github.com/dbpedia-spotlight/dbpedia-spotlight/blob/master/core/src/main/java/org/dbpedia/spotlight/model/SpotterConfiguration.java)
 
