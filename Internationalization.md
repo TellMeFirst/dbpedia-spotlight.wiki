@@ -164,10 +164,9 @@ This file was saved as server.es.properties at /usr/local/spotlight/dbpedia_data
 [1] - `mvn scala:run -DmainClass= org.dbpedia.spotlight.web.rest.Server "-DaddArgs=/usr/local/spotlight/dbpedia_data/es/server.es.properties"`
 
 
-***
+## 6. Further Information
 
-Please feel free to email me if you have encountered some error or need specific information.
-
+Please feel free to subscribe and e-mail [dpb-spotlight-users](https://lists.sourceforge.net/lists/admindb/dbp-spotlight-users) (cc. Sandro) if you have found errors or need more information.
 
 ***
 
