@@ -100,7 +100,7 @@ E.g:  /usr/local/spotlight/dbpedia_data/es/data/3.8
 
 Unpack the files index.tgz and spot_selectior.tgz inside the folder /usr/local/spotlight/dbpedia_data/es/data.
 
-Make a copy of the downloaded files (list below) from http://opennlp.sourceforge.net/models-1.5/. to the folder /usr/local/spotlight/dbpedia_data/es/data/opennlp/spanish. These files need to be available in two formats (bin and zip). To create the zip files, just copy the bin files and rename it.
+Make a copy of the downloaded files (list below) from http://opennlp.sourceforge.net/models-1.5/. to the folder /usr/local/spotlight/dbpedia_data/es/data/opennlp/spanish.
 
 After the above steps, your folder/files structure should be similar to that shown below:
  <p align="center">
