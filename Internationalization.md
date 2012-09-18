@@ -86,7 +86,7 @@ After the above steps, your folder/files structure should be similar to that sho
  <p align="center">
 ![dbpedia folder](http://dl.dropbox.com/u/99877231/dbpedia/dbpdia_folder.png)
 </p>
-Get the <a href="https://github.com/dbpedia-spotlight/dbpedia-spotlight/blob/master/conf/indexing.properties" target="_blank"> indexing.properties file </a> from DBPedia Spotlight CONF folder and set the properties to your target language, files/folders structure. On the next page you have an example of how would this file to Spanish language and folder/files structure <a href="http://dl.dropbox.com/u/99877231/dbpedia/conf/indexing.es.properties" target="_blank">here </a>.
+Get the <a href="https://github.com/dbpedia-spotlight/dbpedia-spotlight/blob/master/conf/indexing.properties" target="_blank"> indexing.properties file </a> from DBPedia Spotlight CONF folder and set the properties to your target language, files/folders structure. <a href="http://dl.dropbox.com/u/99877231/dbpedia/conf/indexing.es.properties" target="_blank">Here </a> you have an example of how would this file to Spanish language and folder/files structure.
 The file was saved with the name indexing.es.properties in /usr/local/spotlight/dbpedia_data/es folder.
 
 
