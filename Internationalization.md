@@ -1,7 +1,7 @@
 Initial guidelines were provided on [Semantic Web Answers](http://answers.semanticweb.com/questions/4075 /dbpedia-spotlight-in-other-languages). We will expand them here as we go. For more details on how to run each step of DBpedia Spotlight's data generation, see the [[Data Generation Manual]] and the latest version of [index.sh](https://github.com/dbpedia-spotlight/dbpedia-spotlight/blob/master/bin/index.sh)
 
 
-## **1. Getting Files**
+##1. Getting Files
 
 Before start building indexes and Spotters training operations, you need to get the following files for your target language.
 
@@ -49,6 +49,8 @@ Link: http://opennlp.sourceforge.net/models-1.5/
 
  Link:http://svn.tartarus.org/snowball/trunk/website/algorithms/
 
+##2. Lucene's Analyzers
+
 **Note:** below folders are suggestions. You can customize according to your operation system and personal preferences. As an example, let’s building  an index and training LingPipeSpotter in Spanish using Linux
 after getting all files, create a folder named as /usr/local/spotlight/dbpedia_data and subfolders /usr/local/spotlight/dbpedia_data/es, /usr/local/spotlight/dbpedia_data/es/data, /usr/local/spotlight/dbpedia_data/es/data/opennlp,  /usr/local/spotlight/dbpedia_data/es/data/opennlp/spanish and /usr/local/spotlight/dbpedia_data/es/data/output in /usr/local/spotlight/. 
 
@@ -90,14 +92,14 @@ Get the <a href="https://github.com/dbpedia-spotlight/dbpedia-spotlight/blob/mas
 The file was saved with the name indexing.es.properties in /usr/local/spotlight/dbpedia_data/es folder.
 
 
-## 2. Building indexes
+## 3. Building indexes
 
 We are ready to run the script available at https://github.com/dbpedia-spotlight/dbpedia-spotlight/blob/master/bin/index.sh. <a href="http://dl.dropbox.com/u/99877231/dbpedia/conf/example_index.sh">[1]</a>
 
 
-## 3. Training the Spotters
+## 4. Training the Spotters
 
-##3.1 – LingPipe
+##4.1 – LingPipe
 
 Before use a spotter, you need training it. Please, run the follow command to training your LingPipe spotter:
 
@@ -106,7 +108,7 @@ Before use a spotter, you need training it. Please, run the follow command to tr
 At the end, you have a new surfaceForms.tsv.SpotterDictionary file stored in output folder(/usr/local/spotlight/dbpedia_data/es/data/output). Make a copy to /usr/local/spotlight/dbpedia_data/es/data/spotter.dict, replacing the spotter.dict file.
 
 
-## 4. Configuring the server
+## 5. Configuring the server
 
 
 After executing all tasks above, it is possible run the Server to checking the results. At this point the last task is configure server.properties available in CONF folder on DBPedia Spotlight. 
