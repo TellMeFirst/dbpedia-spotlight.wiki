@@ -1,4 +1,3 @@
-
 Author: Sandro Coelho(sandro.coelho@ice.ufjf.br)
 
 ##1. Getting Files
@@ -167,7 +166,7 @@ This file was saved as server.es.properties at /usr/local/spotlight/dbpedia_data
 
 ***
 
-Please feel free to email me if you have encountered some error, need specific information or a quote.
+Please feel free to email me if you have encountered some error or need specific information.
 
 
 ***
