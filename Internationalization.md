@@ -1,67 +1,88 @@
-Author: Sandro Coelho(sandro.coelho@ice.ufjf.br)
+Author: Sandro Coelho (@sandroacoelho)
 
-##1. Getting Files
+##1. Obtaining Data
 
-Before start building indexes and Spotters training operations, you need to get the following files for your target language.
+Before start building indexes and Spotters training operations, you need to get the following files for your target language. 
 
-1 - Latest DBpedia files, listed below.
+0 - Let's use the variable ```$lang``` to represent your i18n language code -- e.g. "en" for English, "pt" for Portuguese, etc.
 
-    - labels_XX.nt.bz2;
-    - redirects_XX.nt.bz2;
-    - disambiguations_XX.nt.bz2;
-    - instance_types_XX.nt.bz2.
+Example command line:
+```
+export lang=en
+```
 
-Replace XX to your i18n language code. For English, EN. E.g labels_en.nt.bz2. For Portuguese ,PT etc).
-Link: http://downloads.dbpedia.org/
+1 - Get latest DBpedia files containing labels, redirects, disambiguations and instance_types from http://downloads.dbpedia.org/
 
-2 - Latest Wikipedia dump (XXwiki-latest-pages-articles.xml.bz2 file).
+```
+wget http://downloads.dbpedia.org/3.8/$lang/labels_$lang.nt.bz2;
+wget http://downloads.dbpedia.org/3.8/$lang/redirects_$lang.nt.bz2;
+wget http://downloads.dbpedia.org/3.8/$lang/disambiguations_XX.nt.bz2;
+wget http://downloads.dbpedia.org/3.8/$lang/instance_types_XX.nt.bz2.
+```
+
+2 - Get the latest Wikipedia dump (XXwiki-latest-pages-articles.xml.bz2 file).
 Link: http://en.wikipedia.org/wiki/Wikipedia:Database_download
 
-3 - A dictionary (already built) for LingPipe Spotter. This file will be replaced to a new one generated in your language.
-Link: http://dbp-spotlight.svn.sourceforge.net/viewvc/dbp-spotlight/tags/release-0.5/dist/src/deb/control/data/usr/share/dbpedia-spotlight/spotter.dict
+```
+wget "http://dumps.wikimedia.org/ptwiki/latest/"$lang"wiki-latest-pages-articles.xml.bz2"
+```
 
-4 - A small index already built that will also be replaced too
-Link: http://dbp-spotlight.svn.sourceforge.net/viewvc/dbp-spotlight/tags/release-0.5/dist/src/deb/control
+3 - A dictionary (already built) for LingPipe Spotter. This file will later be replaced by a new one generated in your language.
+
+```
+wget http://dbp-spotlight.svn.sourceforge.net/viewvc/dbp-spotlight/tags/release-0.5/dist/src/deb/control/data/usr/share/dbpedia-spotlight/spotter.dict
+```
+
+4 - A small index (also already built) that will also later be replaced.
+
+```
+wget http://dbp-spotlight.svn.sourceforge.net/viewvc/dbp-spotlight/tags/release-0.5/dist/src/deb/control
 /data/usr/share/dbpedia-spotlight/index.tgz
+```
 
-5 -  A Hidden Markov Model file available at the follow link.
-Link: http://dbp-spotlight.svn.sourceforge.net/viewvc/dbp-spotlight/tags/release-0.5/dist/src/deb/control/data/usr/share/dbpedia-spotlight/pos-en-general-brown.HiddenMarkovModel
+5 - A Hidden Markov Model file used for POS tagging.
 
-6 - CoOccurrenceBasedSelector files
+```
+wget http://dbp-spotlight.svn.sourceforge.net/viewvc/dbp-spotlight/tags/release-0.5/dist/src/deb/control/data/usr/share/dbpedia-spotlight/pos-en-general-brown.HiddenMarkovModel
+```
+
+6 - Models for enabling the CoOccurrenceBasedSelector (in English) -- can be skipped if you remove CoOccurrenceBasedSelector from your config file
 Link: http://spotlight.dbpedia.org/download/release-0.5/spot_selector.tgz
 
-7 - Apache OpenNLP models
+7 - Apache OpenNLP models for tokenization, sentence splitting, noun phrase chunking and named entity recognition from http://opennlp.sourceforge.net/models-1.5
 
-    - xx-chunker.bin;
-    - xx-ner-location.bin;
-    - xx-ner-organization.bin;
-    - xx-ner-person.bin;
-    - xx-ner-pos-maxent.bin;
-    - xx-sent.bin;
-    - xx-token.bin;
+```
+wget http://opennlp.sourceforge.net/models-1.5/$lang-ner-location.bin
+wget http://opennlp.sourceforge.net/models-1.5/$lang-chunker.bin;
+wget http://opennlp.sourceforge.net/models-1.5/$lang-ner-location.bin;
+wget http://opennlp.sourceforge.net/models-1.5/$lang-ner-organization.bin;
+wget http://opennlp.sourceforge.net/models-1.5/$lang-ner-person.bin;
+wget http://opennlp.sourceforge.net/models-1.5/$lang-ner-pos-maxent.bin;
+wget http://opennlp.sourceforge.net/models-1.5/$lang-sent.bin;
+wget http://opennlp.sourceforge.net/models-1.5/$lang-token.bin;
+```
 
-Important note: not all files above will be available in your language (How to build procedures are not covered in this tutorial).
+**Important note**: not all files above will be available in your language. We do not cover in this tutorial how to build OpenNLP models for your language. You will need to consult their manuals for that.
+
 At first, you can download equivalent files generated in English and rename to your language code. E.g.: es-token.bin is not available. Please download the en-token.bin and rename it to es-token.bin.
 Link: http://opennlp.sourceforge.net/models-1.5/
 
-8 - Finally, get a stopword file (stopwords.txt). At the link you have good examples that you can use. The file should contain one word per line.
+8 - Finally, get a stopword file (stopwords.txt). The file should contain one word per line.
 
- Link:http://svn.tartarus.org/snowball/trunk/website/algorithms/
+You can use the files available from the Snowball project as starting points:
+http://svn.tartarus.org/snowball/trunk/website/algorithms/
 
-**Note:** below folders are suggestions. You can customize according to your operation system and personal preferences. As an example, let’s building  an index and training LingPipeSpotter in Spanish using Linux
+### An Example with Spanish
+
+**Note:** the folder organization below is only a suggestion. You can customize according to your operation system and personal preferences. As an example, let's build an index and a LingPipeSpotter dictionary in Spanish using Linux
 after getting all files, create a folder named as /usr/local/spotlight/dbpedia_data and subfolders /usr/local/spotlight/dbpedia_data/es, /usr/local/spotlight/dbpedia_data/es/data, /usr/local/spotlight/dbpedia_data/es/data/opennlp,  /usr/local/spotlight/dbpedia_data/es/data/opennlp/spanish and /usr/local/spotlight/dbpedia_data/es/data/output in /usr/local/spotlight/. 
 
-mkdir /usr/local/spotlight/dbpedia_data
-
-mkdir /usr/local/spotlight/dbpedia_data/es   
-
-mkdir /usr/local/spotlight/dbpedia_data/es/data
-
-mkdir /usr/local/spotlight/dbpedia_data/es/data/opennlp
-
-mkdir /usr/local/spotlight/dbpedia_data/es/data/opennlp/spanish 
-
-mkdir /usr/local/spotlight/dbpedia_data/es/data/output
+    mkdir /usr/local/spotlight/dbpedia_data
+    mkdir /usr/local/spotlight/dbpedia_data/es   
+    mkdir /usr/local/spotlight/dbpedia_data/es/data
+    mkdir /usr/local/spotlight/dbpedia_data/es/data/opennlp
+    mkdir /usr/local/spotlight/dbpedia_data/es/data/opennlp/spanish 
+    mkdir /usr/local/spotlight/dbpedia_data/es/data/output
 
 Make a copy of the following files in the folder /usr/local/spotlight/dbpedia_data/es/data:
 - eswiki-latest-pages-articles.xml;
@@ -69,11 +90,11 @@ Make a copy of the following files in the folder /usr/local/spotlight/dbpedia_da
 - spotter.dict
 - stopwords.es.list
 
-Create a new file called blackListedUriPattens.es.list to put instructions (a pattern) that will guide DBPedia Spotlight to remove undesired pages and articles (E.g. Disambiguation pages). In Spanish the line would look like this:
+Create a new file called blackListedUriPattens.es.list to put instructions (a pattern) that will guide DBpedia Spotlight to remove undesired pages and articles (E.g. Disambiguation pages). In Spanish the line would look like this:
 
-.+(desambiguación)$
+    .+(desambiguación)$
 
-Create a folder to store DBPedia files (labels_XX.nt.bz2, redirects_XX.nt.bz2, disambiguations_XX.nt.bz2, instance_types_XX.nt.bz2). I suggest you put this new folder in /usr/local/spotlight/dbpedia_data/es and named as with a DBPedia version.
+Create a folder to store DBpedia files (labels_XX.nt.bz2, redirects_XX.nt.bz2, disambiguations_XX.nt.bz2, instance_types_XX.nt.bz2). I suggest you put this new folder in /usr/local/spotlight/dbpedia_data/es and named as with a DBpedia version.
 
 E.g:  /usr/local/spotlight/dbpedia_data/es/data/3.8
 
@@ -85,19 +106,18 @@ After the above steps, your folder/files structure should be similar to that sho
  <p align="center">
 ![dbpedia folder](http://dl.dropbox.com/u/99877231/dbpedia/dbpdia_folder.png)
 </p>
-Get the <a href="https://github.com/dbpedia-spotlight/dbpedia-spotlight/blob/master/conf/indexing.properties" target="_blank"> indexing.properties file </a> from DBPedia Spotlight CONF folder and set the properties to your target language, files/folders structure. <a href="http://dl.dropbox.com/u/99877231/dbpedia/conf/indexing.es.properties" target="_blank">Here </a> you have an example of how would this file to Spanish language and folder/files structure.
+Get the <a href="https://github.com/dbpedia-spotlight/dbpedia-spotlight/blob/master/conf/indexing.properties" target="_blank"> indexing.properties file </a> from DBpedia Spotlight CONF folder and set the properties to your target language, files/folders structure. <a href="http://dl.dropbox.com/u/99877231/dbpedia/conf/indexing.es.properties" target="_blank">Here </a> you have an example of how would this file to Spanish language and folder/files structure.
 The file was saved with the name indexing.es.properties in /usr/local/spotlight/dbpedia_data/es folder.
 
 ##2. Lucene's Analyzers
-According Lucene in Action book<a href="http://www.amazon.com/Lucene-Action-Second-Edition-Covers/dp/1933988177/ref=sr_1_1?ie=UTF8&qid=1347968964&sr=8-1&keywords=Lucene+in+Action%2C+Second+Edition">[1]</a>
-:  "Analysis, in Lucene, is the process of converting field text into its most fundamental indexed representation, terms. These terms are used to determine what documents match a query during searching. For example, if you indexed this sentence in a field the terms might start with for and example, and so on, as separate terms in sequence. An analyzer is an encapsulation of the analysis process. An analyzer tokenizes text by performing any number of operations on it, which could include extracting words, discarding punctuation, removing accents from characters, lowercasing (also called normalizing), removing common words, reducing words to a root form (stemming), or changing words into the basic form (lemmatization). This process is also called tokenization, and the chunks of text pulled from a stream of text are called tokens. Tokens, combined with their associated field name, are terms"
+According [Lucene in Action](http://www.amazon.com/Lucene-Action-Second-Edition-Covers/dp/1933988177/ref=sr_1_1?ie=UTF8&qid=1347968964&sr=8-1&keywords=Lucene+in+Action%2C+Second+Edition) book:
+> Analysis, in Lucene, is the process of converting field text into its most fundamental indexed representation, terms. These terms are used to determine what documents match a query during searching. For example, if you indexed this sentence in a field the terms might start with for and example, and so on, as separate terms in sequence. An analyzer is an encapsulation of the analysis process. An analyzer tokenizes text by performing any number of operations on it, which could include extracting words, discarding punctuation, removing accents from characters, lowercasing (also called normalizing), removing common words, reducing words to a root form (stemming), or changing words into the basic form (lemmatization). This process is also called tokenization, and the chunks of text pulled from a stream of text are called tokens. Tokens, combined with their associated field name, are terms
 
-DBPedia Spotlight is using Lucene's Analyzers to support index building and search operations. Therefore you need choose an appropriate analyzer and set it on org.dbpedia.spotlight.lucene.analyzer property in indexing and server files. The following table below will help you on this task
+DBpedia Spotlight is using Lucene's Analyzers to support index building and search operations. Therefore you need choose an appropriate analyzer and set it on `org.dbpedia.spotlight.lucene.analyzer` property in indexing and server files. The table below lists the available analyzers as of version 3.6.0
+
 <p align="center">
-
 <table>
 <caption>Lucene's Analyzers</caption>
-
 <tr><td><a href="http://lucene.apache.org/core/3_6_0/api/all/org/apache/lucene/analysis/ar/ArabicAnalyzer.html"  target="_blank">org.apache.lucene.analysis.ar.ArabicAnalyzer</a></td> <td><a href="http://en.wikipedia.org/wiki/Arabic_language" target="_blank">Arabic</a></td></tr>
 <tr><td><a href="http://lucene.apache.org/core/3_6_0/api/all/org/apache/lucene/analysis/hy/ArmenianAnalyzer.html" target="_blank">org.apache.lucene.analysis.hy.ArmenianAnalyzer</a></td><td><a href="http://en.wikipedia.org/wiki/Armenian_language" target="_blank">Armenian </a></td></tr>
 <tr><td><a href="http://lucene.apache.org/core/3_6_0/api/all/org/apache/lucene/analysis/eu/BasqueAnalyzer.html" target="_blank">org.apache.lucene.analysis.eu.BasqueAnalyzer</a></td><td><a href="http://en.wikipedia.org/wiki/Basque_language" target="_blank">Basque</a></td></tr>
@@ -133,12 +153,11 @@ DBPedia Spotlight is using Lucene's Analyzers to support index building and sear
 <tr><td><a href="http://lucene.apache.org/core/3_6_0/api/all/org/apache/lucene/analysis/th/ThaiAnalyzer.html" target="_blank">org.apache.lucene.analysis.th.ThaiAnalyzer</a></td><td><a href="http://en.wikipedia.org/wiki/Thai_language" target="_blank">Thai</a></td></tr>
 <tr><td><a href="http://lucene.apache.org/core/3_6_0/api/all/org/apache/lucene/analysis/standard/UAX29URLEmailAnalyzer.html" target="_blank">org.apache.lucene.analysis.standard.UAX29URLEmailAnalyzer</a></td><td>A standard analyzer that recognizes URLs and emails</td></tr>
 </table>
-
 </p>
+
 ## 3. Building indexes
 
 We are ready to run the script available at https://github.com/dbpedia-spotlight/dbpedia-spotlight/blob/master/bin/index.sh, reproduced  <a href="http://dl.dropbox.com/u/99877231/dbpedia/conf/example_index.sh">here</a>(with some modifications).
-
 
 ## 4. Training the Spotters
 
@@ -154,19 +173,18 @@ At the end, you have a new surfaceForms.tsv.SpotterDictionary file stored in out
 ## 5. Configuring the server
 
 
-After executing all tasks above, it is possible run[1] the Server to checking the results. At this point the last task is configure <a href="https://github.com/dbpedia-spotlight/dbpedia-spotlight/blob/master/conf/server.properties">server.properties</a> available in CONF folder on DBPedia Spotlight. 
+After executing all tasks above, it is possible run [1] the Server for checking the results. At this point the last task is to configure <a href="https://github.com/dbpedia-spotlight/dbpedia-spotlight/blob/master/conf/server.properties">server.properties</a> available in the `conf` folder of DBpedia Spotlight's distribution. 
 
-<a href="http://dl.dropbox.com/u/99877231/dbpedia/conf/server.es.properties">Here </a> you have an example for the current folders/files structure and language (Spanish).
+<a href="http://dl.dropbox.com/u/99877231/dbpedia/conf/server.es.properties">Here</a> you have an example for the current folders/files structure and language (Spanish).
 
 This file was saved as server.es.properties at /usr/local/spotlight/dbpedia_data/es
-
 
 [1] - `mvn scala:run -DmainClass= org.dbpedia.spotlight.web.rest.Server "-DaddArgs=/usr/local/spotlight/dbpedia_data/es/server.es.properties"`
 
 
 ## 6. Further Information
 
-Please feel free to subscribe and e-mail [dpb-spotlight-users](https://lists.sourceforge.net/lists/admindb/dbp-spotlight-users) (cc. Sandro) if you have found errors or need more information.
+Please feel free to subscribe and ask questions to our mailing list [dpb-spotlight-users](https://lists.sourceforge.net/lists/admindb/dbp-spotlight-users) (cc. Sandro) if you have found errors or need more information about this guide.
 
 ***
 
