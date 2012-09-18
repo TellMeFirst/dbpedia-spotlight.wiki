@@ -91,6 +91,7 @@ According Lucene in Action book<a href="http://www.amazon.com/Lucene-Action-Seco
 :  "Analysis, in Lucene, is the process of converting field text into its most fundamental indexed representation, terms. These terms are used to determine what documents match a query during searching. For example, if you indexed this sentence in a field the terms might start with for and example, and so on, as separate terms in sequence. An analyzer is an encapsulation of the analysis process. An analyzer tokenizes text by performing any number of operations on it, which could include extracting words, discarding punctuation, removing accents from characters, lowercasing (also called normalizing), removing common words, reducing words to a root form (stemming), or changing words into the basic form (lemmatization). This process is also called tokenization, and the chunks of text pulled from a stream of text are called tokens. Tokens, combined with their associated field name, are terms"
 
 DBPedia Spotlight is using Lucene's Analyzers to support index building and search operations. Therefore you need choose an appropriate analyzer and set it on org.dbpedia.spotlight.lucene.analyzer property in indexing and server files. The following table below will help you on this task
+<p align="center">
 
 <table>
 <caption>Lucene's Analyzers</caption>
@@ -131,6 +132,7 @@ DBPedia Spotlight is using Lucene's Analyzers to support index building and sear
 <tr><td><a href="http://lucene.apache.org/core/3_6_0/api/all/org/apache/lucene/analysis/standard/UAX29URLEmailAnalyzer.html" target="_blank">org.apache.lucene.analysis.standard.UAX29URLEmailAnalyzer</a></td><td>A standard analyzer that recognizes URLs and emails</td></tr>
 </table>
 
+</p>
 ## 3. Building indexes
 
 We are ready to run the script available at https://github.com/dbpedia-spotlight/dbpedia-spotlight/blob/master/bin/index.sh, reproduced  <a href="http://dl.dropbox.com/u/99877231/dbpedia/conf/example_index.sh">here</a>(with some modifications).
