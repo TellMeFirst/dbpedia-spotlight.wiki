@@ -150,12 +150,14 @@ At the end, you have a new surfaceForms.tsv.SpotterDictionary file stored in out
 ## 5. Configuring the server
 
 
-After executing all tasks above, it is possible run the Server to checking the results. At this point the last task is configure server.properties available in CONF folder on DBPedia Spotlight. 
+After executing all tasks above, it is possible run[1] the Server to checking the results. At this point the last task is configure <a href="https://github.com/dbpedia-spotlight/dbpedia-spotlight/blob/master/conf/server.properties">server.properties</a> available in CONF folder on DBPedia Spotlight. 
 
 <a href="http://dl.dropbox.com/u/99877231/dbpedia/conf/server.es.properties">Here </a> you have an example for the current folders/files structure and language (Spanish).
 
 This file was saved as server.es.properties at /usr/local/spotlight/dbpedia_data/es
 
+
+[1] - `mvn scala:run -DmainClass= org.dbpedia.spotlight.web.rest.Server "-DaddArgs=/usr/local/spotlight/dbpedia_data/es/server.es.properties"`
 
 
 
