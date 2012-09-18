@@ -128,7 +128,7 @@ DBPedia Spotlight is using Lucene's Analyzers to support index building and sear
 <tr><td><a href="http://lucene.apache.org/core/3_6_0/api/all/org/apache/lucene/analysis/sv/SwedishAnalyzer.html" target="_blank">org.apache.lucene.analysis.sv.SwedishAnalyzer</a></td><td><a href="http://en.wikipedia.org/wiki/Swedish_language" target="_blank">Swedish</a></td></tr>
 <tr><td><a href="http://lucene.apache.org/core/3_6_0/api/all/org/apache/lucene/analysis/tr/TurkishAnalyzer.html" target="_blank">org.apache.lucene.analysis.tr.TurkishAnalyzer</a></td><td><a href="http://en.wikipedia.org/wiki/Turkish_language" target="_blank">Turkish</a></td></tr>
 <tr><td><a href="http://lucene.apache.org/core/3_6_0/api/all/org/apache/lucene/analysis/th/ThaiAnalyzer.html" target="_blank">org.apache.lucene.analysis.th.ThaiAnalyzer</a></td><td><a href="http://en.wikipedia.org/wiki/Thai_language" target="_blank">Thai</a></td></tr>
-<tr><td><a href="http://lucene.apache.org/core/3_6_0/api/all/org/apache/lucene/analysis/standard/UAX29URLEmailAnalyzer.html" target="_blank">org.apache.lucene.analysis.standard.UAX29URLEmailAnalyzer</a></td><td>a standard analyzer that recognizes URLs and emails</td></tr>
+<tr><td><a href="http://lucene.apache.org/core/3_6_0/api/all/org/apache/lucene/analysis/standard/UAX29URLEmailAnalyzer.html" target="_blank">org.apache.lucene.analysis.standard.UAX29URLEmailAnalyzer</a></td><td>A standard analyzer that recognizes URLs and emails</td></tr>
 </table>
 
 ## 3. Building indexes
