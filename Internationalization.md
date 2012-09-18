@@ -1,6 +1,5 @@
-<! -- 
 Initial guidelines were provided on [Semantic Web Answers](http://answers.semanticweb.com/questions/4075 /dbpedia-spotlight-in-other-languages). We will expand them here as we go. For more details on how to run each step of DBpedia Spotlight's data generation, see the [[Data Generation Manual]] and the latest version of [index.sh](https://github.com/dbpedia-spotlight/dbpedia-spotlight/blob/master/bin/index.sh)
--->
+
 
 ## **1. Getting Files**
 
