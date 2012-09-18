@@ -49,8 +49,6 @@ Link: http://opennlp.sourceforge.net/models-1.5/
 
  Link:http://svn.tartarus.org/snowball/trunk/website/algorithms/
 
-##2. Lucene's Analyzers
-
 **Note:** below folders are suggestions. You can customize according to your operation system and personal preferences. As an example, let’s building  an index and training LingPipeSpotter in Spanish using Linux
 after getting all files, create a folder named as /usr/local/spotlight/dbpedia_data and subfolders /usr/local/spotlight/dbpedia_data/es, /usr/local/spotlight/dbpedia_data/es/data, /usr/local/spotlight/dbpedia_data/es/data/opennlp,  /usr/local/spotlight/dbpedia_data/es/data/opennlp/spanish and /usr/local/spotlight/dbpedia_data/es/data/output in /usr/local/spotlight/. 
 
@@ -90,6 +88,9 @@ After the above steps, your folder/files structure should be similar to that sho
 </p>
 Get the <a href="https://github.com/dbpedia-spotlight/dbpedia-spotlight/blob/master/conf/indexing.properties" target="_blank"> indexing.properties file </a> from DBPedia Spotlight CONF folder and set the properties to your target language, files/folders structure. <a href="http://dl.dropbox.com/u/99877231/dbpedia/conf/indexing.es.properties" target="_blank">Here </a> you have an example of how would this file to Spanish language and folder/files structure.
 The file was saved with the name indexing.es.properties in /usr/local/spotlight/dbpedia_data/es folder.
+
+##2. Lucene's Analyzers
+
 
 
 ## 3. Building indexes
