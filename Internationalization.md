@@ -1,4 +1,4 @@
-Author: Sandro Coelho (@sandroacoelho)
+Author: Sandro Coelho ([@sandroacoelho](https://github.com/sandroacoelho))
 
 ##1. Obtaining Data
 
