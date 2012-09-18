@@ -57,7 +57,7 @@ mkdir /usr/local/spotlight/dbpedia_data/es/data
 
 mkdir /usr/local/spotlight/dbpedia_data/es/data/opennlp
 
-mkdir /usr/local/spotlight/dbpedia_data/es/opennlp/spanish 
+mkdir /usr/local/spotlight/dbpedia_data/es/data/opennlp/spanish 
 
 mkdir /usr/local/spotlight/dbpedia_data/es/data/output
 
