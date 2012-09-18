@@ -133,7 +133,7 @@ DBPedia Spotlight is using Lucene's Analyzers to support index building and sear
 
 ## 3. Building indexes
 
-We are ready to run the script available at https://github.com/dbpedia-spotlight/dbpedia-spotlight/blob/master/bin/index.sh. <a href="http://dl.dropbox.com/u/99877231/dbpedia/conf/example_index.sh">[1]</a>
+We are ready to run the script available at https://github.com/dbpedia-spotlight/dbpedia-spotlight/blob/master/bin/index.sh, reproduced  <a href="http://dl.dropbox.com/u/99877231/dbpedia/conf/example_index.sh">here</a>(with some modifications).
 
 
 ## 4. Training the Spotters
