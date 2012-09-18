@@ -53,10 +53,15 @@ Link: http://opennlp.sourceforge.net/models-1.5/
 after getting all files, create a folder named as /usr/local/spotlight/dbpedia_data and subfolders /usr/local/spotlight/dbpedia_data/es, /usr/local/spotlight/dbpedia_data/es/data, /usr/local/spotlight/dbpedia_data/es/data/opennlp,  /usr/local/spotlight/dbpedia_data/es/data/opennlp/spanish and /usr/local/spotlight/dbpedia_data/es/data/output in /usr/local/spotlight/. 
 
 mkdir /usr/local/spotlight/dbpedia_data
+
 mkdir /usr/local/spotlight/dbpedia_data/es   
+
 mkdir /usr/local/spotlight/dbpedia_data/es/data
+
 mkdir /usr/local/spotlight/dbpedia_data/es/data/opennlp
+
 mkdir /usr/local/spotlight/dbpedia_data/es/opennlp/spanish 
+
 mkdir /usr/local/spotlight/dbpedia_data/es/data/output
 
 Make a copy of the following files in the folder /usr/local/spotlight/dbpedia_data/es/data:
