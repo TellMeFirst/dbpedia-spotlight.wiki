@@ -117,4 +117,4 @@ This file was saved as server.es.properties at /usr/local/spotlight/dbpedia_data
 
 ***
 
-Finally, if you plan to change the source code, please consider sending us a pull request so that you can be acknowledged as awesome contributor! It will also help other people trying to do the same, and give them the chance to find things that you haven't found yet.
+**Finally, if you plan to change the source code, please consider sending us a pull request so that you can be acknowledged as awesome contributor! It will also help other people trying to do the same, and give them the chance to find things that you haven't found yet.**
