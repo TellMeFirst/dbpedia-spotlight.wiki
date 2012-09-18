@@ -1,3 +1,6 @@
+
+Author: Sandro Coelho(sandro.coelho@ice.ufjf.br)
+
 ##1. Getting Files
 
 Before start building indexes and Spotters training operations, you need to get the following files for your target language.
@@ -166,7 +169,6 @@ This file was saved as server.es.properties at /usr/local/spotlight/dbpedia_data
 
 Please feel free to email me if you have encountered some error, need specific information or a quote.
 
-Author: Sandro Coelho(sandro.coelho@ice.ufjf.br)
 
 ***
 
