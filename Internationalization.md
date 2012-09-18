@@ -2,7 +2,7 @@ Initial guidelines were provided on [Semantic Web Answers](http://answers.semant
 
 ## **1. Getting Files**
 
-Before start building indexes and Spotters training operations, you need to get some following files for your target language.
+Before start building indexes and Spotters training operations, you need to get the following files for your target language.
 
 1 - Latest DBpedia files, listed below.
 
@@ -77,16 +77,16 @@ Unpack the files index.tgz and spot_selectior.tgz inside the folder /usr/local/s
 Make a copy of the downloaded files (list below) from http://opennlp.sourceforge.net/models-1.5/. to the folder /usr/local/spotlight/dbpedia_data/es/data/opennlp/spanish. These files need to be available in two formats (bin and zip). To create the zip files, just copy the bin files and rename it.
 
 After the above steps, your folder/files structure should be similar to that shown below:
- <center>
+ <p align="center">
 ![dbpedia folder](http://dl.dropbox.com/u/99877231/dbpedia/dbpdia_folder.png)
-</center>
-Get the indexing.properties file from DBPedia Spotlight CONF folder and set the properties to your target language, files/folders structure. On the next page you have an example of how would this file to Spanish language and folder/files structure above.
+</p>
+Get the <a href="https://github.com/dbpedia-spotlight/dbpedia-spotlight/blob/master/conf/indexing.properties" target="_blank"> indexing.properties file </a> from DBPedia Spotlight CONF folder and set the properties to your target language, files/folders structure. On the next page you have an example of how would this file to Spanish language and folder/files structure <a href="http://dl.dropbox.com/u/99877231/dbpedia/conf/indexing.es.properties" target="_blank">here </a>.
 The file was saved with the name indexing.es.properties in /usr/local/spotlight/dbpedia_data/es folder.
 
 
 ## 2. Building indexes
 
-We are ready to run the script available at https://github.com/dbpedia-spotlight/dbpedia-spotlight/blob/master/bin/index.sh.
+We are ready to run the script available at https://github.com/dbpedia-spotlight/dbpedia-spotlight/blob/master/bin/index.sh. <a href="http://dl.dropbox.com/u/99877231/dbpedia/conf/example_index.sh">[1]</a>
 
 
 ## 3. Training the Spotters
@@ -94,7 +94,8 @@ We are ready to run the script available at https://github.com/dbpedia-spotlight
 ##3.1 – LingPipe
 
 Before use a spotter, you need training it. Please, run the follow command to training your LingPipe spotter:
-mvn scala:run -DmainClass= org.dbpedia.spotlight.spot.lingpipe.IndexLingPipeSpotter  "-DaddArgs=$INDEX_CONFIG_FILE"
+
+`mvn scala:run -DmainClass= org.dbpedia.spotlight.spot.lingpipe.IndexLingPipeSpotter  "-DaddArgs=$INDEX_CONFIG_FILE"`
 
 At the end, you have a new surfaceForms.tsv.SpotterDictionary file stored in output folder(/usr/local/spotlight/dbpedia_data/es/data/output). Make a copy to /usr/local/spotlight/dbpedia_data/es/data/spotter.dict, replacing the spotter.dict file.
 
@@ -104,7 +105,7 @@ At the end, you have a new surfaceForms.tsv.SpotterDictionary file stored in out
 
 After executing all tasks above, it is possible run the Server to checking the results. At this point the last task is configure server.properties available in CONF folder on DBPedia Spotlight. 
 
-The next page has an example for the current folders/files structure and language (Spanish).
+<a href="http://dl.dropbox.com/u/99877231/dbpedia/conf/server.es.properties">Here </a> you have an example for the current folders/files structure and language (Spanish).
 
 This file was saved as server.es.properties at /usr/local/spotlight/dbpedia_data/es
 
