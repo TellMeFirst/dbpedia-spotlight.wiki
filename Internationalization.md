@@ -16,15 +16,15 @@ export lang=en
 ```
 wget http://downloads.dbpedia.org/3.8/$lang/labels_$lang.nt.bz2;
 wget http://downloads.dbpedia.org/3.8/$lang/redirects_$lang.nt.bz2;
-wget http://downloads.dbpedia.org/3.8/$lang/disambiguations_XX.nt.bz2;
-wget http://downloads.dbpedia.org/3.8/$lang/instance_types_XX.nt.bz2.
+wget http://downloads.dbpedia.org/3.8/$lang/disambiguations_$lang.nt.bz2;
+wget http://downloads.dbpedia.org/3.8/$lang/instance_types_$lang.nt.bz2.
 ```
 
 2 - Get the latest Wikipedia dump (XXwiki-latest-pages-articles.xml.bz2 file).
 Link: http://en.wikipedia.org/wiki/Wikipedia:Database_download
 
 ```
-wget "http://dumps.wikimedia.org/ptwiki/latest/"$lang"wiki-latest-pages-articles.xml.bz2"
+wget "http://dumps.wikimedia.org/"$lang"wiki/latest/"$lang"wiki-latest-pages-articles.xml.bz2"
 ```
 
 3 - A dictionary (already built) for LingPipe Spotter. This file will later be replaced by a new one generated in your language.
@@ -52,9 +52,9 @@ Link: http://spotlight.dbpedia.org/download/release-0.5/spot_selector.tgz
 7 - Apache OpenNLP models for tokenization, sentence splitting, noun phrase chunking and named entity recognition from http://opennlp.sourceforge.net/models-1.5
 
 ```
-wget http://opennlp.sourceforge.net/models-1.5/$lang-ner-location.bin
+
 wget http://opennlp.sourceforge.net/models-1.5/$lang-chunker.bin;
-wget http://opennlp.sourceforge.net/models-1.5/$lang-ner-location.bin;
+wget http://opennlp.sourceforge.net/models-1.5/$lang-ner-location.bin
 wget http://opennlp.sourceforge.net/models-1.5/$lang-ner-organization.bin;
 wget http://opennlp.sourceforge.net/models-1.5/$lang-ner-person.bin;
 wget http://opennlp.sourceforge.net/models-1.5/$lang-ner-pos-maxent.bin;
