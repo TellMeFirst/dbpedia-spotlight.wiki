@@ -104,9 +104,10 @@ Unpack the files index.tgz and spot_selector.tgz inside the folder /usr/local/sp
 Make a copy of the downloaded files (list below) from http://opennlp.sourceforge.net/models-1.5/. to the folder /usr/local/spotlight/dbpedia_data/es/data/opennlp/spanish.
 
 After the above steps, your folder/files structure should be similar to that shown below:
-<p align="center">
+ <p align="center">
 ![dbpedia folder](http://dl.dropbox.com/u/99877231/dbpedia/dbpdia_folder.png)
 </p>
+
 TODO: Upload file to GitHub.
 
 Get the <a href="https://github.com/dbpedia-spotlight/dbpedia-spotlight/blob/master/conf/indexing.properties" target="_blank"> indexing.properties file </a> from DBpedia Spotlight `conf` folder and set the properties to your target language, files/folders structure. <a href="http://dl.dropbox.com/u/99877231/dbpedia/conf/indexing.es.properties" target="_blank">Here</a> you have an example of how would this file to Spanish language and folder/files structure.
