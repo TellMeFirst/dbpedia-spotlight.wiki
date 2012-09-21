@@ -1,0 +1,43 @@
+
+## Contributing to the code base
+First of all, thank you for helping! :) This page attempts to set some guidelines on how to contribute to the code base.
+
+If you want to work on one of the [issues](https://github.com/dbpedia-spotlight/dbpedia-spotlight/issues), assign yourself to it or at least leave a comment that you are working on it and how.  
+If you have an idea for a new feature, make an issue first, assign yourself to it, then start working.
+
+1. Fork the [main dbpedia-spotlight repository](https://github.com/dbpedia-spotlight/dbpedia-spotlight) on GitHub.
+2. Clone this fork onto your machine (`git clone <your_repo_url_on_github>`).
+3. From the latest revision of the master branch (`git checkout master`), make a new development branch from the latest revision. Name the branch something meaningful, for example _fixRestApiParams_ (`git checkout -b fixRestApiParams`).
+4. Make changes and commit them to this branch.
+  * Please commit regularly in small batches of things "that go together" _TODO: example_. Committing a huge batch of changes at the end is bad for code reviews.
+  * In the commit messages, summarize the commit in the first line using not more than 70 characters. Leave one line blank and describe the details in the following lines. _TODO: link to example_
+5. When you are done with a bugfix or feature, `rebase` the changes from `dbpedia-spotlight/master` to your branch (`git pull --rebase git://github.com/dbpedia-spotlight/dbpedia-spotlight.git`). Resolve possible conflicts and commit.
+6. Push your branch to GitHub (`git push --all`).
+7. Send a pull request from your development branch into `dbpedia-spotlight/master` via GitHub.
+  * Your changes will be reviewed and discussed on GitHub.
+  * In addition, [Travis-CI](http://about.travis-ci.org/) will test if the merge version passes builds.
+  * If there are further changes you need to make, because Travis said the build fails or because somebody caught something you overlooked something, go back to item 4. Stay on the same branch. GitHub will add the new commits to the same pull request.
+
+Please keep in mind:
+- Try not to modify the indentation, or if you want to do so, use a separate "formatting" commit for it that does not alter functionality.
+- Never call `rebase` from `dbpedia-spotlight/master`, but always from your development branch!  
+[_"Don’t rebase branches you have shared with another developer."_](http://www.jarrodspillers.com/2009/08/19/git-merge-vs-git-rebase-avoiding-rebase-hell/)  
+[_"Rebase is awesome, I use rebase exclusively for everything local. Never for anything that I've already pushed."_](http://jeffkreeftmeijer.com/2010/the-magical-and-not-harmful-rebase/#comment-87479247)  
+[_"Never ever rebase a branch that you pushed, or that you pulled from another person_"](http://blog.experimentalworks.net/2009/03/merge-vs-rebase-a-deep-dive-into-the-mysteries-of-revision-control/)
+- In general, we prefer Scala over Java.
+
+More tips:
+- Guides to setup your development environment for [Intellij](Setting up IntelliJ IDEA) and [Eclipse](Setting up eclipse).
+- Get help with the [Maven build](Build-from-Source-with-Maven) or another form of [installation](Installation).
+- [Download](Downloads) some data to work with.
+- How to run [from Scala/Java](Run-from-Java-or-Scala) or [from a JAR](Run-from-a-JAR).
+- Having different troubles? Check the [troubleshooting page](Troubleshooting) or write a mail to the list dbp-spotlight-users@lists.sourceforge.net.
+
+## Contributing a new language version
+- See the [Internationalization page](Internationalization).
+
+## Contributing evaluation data
+- TODO
+
+## Contributing infrastructure
+- TODO
