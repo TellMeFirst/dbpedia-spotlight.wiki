@@ -1,5 +1,7 @@
 Author: Sandro Coelho ([@sandroacoelho](https://github.com/sandroacoelho))
 
+**TODO**: Move files from dropbox to github
+
 ##1. Obtaining Data
 
 Before start building indexes and Spotters training operations, you need to get the following files for your target language. 
@@ -108,7 +110,7 @@ After the above steps, your folder/files structure should be similar to that sho
 ![dbpedia folder](http://dl.dropbox.com/u/99877231/dbpedia/dbpdia_folder.png)
 </p>
 
-TODO: Upload file to GitHub.
+**TODO**: Upload this image to GitHub.
 
 Get the <a href="https://github.com/dbpedia-spotlight/dbpedia-spotlight/blob/master/conf/indexing.properties" target="_blank"> indexing.properties file </a> from DBpedia Spotlight `conf` folder and set the properties to your target language, files/folders structure. <a href="http://dl.dropbox.com/u/99877231/dbpedia/conf/indexing.es.properties" target="_blank">Here</a> you have an example of how would this file to Spanish language and folder/files structure.
 The file was saved with the name indexing.es.properties in /usr/local/spotlight/dbpedia_data/es folder.
@@ -163,7 +165,7 @@ DBpedia Spotlight is using Lucene's Analyzers to support index building and sear
 
 We are ready to run the script available at https://github.com/dbpedia-spotlight/dbpedia-spotlight/blob/master/bin/index.sh, reproduced  <a href="http://dl.dropbox.com/u/99877231/dbpedia/conf/example_index.sh">here</a>(with some modifications).
 
-TODO: incorporate modifications as needed to the copy in github
+**TODO**: incorporate modifications as needed to the copy in github
 
 ## 4. Training the Spotters
 
