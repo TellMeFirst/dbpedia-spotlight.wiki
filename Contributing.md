@@ -1,5 +1,4 @@
 
-## Contributing to the code base
 First of all, thank you for helping! :) This page attempts to set some guidelines on how to contribute to the code base.
 
 If you want to work on one of the [issues](https://github.com/dbpedia-spotlight/dbpedia-spotlight/issues), assign yourself to it or at least leave a comment that you are working on it and how.  
@@ -33,11 +32,11 @@ More tips:
 - How to run [from Scala/Java](Run-from-Java-or-Scala) or [from a JAR](Run-from-a-JAR).
 - Having different troubles? Check the [troubleshooting page](Troubleshooting) or write a mail to the list dbp-spotlight-users@lists.sourceforge.net.
 
-## Contributing a new language version
-- See the [Internationalization page](Internationalization).
+## Other ways to contribute
 
-## Contributing evaluation data
-- TODO
+If you think you can contribute in any other way, please send us an e-mail at dbp-spotlight-users@lists.sourceforge.net
 
-## Contributing infrastructure
-- TODO
+* Contributing a new language version: See the [Internationalization page](Internationalization).
+* Contributing evaluation data: 
+* Contributing infrastructure:
+* Donating
