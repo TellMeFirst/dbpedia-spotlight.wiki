@@ -74,8 +74,9 @@ http://svn.tartarus.org/snowball/trunk/website/algorithms/
 
 ### An Example with Spanish
 
-**Note:** the folder organization below is only a suggestion. You can customize according to your operation system and personal preferences. As an example, let's build an index and a LingPipeSpotter dictionary in Spanish using Linux
-after getting all files, create a folder named as /usr/local/spotlight/dbpedia_data and subfolders /usr/local/spotlight/dbpedia_data/es, /usr/local/spotlight/dbpedia_data/es/data, /usr/local/spotlight/dbpedia_data/es/data/opennlp,  /usr/local/spotlight/dbpedia_data/es/data/opennlp/spanish and /usr/local/spotlight/dbpedia_data/es/data/output in /usr/local/spotlight/. 
+**Note:** the folder organization below is only a suggestion. You can customize according to your operation system and personal preferences. As an example, let's build an index and a LingPipeSpotter dictionary in Spanish using Linux.
+
+After getting all files, create a folder named as /usr/local/spotlight/dbpedia_data and subfolders /usr/local/spotlight/dbpedia_data/es, /usr/local/spotlight/dbpedia_data/es/data, /usr/local/spotlight/dbpedia_data/es/data/opennlp,  /usr/local/spotlight/dbpedia_data/es/data/opennlp/spanish and /usr/local/spotlight/dbpedia_data/es/data/output in /usr/local/spotlight/. 
 
     mkdir /usr/local/spotlight/dbpedia_data
     mkdir /usr/local/spotlight/dbpedia_data/es   
@@ -90,7 +91,7 @@ Make a copy of the following files in the folder /usr/local/spotlight/dbpedia_da
 - spotter.dict
 - stopwords.es.list
 
-Create a new file called blackListedUriPattens.es.list to put instructions (a pattern) that will guide DBpedia Spotlight to remove undesired pages and articles (E.g. Disambiguation pages). In Spanish the line would look like this:
+Create a new file called blackListedUriPattens.es.list to put instructions (one regex pattern per line) that will guide DBpedia Spotlight to remove pages and articles that should not be considered valid resources for annotation (e.g. Disambiguation pages). In Spanish the line would look like this:
 
     .+(desambiguación)$
 
@@ -98,15 +99,17 @@ Create a folder to store DBpedia files (labels_XX.nt.bz2, redirects_XX.nt.bz2, d
 
 E.g:  /usr/local/spotlight/dbpedia_data/es/data/3.8
 
-Unpack the files index.tgz and spot_selectior.tgz inside the folder /usr/local/spotlight/dbpedia_data/es/data.
+Unpack the files index.tgz and spot_selector.tgz inside the folder /usr/local/spotlight/dbpedia_data/es/data.
 
 Make a copy of the downloaded files (list below) from http://opennlp.sourceforge.net/models-1.5/. to the folder /usr/local/spotlight/dbpedia_data/es/data/opennlp/spanish.
 
 After the above steps, your folder/files structure should be similar to that shown below:
- <p align="center">
+<p align="center">
 ![dbpedia folder](http://dl.dropbox.com/u/99877231/dbpedia/dbpdia_folder.png)
 </p>
-Get the <a href="https://github.com/dbpedia-spotlight/dbpedia-spotlight/blob/master/conf/indexing.properties" target="_blank"> indexing.properties file </a> from DBpedia Spotlight CONF folder and set the properties to your target language, files/folders structure. <a href="http://dl.dropbox.com/u/99877231/dbpedia/conf/indexing.es.properties" target="_blank">Here </a> you have an example of how would this file to Spanish language and folder/files structure.
+TODO: Upload file to GitHub.
+
+Get the <a href="https://github.com/dbpedia-spotlight/dbpedia-spotlight/blob/master/conf/indexing.properties" target="_blank"> indexing.properties file </a> from DBpedia Spotlight `conf` folder and set the properties to your target language, files/folders structure. <a href="http://dl.dropbox.com/u/99877231/dbpedia/conf/indexing.es.properties" target="_blank">Here</a> you have an example of how would this file to Spanish language and folder/files structure.
 The file was saved with the name indexing.es.properties in /usr/local/spotlight/dbpedia_data/es folder.
 
 ##2. Lucene's Analyzers
@@ -159,16 +162,17 @@ DBpedia Spotlight is using Lucene's Analyzers to support index building and sear
 
 We are ready to run the script available at https://github.com/dbpedia-spotlight/dbpedia-spotlight/blob/master/bin/index.sh, reproduced  <a href="http://dl.dropbox.com/u/99877231/dbpedia/conf/example_index.sh">here</a>(with some modifications).
 
+TODO: incorporate modifications as needed to the copy in github
+
 ## 4. Training the Spotters
 
 ##4.1 – LingPipe
 
-Before use a spotter, you need training it. Please, run the follow command to training your LingPipe spotter:
+Before using a spotter, you need to train it. For the LingPipeSpotter, it is just a matter of building a spotter dictionary. For that, you can run:
 
 `mvn scala:run -DmainClass= org.dbpedia.spotlight.spot.lingpipe.IndexLingPipeSpotter  "-DaddArgs=$INDEX_CONFIG_FILE"`
 
-At the end, you have a new surfaceForms.tsv.SpotterDictionary file stored in output folder(/usr/local/spotlight/dbpedia_data/es/data/output). Make a copy to /usr/local/spotlight/dbpedia_data/es/data/spotter.dict, replacing the spotter.dict file.
-
+It will read the file `output/surfaceForms.tsv` (or whatever TSV file specified in the `org.dbpedia.spotlight.data.surfaceForms` parameter) and produce a dictionary (called `output/surfaceForms.tsv.spotterDictionary`). Make a copy to `/usr/local/spotlight/dbpedia_data/es/data/spotter.dict`, replacing the spotter.dict file.
 
 ## 5. Configuring the server
 
