@@ -8,7 +8,7 @@ If you have an idea for a new feature, make an issue or a pull request first, as
 3. From the latest revision of the master branch (`git checkout master`), make a new development branch from the latest revision. Name the branch something meaningful, for example _fixRestApiParams_ (`git checkout -b fixRestApiParams`).
 4. Make changes and commit them to this branch.
   * Please commit regularly in small batches of things "that go together" (for example, changing a constructor and all the instance creating calls). Putting a huge batch of changes in one commit is bad for code reviews.
-  * In the commit messages, summarize the commit in the first line using not more than 70 characters. Leave one line blank and describe the details in the following lines. _TODO: link to example_
+  * In the commit messages, summarize the commit in the first line using not more than 70 characters. Leave one line blank and describe the details in the following lines, preferably in bullet points, like in [7776e31](https://github.com/dbpedia-spotlight/dbpedia-spotlight/commit/7776e314d4363c4254e921998b0165a43782589c).
 5. When you are done with a bugfix or feature, `rebase` the changes from `dbpedia-spotlight/master` to your branch (`git pull --rebase git://github.com/dbpedia-spotlight/dbpedia-spotlight.git`). Resolve possible conflicts and commit.
 6. Push your branch to GitHub (`git push --all`).
 7. Send a pull request from your development branch into `dbpedia-spotlight/master` via GitHub.
