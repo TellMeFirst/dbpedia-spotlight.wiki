@@ -1,4 +1,3 @@
-
 First of all, thank you for helping! :) This page attempts to set some guidelines on how to contribute to the code base.
 
 If you want to work on one of the [issues](https://github.com/dbpedia-spotlight/dbpedia-spotlight/issues), assign yourself to it or at least leave a comment that you are working on it and how.  
@@ -14,8 +13,8 @@ If you have an idea for a new feature, make an issue first, assign yourself to i
 6. Push your branch to GitHub (`git push --all`).
 7. Send a pull request from your development branch into `dbpedia-spotlight/master` via GitHub.
   * Your changes will be reviewed and discussed on GitHub.
-  * In addition, [Travis-CI](http://about.travis-ci.org/) will test if the merge version passes builds.
-  * If there are further changes you need to make, because Travis said the build fails or because somebody caught something you overlooked something, go back to item 4. Stay on the same branch. GitHub will add the new commits to the same pull request.
+  * In addition, [Travis-CI](http://about.travis-ci.org/) will test if the merged version builds/passes.
+  * If there are further changes you need to make, because Travis said the build fails or because somebody caught something you overlooked, go back to item 4. Stay on the same branch (if it is still related to the same issue). GitHub will add the new commits to the same pull request.
 
 Please keep in mind:
 - Try not to modify the indentation, or if you want to do so, use a separate "formatting" commit for it that does not alter functionality.
@@ -26,7 +25,7 @@ Please keep in mind:
 - In general, we prefer Scala over Java.
 
 More tips:
-- Guides to setup your development environment for [Intellij](Setting up IntelliJ IDEA) and [Eclipse](Setting up eclipse).
+- Guides to setup your development environment for [Intellij](Setting up IntelliJ IDEA) or [Eclipse](Setting up eclipse).
 - Get help with the [Maven build](Build-from-Source-with-Maven) or another form of [installation](Installation).
 - [Download](Downloads) some data to work with.
 - How to run [from Scala/Java](Run-from-Java-or-Scala) or [from a JAR](Run-from-a-JAR).
@@ -34,9 +33,9 @@ More tips:
 
 ## Other ways to contribute
 
-If you think you can contribute in any other way, please send us an e-mail at dbp-spotlight-users@lists.sourceforge.net
+If you think you can contribute in any other way, please send us an e-mail at dbp-spotlight-users@lists.sourceforge.net. You could
 
-* Contributing a new language version: See the [Internationalization page](Internationalization).
-* Contributing evaluation data: 
-* Contributing infrastructure:
-* Donating
+* contribute a new language version: see the [Internationalization page](Internationalization).
+* contribute evaluation data
+* contribute infrastructure
+* donate
