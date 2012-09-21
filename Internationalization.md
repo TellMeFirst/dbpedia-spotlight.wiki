@@ -11,7 +11,7 @@ Before start building indexes and Spotters training operations, you need to get 
 You can download all of the necessary files at once by running `bin/download.sh`, as available from our [repo](https://raw.github.com/dbpedia-spotlight/dbpedia-spotlight/master/bin/download.sh). By default all files will be downloaded to `/usr/local/spotlight`. You can edit your copy of download.sh to download the files to another location.
 
 ```
-git clone git@github.com:dbpedia-spotlight/dbpedia-spotlight.git
+git clone https://github.com/dbpedia-spotlight/dbpedia-spotlight.git
 bash dbpedia-spotlight/bin/download.sh
 ```
 
