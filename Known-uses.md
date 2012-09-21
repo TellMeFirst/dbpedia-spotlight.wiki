@@ -17,7 +17,7 @@ This page catalogs some projects that we know are using DBpedia Spotlight.
   * [PySpotlight](https://github.com/newsgrape/pyspotlight) is a thin Python wrapper around the DBpedia Spotlight REST Interface created/used by [NewsGrape.com](http://newsgrape.com).
 
 ## Citations
-  * [Knowledge-Based Application Design Patterns](((http://io12-knowledge.appspot.com/#20). Google IO 2012 Talk by Shawn Simister.
+  * [Knowledge-Based Application Design Patterns](http://www.youtube.com/watch?v=pGtrs_SqZOU&t=13m16s). Google IO 2012 [Talk](http://io12-knowledge.appspot.com/#20) by Shawn Simister.
   *  Ke Tao, Fabian Abel, Claudia Hauff, GeertJan Houben: What makes a tweet relevant for a topic? Making Sense of Microposts #MSM2012 Workshop at WWW2012. http://www2012.wwwconference.org/proceedings/nocompanion/MSM2012_paper_08.pdf
   * Gianluca Demartini, Djellel Eddine Difallah, and Philippe Cudré-Mauroux. 2012. ZenCrowd: leveraging probabilistic reasoning and crowdsourcing techniques for large-scale entity linking. In Proceedings of the 21st international conference on World Wide Web (WWW '12). http://doi.acm.org/10.1145/2187836.2187900
   * Luca Panziera, Marco Comerio, Matteo Palmonari, Flavio De Paoli: Distributed matchmaking and ranking of Web APIs exploiting descriptions from Web sources. SOCA 2011: 1-8
@@ -36,8 +36,8 @@ More from Google Scholar:
 [citations to ISEM2011 paper](http://scholar.google.com/scholar?cites=2620648894488692818&as_sdt=2005&sciodt=0,5)
 
 ## Videos
-  * [Named Entity statistics using Apache Pig](http://vimeo.com/album/1968418/video/45123391) at [Berlin Buzzwords](berlinbuzzwords.de/), June 4-5th 2012, by our very own Max Jakob.
-  * [Knowledge-Based Application Design Patterns](((http://io12-knowledge.appspot.com/#20). Google IO 2012 Talk by Shawn Simister.
+  * [Named Entity statistics using Apache Pig](http://vimeo.com/45123391) at [Berlin Buzzwords](http://berlinbuzzwords.de/), June 4-5th 2012, by our very own Max Jakob.
+  * [Knowledge-Based Application Design Patterns](http://www.youtube.com/watch?v=pGtrs_SqZOU&t=13m16s). Google IO 2012 [Talk](http://io12-knowledge.appspot.com/#20) by Shawn Simister.
 
 ## Ideas
 
