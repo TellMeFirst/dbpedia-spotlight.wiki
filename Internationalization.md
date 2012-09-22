@@ -1,21 +1,48 @@
-Author: Sandro Coelho ([@sandroacoelho](https://github.com/sandroacoelho))
+Authors: 
+* Sandro Coelho ([@sandroacoelho](https://github.com/sandroacoelho))
+* Pablo Mendes ([@pablomendes](https://github.com/pablomendes))
 
 **TODO**: Move files from dropbox to github
+
+## Summary
+
+You only need to add your language-specific config to download.sh and indexing.properties, close your eyes, execute the commands and hope for the best.
+
+In one shot:
+```
+git clone https://github.com/dbpedia-spotlight/dbpedia-spotlight.git
+cd dbpedia-spotlight/
+mvn install
+cd bin/
+./download.sh
+./index.sh
+```
+
+The script [download.sh](https://raw.github.com/dbpedia-spotlight/dbpedia-spotlight/master/bin/download.sh) will download all necessary files. By default all files will be downloaded to `/usr/local/spotlight`. The default language is Portuguese. You should edit your copy of download.sh for your language and chosen destination. Edit at least:
+
+    export lang_i18n=ca
+    export language=catalan
+
+The script [index.sh](https://raw.github.com/dbpedia-spotlight/dbpedia-spotlight/master/bin/index.sh) again assumes Portuguese and `/usr/local/spotlight` and conducts the indexing process automatically in one shot. Make sure to edit `conf/indexing.properties` for your language and chosen destination. All properties MUST be consistently pointing to the same language:
+
+    # Language-specific config
+    # --------------
+    org.dbpedia.spotlight.language = Catalan
+    org.dbpedia.spotlight.lucene.analyzer = org.apache.lucene.analysis.ca.CatalanAnalyzer
+    ...
+    # Internationalization (i18n) support -- work in progress
+    org.dbpedia.spotlight.default_namespace = http://ca.dbpedia.org/resource/
+    # Stop word list
+    org.dbpedia.spotlight.data.stopWords.catalan = /var/local/spotlight/dbpedia_data/stopwords.ca.list
+    ...
+    # URI patterns that should not be indexed. e.g. List_of_*
+    org.dbpedia.spotlight.data.badURIs.catalan = /var/local/spotlight/dbpedia_data/blacklistedURIPatterns.ca.list
+
+In the remainder of this guide we will describe the process step-by-step.
 
 ##1. Obtaining Data
 
 Before start building indexes and Spotters training operations, you need to get the following files for your target language. 
-
-### All at once
-
-You can download all of the necessary files at once by running `bin/download.sh`, as available from our [repo](https://raw.github.com/dbpedia-spotlight/dbpedia-spotlight/master/bin/download.sh). By default all files will be downloaded to `/usr/local/spotlight`. You can edit your copy of download.sh to download the files to another location.
-
-```
-git clone https://github.com/dbpedia-spotlight/dbpedia-spotlight.git
-bash dbpedia-spotlight/bin/download.sh
-```
-
-### Step by step
 
 0 - Let's use the variable ```$lang``` to represent your i18n language code -- e.g. "en" for English, "pt" for Portuguese, etc.
 
@@ -252,9 +279,14 @@ The **occs.tsv** file contains a tab-separated collection of occurrences of URIs
     <occId, URI, surfaceForm, text, offset> 
 
 Showing two example occurrences:
-    $ head /var/local/spotlight/dbpedia_data/data/output/occs.tsv
-    %C3%80bac-p1l1  Decimal decimal  marcant el nombre 37.925 Un àbac (del llatí abăcus, i grec άβαξ-ακος, que significa "taula") és una eina per al càlcul manual d'operacions aritmètiques, que consisteix en un marc amb filferros paral·lels per on es fan córrer boles. S'hi poden representar nombres enters o decimals. Per a representar un nombre es fa servir la base decimal on cada fil de boles representa les unitats, desenes, centenes, etcètera.   332
-    %C3%80bac-p1l3  Nombre_decimal  decimals         marcant el nombre 37.925 Un àbac (del llatí abăcus, i grec άβαξ-ακος, que significa "taula") és una eina per al càlcul manual d'operacions aritmètiques, que consisteix en un marc amb filferros paral·lels per on es fan córrer boles. S'hi poden representar nombres enters o decimals. Per a representar un nombre es fa servir la base decimal on cada fil de boles representa les unitats, desenes, centenes, etcètera.   273
+
+```
+$ head /var/local/spotlight/dbpedia_data/data/output/occs.tsv
+
+%C3%80bac-p1l1  Decimal decimal  marcant el nombre 37.925 Un àbac (del llatí abăcus, i grec άβαξ-ακος, que significa "taula") és una eina per al càlcul manual d'operacions aritmètiques, que consisteix en un marc amb filferros paral·lels per on es fan córrer boles. S'hi poden representar nombres enters o decimals. Per a representar un nombre es fa servir la base decimal on cada fil de boles representa les unitats, desenes, centenes, etcètera.   332
+
+%C3%80bac-p1l3  Nombre_decimal  decimals         marcant el nombre 37.925 Un àbac (del llatí abăcus, i grec άβαξ-ακος, que significa "taula") és una eina per al càlcul manual d'operacions aritmètiques, que consisteix en un marc amb filferros paral·lels per on es fan córrer boles. S'hi poden representar nombres enters o decimals. Per a representar un nombre es fa servir la base decimal on cada fil de boles representa les unitats, desenes, centenes, etcètera.   273
+```
 
 #### Binary files
 
