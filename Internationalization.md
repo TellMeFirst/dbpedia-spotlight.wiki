@@ -142,7 +142,7 @@ We are ready to run the script available at https://github.com/dbpedia-spotlight
 
 Before using a spotter, you need to train it. For the LingPipeSpotter, it is just a matter of building a spotter dictionary. For that, you can run:
 
-`mvn scala:run -DmainClass= org.dbpedia.spotlight.spot.lingpipe.IndexLingPipeSpotter  "-DaddArgs=$INDEX_CONFIG_FILE"`
+`mvn scala:run -DmainClass=org.dbpedia.spotlight.spot.lingpipe.IndexLingPipeSpotter  "-DaddArgs=$INDEX_CONFIG_FILE"`
 
 It will read the file `output/surfaceForms.tsv` (or whatever TSV file specified in the `org.dbpedia.spotlight.data.surfaceForms` parameter) and produce a dictionary (called `output/surfaceForms.tsv.spotterDictionary`). Make a copy to `/usr/local/spotlight/dbpedia_data/es/data/spotter.dict`, replacing the spotter.dict file.
 
@@ -154,11 +154,11 @@ After executing all tasks above, it is possible run [1] the Server for checking 
 
 This file was saved as server.es.properties at /usr/local/spotlight/dbpedia_data/es
 
-[1] - `mvn scala:run -DmainClass= org.dbpedia.spotlight.web.rest.Server "-DaddArgs=/usr/local/spotlight/dbpedia_data/es/server.es.properties"`
+[1] - `mvn scala:run -DmainClass=org.dbpedia.spotlight.web.rest.Server "-DaddArgs=/usr/local/spotlight/dbpedia_data/es/server.es.properties"`
 
 ## 5. An Example with Spanish
 
-**Note:** the folder organization below is only a suggestion. You can customize according to your operation system and personal preferences. As an example, let's build an index and a LingPipeSpotter dictionary in Spanish using Linux.
+**Note:** the folder organization below is only a suggestion. You can customize according to your operation system and personal preferences. As an example, let's run indexing in Spanish using Linux.
 
 After getting all files, create a folder named as /usr/local/spotlight/dbpedia_data and subfolders /usr/local/spotlight/dbpedia_data/es, /usr/local/spotlight/dbpedia_data/es/data, /usr/local/spotlight/dbpedia_data/es/data/opennlp,  /usr/local/spotlight/dbpedia_data/es/data/opennlp/spanish and /usr/local/spotlight/dbpedia_data/es/data/output in /usr/local/spotlight/. 
 
@@ -196,6 +196,70 @@ After the above steps, your folder/files structure should be similar to that sho
 
 Get the <a href="https://github.com/dbpedia-spotlight/dbpedia-spotlight/blob/master/conf/indexing.properties" target="_blank"> indexing.properties file </a> from DBpedia Spotlight `conf` folder and set the properties to your target language, files/folders structure. <a href="http://dl.dropbox.com/u/99877231/dbpedia/conf/indexing.es.properties" target="_blank">Here</a> you have an example of how would this file to Spanish language and folder/files structure.
 The file was saved with the name indexing.es.properties in /usr/local/spotlight/dbpedia_data/es folder.
+
+### Inspecting output files
+
+When you run index.sh, several files will be produced in the output directory.
+
+#### TSV files
+
+    $ ll /var/local/spotlight/dbpedia_data/data/output/
+    -rw-r--r-- 1 conceptURIs.list
+    -rw-r--r-- 1 conceptURIs.list.NOT
+    -rw-r--r-- 1 occs.tsv
+    -rw-r--r-- 1 redirects_tc.tsv
+    -rw-r--r-- 1 surfaceForms.tsv
+
+The size of the files varies from language to language. None of them are expected to be empty.
+
+The **conceptURIs.list** file contains a list of URIs that we consider "valid", that is, those that denote entities and concepts (excluding redirects, disambiguation pages, etc.)
+
+    $ head /var/local/spotlight/dbpedia_data/data/output/conceptURIs.list
+    Abadia
+    Adam
+    Addicció
+    Abril
+
+The **conceptURIs.list.NOT** file contains the complement of conceptURIs.list.NOT, i.e. a list of invalid URIs (redirects, disambiguation pages, etc.) which were detected with the help of blacklistedURIs.list
+
+    $ head /var/local/spotlight/dbpedia_data/data/output/conceptURIs.list.NOT
+    Abadessa
+    Addicte
+    Aixecament_de_pesos
+    Anys_90
+    Amphibia
+    Alguer
+
+The **surfaceForms.tsv** contains a candidate map: from surface form (a phrase) to a URI (a unique identifier). Each file should have 2 tab-separated fields.
+
+    $ head /var/local/spotlight/dbpedia_data/data/output/surfaceForms.tsv
+    Abadia  Abadia
+    Adam    Adam
+    Addicció        Addicció
+    Abril   Abril
+    Adagi   Adagi
+
+The **redirects_tc.tsv** contains a URI map: from "alias" URI to a valid URI. Each file should have 2 tab-separated fields.
+
+    $ head /var/local/spotlight/dbpedia_data/data/output/redirects_tc.tsv
+    Martin_van_Buren        Martin_Van_Buren
+    Abarkubadh      Abarqobad
+    Sepia_subulata  Calamarsó
+    Sishu   Quatre_Llibres
+    Santa_Maria_de_Montserrat       Monestir_de_Montserrat
+
+The **occs.tsv** file contains a tab-separated collection of occurrences of URIs in conceptURIs.list in Wikipedia. Each occurrence is roughly the size of a paragraph and contains the fields
+    <occId, URI, surfaceForm, text, offset> 
+
+Showing two example occurrences:
+    $ head /var/local/spotlight/dbpedia_data/data/output/occs.tsv
+    %C3%80bac-p1l1  Decimal decimal  marcant el nombre 37.925 Un àbac (del llatí abăcus, i grec άβαξ-ακος, que significa "taula") és una eina per al càlcul manual d'operacions aritmètiques, que consisteix en un marc amb filferros paral·lels per on es fan córrer boles. S'hi poden representar nombres enters o decimals. Per a representar un nombre es fa servir la base decimal on cada fil de boles representa les unitats, desenes, centenes, etcètera.   332
+    %C3%80bac-p1l3  Nombre_decimal  decimals         marcant el nombre 37.925 Un àbac (del llatí abăcus, i grec άβαξ-ακος, que significa "taula") és una eina per al càlcul manual d'operacions aritmètiques, que consisteix en un marc amb filferros paral·lels per on es fan córrer boles. S'hi poden representar nombres enters o decimals. Per a representar un nombre es fa servir la base decimal on cada fil de boles representa les unitats, desenes, centenes, etcètera.   273
+
+#### Binary files
+
+* Lucene index should be inspected using Luke
+* surfaceForms.spotterDictionary should be inspected using (need a class for this)
 
 ## 6. Further Information
 
