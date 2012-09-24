@@ -10,16 +10,16 @@ If you have an idea for a new feature, make an issue first, assign yourself to i
   * Please commit regularly in small batches of things "that go together" (for example, changing a constructor and all the instance creating calls). Putting a huge batch of changes in one commit is bad for code reviews.
   * In the commit messages, summarize the commit in the first line using not more than 70 characters. Leave one line blank and describe the details in the following lines, preferably in bullet points, like in [7776e31](https://github.com/dbpedia-spotlight/dbpedia-spotlight/commit/7776e314d4363c4254e921998b0165a43782589c).
 5. When you are done with a bugfix or feature, `rebase` the changes from `dbpedia-spotlight/master` to your branch (`git pull --rebase git://github.com/dbpedia-spotlight/dbpedia-spotlight.git`). Resolve possible conflicts and commit.
-6. Push your branch to GitHub (`git push --all`).
+6. Push your branch to GitHub (`git push origin fixRestApiParams`).
 7. Send a pull request from your development branch into `dbpedia-spotlight/master` via GitHub.
-  * In the description, reference the associated commit (for example, _"Fixes #123 by setting the correct value before accessing it."_ for issue number 123).
+  * In the description, reference the associated commit (for example, _"Fixes #123 by ..."_ for issue number 123).
   * Your changes will be reviewed and discussed on GitHub.
   * In addition, [Travis-CI](http://about.travis-ci.org/) will test if the merged version passes the build.
   * If there are further changes you need to make, because Travis said the build fails or because somebody caught something you overlooked, go back to item 4. Stay on the same branch (if it is still related to the same issue). GitHub will add the new commits to the same pull request.
-  * Finally, your changes will be merged into `dbpedia-spotlight/master`.
+  * Finally, when everything is fine, your changes will be merged into `dbpedia-spotlight/master`.
 
 Please keep in mind:
-- Try not to modify the indentation, or if you want to do so, use a separate "formatting" commit for it that does not alter functionality.
+- Try *not* to modify the indentation and do *not* save files with MS-Windows-style line breaks. If you want to re-format, use a separate "formatting" commit for it that does not alter functionality.
 - Never call `rebase` from `dbpedia-spotlight/master`, but always from your development branch!  
 [_"Don’t rebase branches you have shared with another developer."_](http://www.jarrodspillers.com/2009/08/19/git-merge-vs-git-rebase-avoiding-rebase-hell/)  
 [_"Rebase is awesome, I use rebase exclusively for everything local. Never for anything that I've already pushed."_](http://jeffkreeftmeijer.com/2010/the-magical-and-not-harmful-rebase/#comment-87479247)  
