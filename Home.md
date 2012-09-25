@@ -5,12 +5,13 @@ This is the main page for the DBpedia Spotlight wiki.
 
 If you are a **user**, you may want to check:
 * [Web Application](http://spotlight.dbpedia.org/demo/): we prepared a HTML+Javascript interface to show you how DBpedia Spotlight works: http://spotlight.dbpedia.org/demo/
-* [Web Service](wiki/Web-service): RESTful interface that takes text as input and returns annotated text as output.
+* [Web Service](Web-service): RESTful interface that takes text as input and returns annotated text as output.
 * Would you like to install it in your server? See: [[Installation]]
 
 If you are a **developer**:
-* See some tips on how to [Join the Community](wiki/Joining-the-Community)
-* How to set up your dev environment with [IntelliJ](wiki/Setting-up-IntelliJ-IDEA) or [Eclipse](wiki/Setting-up-eclipse)
+* See some tips on how to [Join the Community](Joining-the-Community)
+* Read the guide lines of [how to contribute](Contributing)
+* How to set up your dev environment with [IntelliJ](Setting-up-IntelliJ-IDEA) or [Eclipse](Setting-up-eclipse)
 * More [[Installation]] instructions.
 * Want to [use the tool with your own data](Data-generation-manual) or help with [internationalization](Internationalization)?
 
