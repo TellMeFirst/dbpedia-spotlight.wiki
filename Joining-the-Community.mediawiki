@@ -22,6 +22,10 @@ We are here to help. Do not sit in silence, scared. If a difficulty comes up, le
 
 Ask your questions to the list, answer questions to the list. We will be evaluating also your development as an open source developer, and we hope to welcome you as a committer after you complete a successful GSoC. Therefore, if you think you can help with any question sent to the mailing list, feel free to chip in with an answer.
 
+=== Guidelines ===
+
+Please take some time to read the [[Contributing|contribution guidelines]].
+
 === Warm up tasks ===
 
 Please see [[Warm Up Tasks]].
