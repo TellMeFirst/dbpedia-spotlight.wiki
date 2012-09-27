@@ -259,13 +259,13 @@ $ head /var/local/spotlight/dbpedia_data/data/output/occs.tsv
 * Lucene index should be inspected using [Luke](http://code.google.com/p/luke/)
 
 When you open your index in Luke, you will see something like this:
-[[/docs/LukeFrontPage.png]]
+[[https://raw.github.com/dbpedia-spotlight/dbpedia-spotlight/master/docs/LukeFrontPage.png]]
 
 If you change to the docs tab, you will see something like this (if your index has not yet been compressed):
-[[/docs/LukeDocumentFull.png]]
+[[https://raw.github.com/dbpedia-spotlight/dbpedia-spotlight/master/docs/LukeDocumentFull.png]]
 
 If you change to the docs tab, you will see something like this (if you have already compressed your index):
-[[/docs/LukeDocumentCompressed.png]]
+[[https://raw.github.com/dbpedia-spotlight/dbpedia-spotlight/master/docs/LukeDocumentCompressed.png]]
 
 * surfaceForms.spotterDictionary should be inspected using (need a class for this)
 
