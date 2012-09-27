@@ -256,7 +256,17 @@ $ head /var/local/spotlight/dbpedia_data/data/output/occs.tsv
 
 #### Binary files
 
-* Lucene index should be inspected using Luke
+* Lucene index should be inspected using [Luke](http://code.google.com/p/luke/)
+
+When you open your index in Luke, you will see something like this:
+[[/docs/LukeFrontPage.png]]
+
+If you change to the docs tab, you will see something like this (if your index has not yet been compressed):
+[[/docs/LukeDocumentFull.png]]
+
+If you change to the docs tab, you will see something like this (if you have already compressed your index):
+[[/docs/LukeDocumentCompressed.png]]
+
 * surfaceForms.spotterDictionary should be inspected using (need a class for this)
 
 ## 6. Further Information
