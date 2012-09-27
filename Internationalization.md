@@ -119,45 +119,7 @@ According [Lucene in Action](http://www.amazon.com/Lucene-Action-Second-Edition-
 
 DBpedia Spotlight is using Lucene's Analyzers to support index building and search operations. Therefore you need choose an appropriate analyzer and set it on `org.dbpedia.spotlight.lucene.analyzer` property in indexing and server files. The table below lists the available analyzers as of version 3.6.0
 
-<p align="center">
-<table>
-<caption>Lucene's Analyzers</caption>
-<tr><td><a href="http://lucene.apache.org/core/3_6_0/api/all/org/apache/lucene/analysis/ar/ArabicAnalyzer.html"  target="_blank">org.apache.lucene.analysis.ar.ArabicAnalyzer</a></td> <td><a href="http://en.wikipedia.org/wiki/Arabic_language" target="_blank">Arabic</a></td></tr>
-<tr><td><a href="http://lucene.apache.org/core/3_6_0/api/all/org/apache/lucene/analysis/hy/ArmenianAnalyzer.html" target="_blank">org.apache.lucene.analysis.hy.ArmenianAnalyzer</a></td><td><a href="http://en.wikipedia.org/wiki/Armenian_language" target="_blank">Armenian </a></td></tr>
-<tr><td><a href="http://lucene.apache.org/core/3_6_0/api/all/org/apache/lucene/analysis/eu/BasqueAnalyzer.html" target="_blank">org.apache.lucene.analysis.eu.BasqueAnalyzer</a></td><td><a href="http://en.wikipedia.org/wiki/Basque_language" target="_blank">Basque</a></td></tr>
-<tr><td><a href="http://lucene.apache.org/core/3_6_0/api/all/org/apache/lucene/analysis/br/BrazilianAnalyzer.html" target="_blank">org.apache.lucene.analysis.br.BrazilianAnalyzer</a></td><td><a href="http://en.wikipedia.org/wiki/Brazilian_Portuguese" target="_blank">Brazilian Portuguese</a></td></tr>
-<tr><td><a href="http://lucene.apache.org/core/3_6_0/api/all/org/apache/lucene/analysis/bg/BulgarianAnalyzer.html" target="_blank">org.apache.lucene.analysis.bg.BulgarianAnalyzer</a></td><td><a href="http://lucene.apache.org/core/3_6_0/api/all/org/apache/lucene/analysis/bg/BulgarianAnalyzer.html" target="_blank">Bulgarian</a></td></tr>
-<tr><td><a href="http://lucene.apache.org/core/3_6_0/api/all/org/apache/lucene/analysis/ca/CatalanAnalyzer.html" target="_blank">org.apache.lucene.analysis.ca.CatalanAnalyzer</a></td><td><a href="http://en.wikipedia.org/wiki/Catalan_language" target="_blank">Catalan</a></td></tr>
-<tr><td><a href="http://lucene.apache.org/core/3_6_0/api/all/org/apache/lucene/analysis/cjk/CJKAnalyzer.html" target="_blank">org.apache.lucene.analysis.cjk.CJKAnalyzer</a></td><td><a href="http://en.wikipedia.org/wiki/Chinese_language" target="_blank">Chinese</a>, <a href="http://en.wikipedia.org/wiki/Japanese_language" target="_blank">Japanese</a> and <a href="http://en.wikipedia.org/wiki/Korean_language" target="_blank">Korean. </a></td></tr>
-<tr><td><a href="http://lucene.apache.org/core/3_6_0/api/all/org/apache/lucene/analysis/standard/ClassicAnalyzer.html" target="_blank">org.apache.lucene.analysis.standard.ClassicAnalyzer</a></td><td> ClassicAnalyzer is same as StandardAnalyzer</td></tr>
-<tr><td><a href="http://lucene.apache.org/core/3_6_0/api/all/org/apache/lucene/analysis/da/DanishAnalyzer.html" target="_blank">org.apache.lucene.analysis.da.DanishAnalyzer</a></td><td><a href="http://en.wikipedia.org/wiki/Danish_language" target="_blank">Danish</a></td></tr>
-<tr><td><a href="http://lucene.apache.org/core/3_6_0/api/all/org/apache/lucene/analysis/en/EnglishAnalyzer.html" target="_blank">org.apache.lucene.analysis.en.EnglishAnalyzer</a></td><td><a href="http://en.wikipedia.org/wiki/English_language" target="_blank">English</a></td></tr>
-<tr><td><a href="http://lucene.apache.org/core/3_6_0/api/all/org/apache/lucene/analysis/fi/FinnishAnalyzer.html" target="_blank">org.apache.lucene.analysis.fi.FinnishAnalyzer</a></td><td><a href="http://en.wikipedia.org/wiki/Finnish_language" target="_blank">Finnish</a></td></tr>
-<tr><td><a href="http://lucene.apache.org/core/3_6_0/api/all/org/apache/lucene/analysis/fr/FrenchAnalyzer.html" target="_blank">org.apache.lucene.analysis.fr.FrenchAnalyzer</a></td><td><a href="http://en.wikipedia.org/wiki/French_language" target="_blank">French</a></td></tr>
-<tr><td><a href="http://lucene.apache.org/core/3_6_0/api/all/org/apache/lucene/analysis/gl/GalicianAnalyzer.html" target="_blank">org.apache.lucene.analysis.gl.GalicianAnalyzer</a></td><td><a href="http://en.wikipedia.org/wiki/Galician_language" target="_blank">Galician</a></td></tr>
-<tr><td><a href="http://lucene.apache.org/core/3_6_0/api/all/org/apache/lucene/analysis/de/GermanAnalyzer.html" target="_blank">org.apache.lucene.analysis.de.GermanAnalyzer</a></td><td><a href="http://en.wikipedia.org/wiki/German_language" target="_blank">German</a></td></tr>
-<tr><td><a href="http://lucene.apache.org/core/3_6_0/api/all/org/apache/lucene/analysis/el/GreekAnalyzer.html" target="_blank">org.apache.lucene.analysis.el.GreekAnalyzer</a></td><td><a href="http://en.wikipedia.org/wiki/Greek_language" target="_blank">Greek</a></td></tr>
-<tr><td><a href="http://lucene.apache.org/core/3_6_0/api/all/org/apache/lucene/analysis/hi/HindiAnalyzer.html" target="_blank">org.apache.lucene.analysis.hi.HindiAnalyzer</a></td><td><a href="http://en.wikipedia.org/wiki/Hindi_language" target="_blank">Hindi</a></td></tr>
-<tr><td><a href="http://lucene.apache.org/core/3_6_0/api/all/org/apache/lucene/analysis/hu/HungarianAnalyzer.html" target="_blank">org.apache.lucene.analysis.hu.HungarianAnalyzer</a></td><td><a href="http://en.wikipedia.org/wiki/Hungarian_language" target="_blank">Hungarian</a></td></tr>
-<tr><td><a href="http://lucene.apache.org/core/3_6_0/api/all/org/apache/lucene/analysis/id/IndonesianAnalyzer.html" target="_blank">org.apache.lucene.analysis.id.IndonesianAnalyzer</a></td><td><a href="http://en.wikipedia.org/wiki/Indonesian_language" target="_blank">Indonesian</a></td></tr>
-<tr><td><a href="http://lucene.apache.org/core/3_6_0/api/all/org/apache/lucene/analysis/ga/IrishAnalyzer.html" target="_blank">org.apache.lucene.analysis.ga.IrishAnalyzer</a></td><td><a href="http://en.wikipedia.org/wiki/Irish_language" target="_blank">Irish</a></td></tr>
-<tr><td><a href="http://lucene.apache.org/core/3_6_0/api/all/org/apache/lucene/analysis/ja/JapaneseAnalyzer.html" target="_blank">org.apache.lucene.analysis.ja.JapaneseAnalyzer</a></td><td><a href="http://en.wikipedia.org/wiki/Japanese_language" target="_blank">Japanese</a></td></tr>
-<tr><td><a href="http://lucene.apache.org/core/3_6_0/api/all/org/apache/lucene/analysis/lv/LatvianAnalyzer.html" target="_blank">org.apache.lucene.analysis.lv.LatvianAnalyzer</a></td><td><a href="http://en.wikipedia.org/wiki/Latvian_language" target="_blank">Latvian</a></td></tr>
-<tr><td><a href="http://lucene.apache.org/core/3_6_0/api/all/org/apache/lucene/analysis/no/NorwegianAnalyzer.html" target="_blank">org.apache.lucene.analysis.no.NorwegianAnalyzer</a></td><td><a href="http://en.wikipedia.org/wiki/Norwegian_language" target="_blank">Norwegian</a></td></tr>
-<tr><td><a href="http://lucene.apache.org/core/3_6_0/api/all/org/apache/lucene/analysis/fa/PersianAnalyzer.html" target="_blank">org.apache.lucene.analysis.fa.PersianAnalyzer</a></td><td><a href="http://en.wikipedia.org/wiki/Persian_language" target="_blank">Persian</a></td></tr>
-<tr><td><a href="http://lucene.apache.org/core/3_6_0/api/all/org/apache/lucene/analysis/pl/PolishAnalyzer.html" target="_blank">org.apache.lucene.analysis.pl.PolishAnalyzer</a></td><td><a href="http://en.wikipedia.org/wiki/Polish_language" target="_blank">Polish</a></td></tr>
-<tr><td><a href="http://lucene.apache.org/core/3_6_0/api/all/org/apache/lucene/analysis/pt/PortugueseAnalyzer.html" target="_blank">org.apache.lucene.analysis.pt.PortugueseAnalyzer</a></td><td><a href="http://en.wikipedia.org/wiki/Portuguese_language" target="_blank">Portuguese</a></td></tr>
-<tr><td><a href="http://lucene.apache.org/core/3_6_0/api/all/org/apache/lucene/analysis/ro/RomanianAnalyzer.html" target="_blank">org.apache.lucene.analysis.ro.RomanianAnalyzer</a></td><td><a href="http://en.wikipedia.org/wiki/Romanian_language" target="_blank">Romanian</a></td></tr>
-<tr><td><a href="http://lucene.apache.org/core/3_6_0/api/all/org/apache/lucene/analysis/ru/RussianAnalyzer.html" target="_blank">org.apache.lucene.analysis.ru.RussianAnalyzer</a></td><td><a href="http://en.wikipedia.org/wiki/Russian_language" target="_blank">Russian</a></td></tr>
-<tr><td><a href="http://lucene.apache.org/core/3_6_0/api/all/org/apache/lucene/analysis/es/SpanishAnalyzer.html" target="_blank">org.apache.lucene.analysis.es.SpanishAnalyzer</a></td><td><a href="http://en.wikipedia.org/wiki/Spanish_language" target="_blank">Spanish</a></td></tr>
-<tr><td><a href="http://lucene.apache.org/core/3_6_0/api/all/org/apache/lucene/analysis/standard/StandardAnalyzer.html" target="_blank">org.apache.lucene.analysis.standard.StandardAnalyzer</a></td><td><a href="" target="_blank">-</a></td></tr>
-<tr><td><a href="http://lucene.apache.org/core/3_6_0/api/all/org/apache/lucene/analysis/StopAnalyzer.html" target="_blank">org.apache.lucene.analysis.StopAnalyzer</a></td><td><a href="" target="_blank">-</a></td></tr>
-<tr><td><a href="http://lucene.apache.org/core/3_6_0/api/all/org/apache/lucene/analysis/sv/SwedishAnalyzer.html" target="_blank">org.apache.lucene.analysis.sv.SwedishAnalyzer</a></td><td><a href="http://en.wikipedia.org/wiki/Swedish_language" target="_blank">Swedish</a></td></tr>
-<tr><td><a href="http://lucene.apache.org/core/3_6_0/api/all/org/apache/lucene/analysis/tr/TurkishAnalyzer.html" target="_blank">org.apache.lucene.analysis.tr.TurkishAnalyzer</a></td><td><a href="http://en.wikipedia.org/wiki/Turkish_language" target="_blank">Turkish</a></td></tr>
-<tr><td><a href="http://lucene.apache.org/core/3_6_0/api/all/org/apache/lucene/analysis/th/ThaiAnalyzer.html" target="_blank">org.apache.lucene.analysis.th.ThaiAnalyzer</a></td><td><a href="http://en.wikipedia.org/wiki/Thai_language" target="_blank">Thai</a></td></tr>
-<tr><td><a href="http://lucene.apache.org/core/3_6_0/api/all/org/apache/lucene/analysis/standard/UAX29URLEmailAnalyzer.html" target="_blank">org.apache.lucene.analysis.standard.UAX29URLEmailAnalyzer</a></td><td>A standard analyzer that recognizes URLs and emails</td></tr>
-</table>
-</p>
+**LingPipeSpotter** also needs tokenization. By default we use [IndoEuropeanTokenizer](http://alias-i.com/lingpipe/docs/api/com/aliasi/tokenizer/IndoEuropeanTokenizerFactory.html). If your language cannot be tokenized in that way, you will need to find a tokenizer and wrap it much like we did for [JAnnotationTokenizerFactory](https://github.com/dbpedia-spotlight/dbpedia-spotlight/blob/master/core/src/main/java/org/dbpedia/spotlight/spot/JAnnotationTokenizerFactory.java).
 
 ## 3. Building indexes
 
@@ -202,9 +164,13 @@ Make a copy of the following files in the folder /usr/local/spotlight/dbpedia_da
 - spotter.dict
 - stopwords.es.list
 
-Create a new file called blackListedUriPattens.es.list to put instructions (one regex pattern per line) that will guide DBpedia Spotlight to remove pages and articles that should not be considered valid resources for annotation (e.g. Disambiguation pages). In Spanish the line would look like this:
+Create a new file called blackListedUriPattens.es.list to put instructions (one regex pattern per line) that will guide DBpedia Spotlight to remove pages and articles that should not be considered valid resources for annotation (e.g. Disambiguation pages, lists, and optionally anything you'd like: only numbers, letters, etc.). In Catalan the line would look like this:
 
-    .+(desambiguación)$
+    .+([Dd]esambiguació)$
+    Llista_d'
+    Llista_de
+    ^[0-9]+$
+
 
 Create a folder to store DBpedia files (labels_XX.nt.bz2, redirects_XX.nt.bz2, disambiguations_XX.nt.bz2, instance_types_XX.nt.bz2). I suggest you put this new folder in /usr/local/spotlight/dbpedia_data/es and named as with a DBpedia version.
 
