@@ -10,10 +10,10 @@ If you are a **user**, you may want to check:
 
 If you are a **developer**:
 * See some tips on [how to join the community](wiki/Joining-the-Community)
-* Read the guide lines of [how to contribute](Contributing)
+* Read the guide lines of [how to contribute](wiki/Contributing)
 * How to set up your dev environment with [IntelliJ](Setting-up-IntelliJ-IDEA) or [Eclipse](Setting-up-eclipse)
 * More [[Installation]] instructions.
-* Want to [use the tool with your own data](Data-generation-manual) or help with [internationalization](Internationalization)?
+* Want to [use the tool with your own data](Data-generation-manual) or help with [internationalization](wiki/Internationalization)?
 
 If you are a **researcher**:
 * [[Publications]]
