@@ -5,7 +5,7 @@ This is the main page for the DBpedia Spotlight wiki.
 
 If you are a **user**, you may want to check:
 * [Web Application](http://spotlight.dbpedia.org/demo/): we prepared a HTML+Javascript interface to show you how DBpedia Spotlight works: http://spotlight.dbpedia.org/demo/
-* [Web Service](Web-service): RESTful interface that takes text as input and returns annotated text as output.
+* [[Web Service]]: RESTful interface that takes text as input and returns annotated text as output.
 * Would you like to install it in your server? See: [[Installation]]
 
 If you are a **developer**:
