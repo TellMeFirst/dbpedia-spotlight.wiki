@@ -9,7 +9,7 @@ If you are a **user**, you may want to check:
 * Would you like to install it in your server? See: [[Installation]]
 
 If you are a **developer**:
-* See some tips on how to [Join the Community] (Joining-the-Community)
+* See some tips on [how to join the community](Joining-the-Community)
 * Read the guide lines of [how to contribute](Contributing)
 * How to set up your dev environment with [IntelliJ](Setting-up-IntelliJ-IDEA) or [Eclipse](Setting-up-eclipse)
 * More [[Installation]] instructions.
