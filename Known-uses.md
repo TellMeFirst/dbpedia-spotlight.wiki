@@ -17,6 +17,7 @@ This page catalogs some projects that we know are using DBpedia Spotlight.
   * [PySpotlight](https://github.com/newsgrape/pyspotlight) is a thin Python wrapper around the DBpedia Spotlight REST Interface created/used by [NewsGrape.com](http://newsgrape.com).
 
 ## Citations
+  * [Who’s New in Google Summer of Code 2012](http://google-opensource.blogspot.co.uk/2012/08/whos-new-in-google-summer-of-code-2012_24.html). Post on the Google Open Source Blog.
   * [Knowledge-Based Application Design Patterns](http://www.youtube.com/watch?v=pGtrs_SqZOU&t=13m16s). Google IO 2012 [Talk](http://io12-knowledge.appspot.com/#20) by Shawn Simister.
   *  Ke Tao, Fabian Abel, Claudia Hauff, GeertJan Houben: What makes a tweet relevant for a topic? Making Sense of Microposts #MSM2012 Workshop at WWW2012. http://www2012.wwwconference.org/proceedings/nocompanion/MSM2012_paper_08.pdf
   * Gianluca Demartini, Djellel Eddine Difallah, and Philippe Cudré-Mauroux. 2012. ZenCrowd: leveraging probabilistic reasoning and crowdsourcing techniques for large-scale entity linking. In Proceedings of the 21st international conference on World Wide Web (WWW '12). http://doi.acm.org/10.1145/2187836.2187900
