@@ -88,11 +88,12 @@ wget http://dbp-spotlight.svn.sourceforge.net/viewvc/dbp-spotlight/tags/release-
 
 6 - Models for enabling the CoOccurrenceBasedSelector (in English) -- can be skipped if you remove CoOccurrenceBasedSelector from your config file
 Link: http://spotlight.dbpedia.org/download/release-0.5/spot_selector.tgz
+This spotter enables the "no common words" strategy and is geared for English language only. It could be retrained for another language by following the instructions in [Jo Daiber's thesis](http://jodaiber.de/BScThesis.pdf)
 
 7 - Apache OpenNLP models for tokenization, sentence splitting, noun phrase chunking and named entity recognition from http://opennlp.sourceforge.net/models-1.5
+These models are necessary for OpenNLP-based spotters such as NESpotter, OpenNLPChunkerSpotter, etc.
 
 ```
-
 wget http://opennlp.sourceforge.net/models-1.5/$lang-chunker.bin;
 wget http://opennlp.sourceforge.net/models-1.5/$lang-ner-location.bin
 wget http://opennlp.sourceforge.net/models-1.5/$lang-ner-organization.bin;
@@ -102,10 +103,9 @@ wget http://opennlp.sourceforge.net/models-1.5/$lang-sent.bin;
 wget http://opennlp.sourceforge.net/models-1.5/$lang-token.bin;
 ```
 
-**Important note**: not all files above will be available in your language. We do not cover in this tutorial how to build OpenNLP models for your language. You will need to consult their manuals for that.
-
-At first, you can download equivalent files generated in English and rename to your language code. E.g.: es-token.bin is not available. Please download the en-token.bin and rename it to es-token.bin.
+**Important note**: not all files above will be available in your language. We do not cover in this tutorial how to build OpenNLP models for your language. You will need to consult their manuals for that. At first, you can download equivalent files generated in English and rename to your language code. E.g.: es-token.bin is not available. Please download the en-token.bin and rename it to es-token.bin.
 Link: http://opennlp.sourceforge.net/models-1.5/
+This will allow the system to start, but naturally the results for OpenNLP-based spotters will not be good. In order to use the OpenNLP-based spotters and obtain good results, you need models trained for your language.
 
 8 - Finally, get a stopword file (stopwords.txt). The file should contain one word per line.
 
@@ -123,9 +123,7 @@ DBpedia Spotlight is using Lucene's Analyzers to support index building and sear
 
 ## 3. Building indexes
 
-We are ready to run the script available at https://github.com/dbpedia-spotlight/dbpedia-spotlight/blob/master/bin/index.sh, reproduced  <a href="http://dl.dropbox.com/u/99877231/dbpedia/conf/example_index.sh">here</a>(with some modifications).
-
-**TODO**: incorporate modifications as needed to the copy in github
+We are ready to run the script available at https://github.com/dbpedia-spotlight/dbpedia-spotlight/blob/master/bin/index.sh (with some modifications). Documentation is available inside the script as step-by-step comments.
 
 ### Training the Spotters
 
