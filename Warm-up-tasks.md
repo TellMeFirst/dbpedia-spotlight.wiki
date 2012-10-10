@@ -24,6 +24,4 @@ As of April 2012, here are some ideas:
 * Run indexing for another language besides English (as long as you have working knowledge of that language)
 * Port to [latest Maven](https://github.com/dbpedia-spotlight/dbpedia-spotlight/issues/71), remove warnings
 * Enable a public [Maven repository at Sonatype](https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide) (free for open source projects)
-* Setup the [Maven Release Plugin](http://maven.apache.org/plugins/maven-release-plugin/)
-  * [release:prepare](http://maven.apache.org/plugins/maven-release-plugin/examples/prepare-release.html)
-  * and maybe [release:perform](http://maven.apache.org/plugins/maven-release-plugin/examples/perform-release.html) (we have to think together if this one is useful)
+* Setup the [Maven Release Plugin](https://github.com/dbpedia-spotlight/dbpedia-spotlight/issues/114)
