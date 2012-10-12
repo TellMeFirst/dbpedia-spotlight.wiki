@@ -8,7 +8,7 @@ If you have an idea for a new feature, make an issue first, assign yourself to i
 3. From the latest revision of the master branch, make a new development branch from the latest revision. Name the branch something meaningful, for example _fixRestApiParams_ (`git checkout master -b fixRestApiParams`).
 4. Make changes and commit them to this branch.
   * Please commit regularly in small batches of things "that go together" (for example, changing a constructor and all the instance creating calls). Putting a huge batch of changes in one commit is bad for code reviews.
-  * In the commit messages, summarize the commit in the first line using not more than 70 characters. Leave one line blank and describe the details in the following lines, preferably in bullet points, like in [7776e31](https://github.com/dbpedia-spotlight/dbpedia-spotlight/commit/7776e314d4363c4254e921998b0165a43782589c).
+  * In the commit messages, summarize the commit in the first line using not more than 70 characters. Leave one line blank and describe the details in the following lines, preferably in bullet points, like in [7776e31...](https://github.com/dbpedia-spotlight/dbpedia-spotlight/commit/7776e314d4363c4254e921998b0165a43782589c).
 5. When you are done with a bugfix or feature, `rebase` the changes from `dbpedia-spotlight/master` to your branch (`git pull --rebase git://github.com/dbpedia-spotlight/dbpedia-spotlight.git`). Resolve possible conflicts and commit.
 6. Push your branch to GitHub (`git push origin fixRestApiParams`).
 7. Send a pull request from your development branch into `dbpedia-spotlight/master` via GitHub.
@@ -20,7 +20,7 @@ If you have an idea for a new feature, make an issue first, assign yourself to i
 
 Please keep in mind:
 - Try *not* to modify the indentation and do *not* save files with MS-Windows-style line breaks. If you want to re-format, use a separate "formatting" commit for it that does not alter functionality.
-- Never call `rebase` from `dbpedia-spotlight/master`, but always from your development branch!
+- **Never** call `rebase` from `dbpedia-spotlight/master`, but always from your development branch, and only if nobody already pull from that branch!
 - If you already pushed a branch to GitHub, later rebased the master onto this branch and then tried to push again, GitHub won't let you saying _"To prevent you from losing history, non-fast-forward updates were rejected"_. If (and only if) you are sure that nobody already pulled from this branch, add `--force` to the push command.  
 [_"Don’t rebase branches you have shared with another developer."_](http://www.jarrodspillers.com/2009/08/19/git-merge-vs-git-rebase-avoiding-rebase-hell/)  
 [_"Rebase is awesome, I use rebase exclusively for everything local. Never for anything that I've already pushed."_](http://jeffkreeftmeijer.com/2010/the-magical-and-not-harmful-rebase/#comment-87479247)  
