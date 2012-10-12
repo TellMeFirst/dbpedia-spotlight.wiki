@@ -5,7 +5,7 @@ If you have an idea for a new feature, make an issue first, assign yourself to i
 
 1. Fork the [main dbpedia-spotlight repository](https://github.com/dbpedia-spotlight/dbpedia-spotlight) on GitHub.
 2. Clone this fork onto your machine (`git clone <your_repo_url_on_github>`).
-3. From the latest revision of the master branch (`git checkout master`), make a new development branch from the latest revision. Name the branch something meaningful, for example _fixRestApiParams_ (`git checkout -b fixRestApiParams`).
+3. From the latest revision of the master branch, make a new development branch from the latest revision. Name the branch something meaningful, for example _fixRestApiParams_ (`git checkout master -b fixRestApiParams`).
 4. Make changes and commit them to this branch.
   * Please commit regularly in small batches of things "that go together" (for example, changing a constructor and all the instance creating calls). Putting a huge batch of changes in one commit is bad for code reviews.
   * In the commit messages, summarize the commit in the first line using not more than 70 characters. Leave one line blank and describe the details in the following lines, preferably in bullet points, like in [7776e31](https://github.com/dbpedia-spotlight/dbpedia-spotlight/commit/7776e314d4363c4254e921998b0165a43782589c).
