@@ -239,8 +239,13 @@ The **redirects_tc.tsv** contains a URI map: from "alias" URI to a valid URI. Ea
     Sishu   Quatre_Llibres
     Santa_Maria_de_Montserrat       Monestir_de_Montserrat
 
-The **occs.tsv** file contains a tab-separated collection of occurrences of URIs in conceptURIs.list in Wikipedia. Each occurrence is roughly the size of a paragraph and contains the fields
-    <occId, URI, surfaceForm, text, offset> 
+The **occs.tsv** file contains a tab-separated collection of occurrences of URIs in conceptURIs.list in Wikipedia. Each occurrence is roughly the size of a paragraph and contains the fields: ```<occId, URI, surfaceForm, text, offset>``` 
+
+1. occId: unique identifier of an occurrence (e.g. paragraph identifier)
+2. DBpedia URI (without namespace prefix)
+3. surface form: the name used to refer to the DBpedia URI
+4. context: a piece of text (e.g. paragraph) that contains a mention to the DBpedia URI
+5. offset: position of surface form in context (in number of characters)
 
 Showing two example occurrences:
 
