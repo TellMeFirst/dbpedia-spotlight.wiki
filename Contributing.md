@@ -1,7 +1,8 @@
 First of all, thank you for helping! :) This page attempts to set some guidelines on how to contribute to the code base.
 
 If you want to work on one of the [issues](https://github.com/dbpedia-spotlight/dbpedia-spotlight/issues), assign yourself to it or at least leave a comment that you are working on it and how.  
-If you have an idea for a new feature, make an issue first, assign yourself to it, then start working.
+If you have an idea for a new feature, make an issue first, assign yourself to it, then start working.  
+Please make sure you have read the Developer's Certificate of Origin, further down on this page!
 
 1. Fork the [main dbpedia-spotlight repository](https://github.com/dbpedia-spotlight/dbpedia-spotlight) on GitHub.
 2. Clone this fork onto your machine (`git clone <your_repo_url_on_github>`).
@@ -33,6 +34,37 @@ More tips:
 - [Download](Downloads) some data to work with.
 - How to run [from Scala/Java](Run-from-Java-or-Scala) or [from a JAR](Run-from-a-JAR).
 - Having different troubles? Check the [troubleshooting page](Troubleshooting) or write a mail to the list dbp-spotlight-users@lists.sourceforge.net.
+
+### Important: Developer's Certificate of Origin
+By sending a pull request to the [main dbpedia-spotlight repository](https://github.com/dbpedia-spotlight/dbpedia-spotlight) on GitHub, you implicitly accept the following:
+
+        Developer's Certificate of Origin 1.1
+
+        By making a contribution to this project, I certify that:
+
+        (a) The contribution was created in whole or in part by me and I
+            have the right to submit it under the open source license
+            indicated in the file; or
+
+        (b) The contribution is based upon previous work that, to the best
+            of my knowledge, is covered under an appropriate open source
+            license and I have the right under that license to submit that
+            work with modifications, whether created in whole or in part
+            by me, under the same open source license (unless I am
+            permitted to submit under a different license), as indicated
+            in the file; or
+
+        (c) The contribution was provided directly to me by some other
+            person who certified (a), (b) or (c) and I have not modified
+            it.
+
+        (d) I understand and agree that this project and the contribution
+            are public and that a record of the contribution (including all
+            personal information I submit with it, including my sign-off) is
+            maintained indefinitely and may be redistributed consistent with
+            this project or the open source license(s) involved.
+
+(source: http://elinux.org/Developer_Certificate_Of_Origin)
 
 ## Other ways to contribute
 
