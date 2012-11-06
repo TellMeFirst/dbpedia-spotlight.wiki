@@ -21,8 +21,8 @@ Please make sure you have read the Developer's Certificate of Origin, further do
 
 Please keep in mind:
 - Try *not* to modify the indentation and do *not* save files with MS-Windows-style line breaks. If you want to re-format, use a separate "formatting" commit for it that does not alter functionality.
-- **Never** call `rebase` from `dbpedia-spotlight/master`, but always from your development branch, and only if nobody already pull from that branch!
-- If you already pushed a branch to GitHub, later rebased the master onto this branch and then tried to push again, GitHub won't let you saying _"To prevent you from losing history, non-fast-forward updates were rejected"_. If (and only if) you are sure that nobody already pulled from this branch, add `--force` to the push command.  
+- **Never** call `rebase` from `dbpedia-spotlight/master`, but always from your development branch, and only if nobody already pulled from that branch!
+- If you already pushed a branch to GitHub, later rebased the master onto this branch and then tried to push again, GitHub won't let you saying _"To prevent you from losing history, non-fast-forward updates were rejected"_. If _(and only if)_ you are sure that nobody already pulled from this branch, add `--force` to the push command.  
 [_"Don’t rebase branches you have shared with another developer."_](http://www.jarrodspillers.com/2009/08/19/git-merge-vs-git-rebase-avoiding-rebase-hell/)  
 [_"Rebase is awesome, I use rebase exclusively for everything local. Never for anything that I've already pushed."_](http://jeffkreeftmeijer.com/2010/the-magical-and-not-harmful-rebase/#comment-87479247)  
 [_"Never ever rebase a branch that you pushed, or that you pulled from another person_"](http://blog.experimentalworks.net/2009/03/merge-vs-rebase-a-deep-dive-into-the-mysteries-of-revision-control/)
