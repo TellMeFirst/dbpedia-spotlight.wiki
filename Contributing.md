@@ -10,7 +10,7 @@ Please make sure you have read the Developer's Certificate of Origin, further do
 4. Make changes and commit them to this branch.
   * Please commit regularly in small batches of things "that go together" (for example, changing a constructor and all the instance creating calls). Putting a huge batch of changes in one commit is bad for code reviews.
   * In the commit messages, summarize the commit in the first line using not more than 70 characters. Leave one line blank and describe the details in the following lines, preferably in bullet points, like in [7776e31...](https://github.com/dbpedia-spotlight/dbpedia-spotlight/commit/7776e314d4363c4254e921998b0165a43782589c).
-5. When you are done with a bugfix or feature, `rebase` the changes from `dbpedia-spotlight/master` to your branch (`git pull --rebase git://github.com/dbpedia-spotlight/dbpedia-spotlight.git`). Resolve possible conflicts and commit.
+5. When you are done with a bugfix or feature, `rebase` your branch onto `dbpedia-spotlight/master` (`git pull --rebase git://github.com/dbpedia-spotlight/dbpedia-spotlight.git`). Resolve possible conflicts and commit.
 6. Push your branch to GitHub (`git push origin fixRestApiParams`).
 7. Send a pull request from your development branch into `dbpedia-spotlight/master` via GitHub.
   * In the description, reference the associated commit (for example, _"Fixes #123 by ..."_ for issue number 123).
@@ -20,8 +20,9 @@ Please make sure you have read the Developer's Certificate of Origin, further do
   * Finally, when everything is fine, your changes will be merged into `dbpedia-spotlight/master`.
 
 Please keep in mind:
-- Try *not* to modify the indentation and do *not* save files with MS-Windows-style line breaks. If you want to re-format, use a separate "formatting" commit for it that does not alter functionality.
-- **Never** call `rebase` from `dbpedia-spotlight/master`, but always from your development branch, and only if nobody already pulled from that branch!
+- Do *not* save files with MS-Windows-style line breaks. It makes diffs unreadable.
+- Try *not* to modify the indentation. If you want to re-format, use a separate "formatting" commit in which no functionality changes are made.
+- **Never** rebase the master onto a development branch (i.e. _never_ call `rebase` from `dbpedia-spotlight/master`). Only rebase the development branch onto the master, *if and only if* nobody already pulled from the development branch!
 - If you already pushed a branch to GitHub, later rebased the master onto this branch and then tried to push again, GitHub won't let you saying _"To prevent you from losing history, non-fast-forward updates were rejected"_. If _(and only if)_ you are sure that nobody already pulled from this branch, add `--force` to the push command.  
 [_"Don’t rebase branches you have shared with another developer."_](http://www.jarrodspillers.com/2009/08/19/git-merge-vs-git-rebase-avoiding-rebase-hell/)  
 [_"Rebase is awesome, I use rebase exclusively for everything local. Never for anything that I've already pushed."_](http://jeffkreeftmeijer.com/2010/the-magical-and-not-harmful-rebase/#comment-87479247)  
