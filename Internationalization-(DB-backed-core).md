@@ -37,6 +37,18 @@ and for Apache Pig:
 1. Check out and build our version of pignlproc:
 
         $ git clone git://github.com/dbpedia-spotlight/pignlproc.git
+
+
+1. Check that your language has a redirect definition in `src/main/java/pignlproc/markup/AnnotatingMarkupParser.java`:
+
+        private static Map<String, Pattern> getRedirectPatterns() {
+          Map<String, Pattern> m = new HashMap<String, Pattern>();
+          m.put("en", Pattern.compile("^#REDIRECT ..."));
+          m.put("nl", Pattern.compile("^#REDIRECT ..."));
+          [...]
+
+    Build PigNLProc:
+
         $ mvn assembly:assembly
 
     If you run into problems, it may be necessary to run the assembly step without tests:
