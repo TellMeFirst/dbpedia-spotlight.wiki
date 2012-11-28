@@ -39,7 +39,7 @@ and for Apache Pig:
         $ git clone git://github.com/dbpedia-spotlight/pignlproc.git
 
 
-1. Check that your language has a redirect definition in `src/main/java/pignlproc/markup/AnnotatingMarkupParser.java`:
+1. Check that your language has a redirect definition in `src/main/java/pignlproc/markup/AnnotatingMarkupParser.java` (TODO, fix!):
 
         private static Map<String, Pattern> getRedirectPatterns() {
           Map<String, Pattern> m = new HashMap<String, Pattern>();
