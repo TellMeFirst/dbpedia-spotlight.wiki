@@ -1,9 +1,10 @@
 ## Obtaining the data
 
 1. Download DBpedia data.
+
          $ mkdir -p /data/spotlight/import/
          $ cd /data/spotlight/import/
-         $
+         
          $ wget http://downloads.dbpedia.org/3.8/nl/labels_nl.nt.bz2
          $ wget http://downloads.dbpedia.org/3.8/nl/redirects_nl.nt.bz2
          $ wget 
@@ -14,6 +15,9 @@
          $ wget http://dumps.wikimedia.org/nlwiki/latest/nlwiki-latest-pages-articles.xml.bz2
   
 ## Processing the data
+
+For more details on Hadoop-based indexing, see [Indexing with Pignlproc and Hadoop](Indexing-with-Pignlproc-and-Hadoop), which also contains all required versions.
+
 
 ### Prerequisites
 
@@ -28,11 +32,7 @@ and for Apache Pig:
 - [Apache Pig Quick Setup](http://pig.apache.org/docs/r0.10.0/start.html#Pig+Setup) 
 
 
-TODO: versions?
-
 ### PigNLProc
-
-For more details on the Hadoop-based indexing, see [Indexing with Pignlproc and Hadoop](Indexing-with-Pignlproc-and-Hadoop).
 
 1. Check out and build our version of pignlproc:
 
