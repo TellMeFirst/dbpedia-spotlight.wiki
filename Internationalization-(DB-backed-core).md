@@ -21,8 +21,8 @@ For more details on Hadoop-based indexing, see [Indexing with Pignlproc and Hado
 
 ### Prerequisites
 
-For this part, you need Apache Hadoop and Apache Pig.
-If you don't have Hadoop and Pig installed, we recommend the following tutorials for setting up Hadoop:
+For this part, you need Apache Hadoop and Apache Pig. If you don't have Hadoop and Pig installed, we recommend the following tutorials for setting up Hadoop. 
+The indexing can also be run on a single machine, in this case it is enough to download Apache Pig and run it in local mode.
 
 - [single-node cluster](http://www.michael-noll.com/tutorials/running-hadoop-on-ubuntu-linux-single-node-cluster/)
 - [multi-node cluster](http://www.michael-noll.com/tutorials/running-hadoop-on-ubuntu-linux-multi-node-cluster/)
