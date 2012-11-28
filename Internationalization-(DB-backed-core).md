@@ -4,11 +4,8 @@
   - *-labels.tql.gz
   - *-redirects.tql.gz
   - *-disambiguations.tql.gz
-
 2. Download the Wikipedia dump.
   
-
-
 # Processing the data
 
 For this part, you need Apache Hadoop and Apache Pig.
@@ -28,4 +25,8 @@ TODO: versions?
 
         $ git clone git://github.com/dbpedia-spotlight/pignlproc.git
         $ mvn assembly:assembly
-  
+
+    If you run into problems, it may be necessary to run the assembly step without tests:
+
+         $ mvn assembly:assembly -Dmaven.test.skip=true
+
