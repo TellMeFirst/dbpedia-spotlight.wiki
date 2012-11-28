@@ -1,4 +1,3 @@
-
 ## Obtaining the data
 
 1. Download DBpedia data.
@@ -17,7 +16,7 @@ If you don't have Hadoop and Pig installed, we recommend the following tutorials
 - [single-node cluster](http://www.michael-noll.com/tutorials/running-hadoop-on-ubuntu-linux-single-node-cluster/)
 - [multi-node cluster](http://www.michael-noll.com/tutorials/running-hadoop-on-ubuntu-linux-multi-node-cluster/)
 
-Now, install Apache Pig:
+and for Apache Pig:
 
 - [Apache Pig Quick Setup](http://pig.apache.org/docs/r0.10.0/start.html#Pig+Setup) 
 
