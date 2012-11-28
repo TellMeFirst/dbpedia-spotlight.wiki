@@ -1,10 +1,17 @@
 ## Obtaining the data
 
 1. Download DBpedia data.
-  - *-labels.tql.gz
-  - *-redirects.tql.gz
-  - *-disambiguations.tql.gz
-2. Download the Wikipedia dump.
+         $ mkdir -p /data/spotlight/import/
+         $ cd /data/spotlight/import/
+         $
+         $ wget http://downloads.dbpedia.org/3.8/nl/labels_nl.nt.bz2
+         $ wget http://downloads.dbpedia.org/3.8/nl/redirects_nl.nt.bz2
+         $ wget 
+
+2. Download the Wikipedia dump:
+
+         $ cd /data/spotlight/import/
+         $ wget http://dumps.wikimedia.org/nlwiki/latest/nlwiki-latest-pages-articles.xml.bz2
   
 ## Processing the data
 
@@ -33,3 +40,24 @@ TODO: versions?
     If you run into problems, it may be necessary to run the assembly step without tests:
 
          $ mvn assembly:assembly -Dmaven.test.skip=true
+
+2. Adapt `indexer.pig.params` to your language. We will demonstrate this on the example of Dutch:
+    
+         INPUT=/data/spotlight/import/nlwiki-latest-pages-articles.xml.bz2
+
+         [...]
+         
+         #Lucene Analyzer to use (language-specific)
+         LANG=nl
+         ANALYZER_NAME=DutchAnalyzer
+
+         [...]
+
+         OUTPUT_DIR=/data/spotlight/out/nl_001
+
+         [...]
+
+         STOPLIST_NAME=stopwords.nl.list
+         STOPLIST_PATH=/data/spotlight/import
+
+         PIGNLPROC_JAR=/home/jodaiber/Desktop/spotlight-nl/data/pignlproc/target/pignlproc-0.1.0-SNAPSHOT.jar
