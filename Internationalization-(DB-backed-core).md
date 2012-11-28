@@ -32,6 +32,8 @@ TODO: versions?
 
 ### PigNLProc
 
+For more details on the Hadoop-based indexing, see [Indexing with Pignlproc and Hadoop](Indexing-with-Pignlproc-and-Hadoop).
+
 1. Check out and build our version of pignlproc:
 
         $ git clone git://github.com/dbpedia-spotlight/pignlproc.git
@@ -61,3 +63,7 @@ TODO: versions?
          STOPLIST_PATH=/data/spotlight/import
 
          PIGNLPROC_JAR=/home/jodaiber/Desktop/spotlight-nl/data/pignlproc/target/pignlproc-0.1.0-SNAPSHOT.jar
+
+3. Run Apache Pig:
+
+         $ pig -x local -m indexer.pig.params examples/indexing/indexer_small_cluster.pig
