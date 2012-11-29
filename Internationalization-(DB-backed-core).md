@@ -72,4 +72,5 @@ and for Apache Pig:
 
 4. Run Apache Pig:
 
-         $ pig -x local -m indexer.pig.params examples/indexing/indexer_small_cluster.pig
+         $ pig -x local -m token_counts.pig.params examples/indexing/token_counts.pig
+         $ pig -x local -m name_and_entity_counts.pig.params examples/indexing/name_and_entity_counts.pig
