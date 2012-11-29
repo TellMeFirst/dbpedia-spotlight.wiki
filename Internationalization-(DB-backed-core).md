@@ -39,15 +39,9 @@ and for Apache Pig:
         $ git clone git://github.com/dbpedia-spotlight/pignlproc.git
 
 
-1. Check that your language has a redirect definition in `src/main/java/pignlproc/markup/AnnotatingMarkupParser.java` (TODO, fix!):
+Note: There are redirect definitions for most languages that have a local Wikipedia, if you are unsure if your language is among those, check the that the language is supported in the method `getRedirectPatterns` in `src/main/java/pignlproc/markup/AnnotatingMarkupParser.java`.
 
-        private static Map<String, Pattern> getRedirectPatterns() {
-          Map<String, Pattern> m = new HashMap<String, Pattern>();
-          m.put("en", Pattern.compile("^#REDIRECT ..."));
-          m.put("nl", Pattern.compile("^#REDIRECT ..."));
-          [...]
-
-    Build PigNLProc:
+1. Build PigNLProc:
 
         $ mvn assembly:assembly
 
