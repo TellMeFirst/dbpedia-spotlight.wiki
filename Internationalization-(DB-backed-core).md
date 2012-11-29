@@ -74,3 +74,10 @@ and for Apache Pig:
 
          $ pig -x local -m token_counts.pig.params examples/indexing/token_counts.pig
          $ pig -x local -m name_and_entity_counts.pig.params examples/indexing/name_and_entity_counts.pig
+
+5. Move the results of both jobs, so that you have the following files:
+
+         $ ls /data/spotlight/processed/pig
+
+
+
