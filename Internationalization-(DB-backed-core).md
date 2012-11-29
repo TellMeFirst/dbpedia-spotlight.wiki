@@ -49,7 +49,7 @@ and for Apache Pig:
 
          $ mvn assembly:assembly -Dmaven.test.skip=true
 
-3. Adapt `indexer.pig.params` to your language. We will demonstrate this on the example of Dutch:
+3. Adapt `token_counts.pig.params` to your language. We will demonstrate this on the example of Dutch:
     
          INPUT=/data/spotlight/import/nlwiki-latest-pages-articles.xml.bz2
 
