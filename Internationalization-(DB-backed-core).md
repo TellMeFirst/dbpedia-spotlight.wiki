@@ -39,9 +39,9 @@ and for Apache Pig:
         $ git clone git://github.com/dbpedia-spotlight/pignlproc.git
 
 
-Note: There are redirect definitions for most languages that have a local Wikipedia, if you are unsure if your language is among those, check the that the language is supported in the method `getRedirectPatterns` in `src/main/java/pignlproc/markup/AnnotatingMarkupParser.java`.
+    Note: There are redirect definitions for most languages that have a local Wikipedia, if you are unsure if your language is among those, check the that the language is supported in the method `getRedirectPatterns` in `src/main/java/pignlproc/markup/AnnotatingMarkupParser.java`.
 
-1. Build PigNLProc:
+2. Build PigNLProc:
 
         $ mvn assembly:assembly
 
@@ -49,7 +49,7 @@ Note: There are redirect definitions for most languages that have a local Wikipe
 
          $ mvn assembly:assembly -Dmaven.test.skip=true
 
-2. Adapt `indexer.pig.params` to your language. We will demonstrate this on the example of Dutch:
+3. Adapt `indexer.pig.params` to your language. We will demonstrate this on the example of Dutch:
     
          INPUT=/data/spotlight/import/nlwiki-latest-pages-articles.xml.bz2
 
@@ -70,6 +70,6 @@ Note: There are redirect definitions for most languages that have a local Wikipe
 
          PIGNLPROC_JAR=/home/jodaiber/Desktop/spotlight-nl/data/pignlproc/target/pignlproc-0.1.0-SNAPSHOT.jar
 
-3. Run Apache Pig:
+4. Run Apache Pig:
 
          $ pig -x local -m indexer.pig.params examples/indexing/indexer_small_cluster.pig
