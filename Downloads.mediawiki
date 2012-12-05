@@ -23,7 +23,7 @@ Since we rely on data extracted from the entire Wikipedia, we cannot embed the d
 
 As our development progresses, the system may require different datasets to enable more sophisticated algorithms. Therefore, we organized this section in accordance to the software release tags. Please make sure to use the data required by the release that you have downloaded. Since trunk is very cutting edge, make sure to consult the discussion list if your build breaks - it may need some recently generated dataset.
 
-Furthermore, we we rely on some DBpedia datasets for the generation of dictionaries. They that can be downloaded at http://dbpedia.org/downloads.
+Furthermore, we we rely on some DBpedia datasets for the generation of dictionaries and resource types, among other information. They that can be downloaded at http://dbpedia.org/downloads.
 
 === Release 0.4 ===
 
