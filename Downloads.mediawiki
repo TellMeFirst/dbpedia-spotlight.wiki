@@ -1,4 +1,3 @@
-
 In order to run DBpedia Spotlight in your server, you need to download our software and required data, which will vary in size depending on the kind of annotations that you need.
 
 == Software ==
@@ -23,6 +22,8 @@ Please refer to our [https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki
 Since we rely on data extracted from the entire Wikipedia, we cannot embed the dataset into our software distribution. We therefore provide here a list of required files in different sizes to suit many needs. You can also build these files yourself if you desire (see index module).
 
 As our development progresses, the system may require different datasets to enable more sophisticated algorithms. Therefore, we organized this section in accordance to the software release tags. Please make sure to use the data required by the release that you have downloaded. Since trunk is very cutting edge, make sure to consult the discussion list if your build breaks - it may need some recently generated dataset.
+
+Furthermore, we we rely on some DBpedia datasets that can be downloaded at http://dbpedia.org/downloads.
 
 === Release 0.4 ===
 
