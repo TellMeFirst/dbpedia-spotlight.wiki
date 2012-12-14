@@ -1,4 +1,4 @@
-# DBpedia Spotlight
+[[http://dbpedia-spotlight.github.com/demo/dbpedia_spotlight_logo.jpg]]
 #### Shedding Light on the Web of Documents
 
 This is the main page for the DBpedia Spotlight wiki.
