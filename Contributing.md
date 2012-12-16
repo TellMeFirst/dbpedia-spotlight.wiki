@@ -20,7 +20,6 @@ Please make sure you have read the Developer's Certificate of Origin, further do
   * Finally, when everything is fine, your changes will be merged into `dbpedia-spotlight/master`.
 
 Please keep in mind:
-- Do *not* save files with MS-Windows-style line breaks. It makes diffs unreadable.
 - Try *not* to modify the indentation. If you want to re-format, use a separate "formatting" commit in which no functionality changes are made.
 - **Never** rebase the master onto a development branch (i.e. _never_ call `rebase` from `dbpedia-spotlight/master`). Only rebase the development branch onto the master, *if and only if* nobody already pulled from the development branch!
 - If you already pushed a branch to GitHub, later rebased the master onto this branch and then tried to push again, GitHub won't let you saying _"To prevent you from losing history, non-fast-forward updates were rejected"_. If _(and only if)_ you are sure that nobody already pulled from this branch, add `--force` to the push command.  
