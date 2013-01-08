@@ -39,7 +39,7 @@ For more details on Hadoop-based indexing, see [Indexing with Pignlproc and Hado
 
         $ git clone git://github.com/dbpedia-spotlight/pignlproc.git
 
-    Note: There are redirect definitions for most languages that have a local Wikipedia, if you are unsure if your language is among those, check the that the language is supported in the method `getRedirectPatterns` in `src/main/java/pignlproc/markup/AnnotatingMarkupParser.java`.
+    Note: There are redirect definitions for most languages that have a local Wikipedia, if you are unsure if your language is among those, check the that the language is supported in the method `getRedirectPatterns` in [AnnotatingMarkupParser](https://github.com/dbpedia-spotlight/pignlproc/blob/master/src/main/java/pignlproc/markup/AnnotatingMarkupParser.java).
 
          $ mvn assembly:assembly -Dmaven.test.skip=true
 
