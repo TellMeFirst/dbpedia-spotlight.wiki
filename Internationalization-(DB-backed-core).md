@@ -39,26 +39,7 @@ and for Apache Pig:
 
          $ mvn assembly:assembly -Dmaven.test.skip=true
 
-2. Adapt [examples/indexing/token_counts.pig.params](https://github.com/dbpedia-spotlight/pignlproc/blob/master/examples/indexing/token_counts.pig.params) and [examples/indexing/names_and_entities.pig.params](https://github.com/dbpedia-spotlight/pignlproc/blob/master/examples/indexing/names_and_entities.pig.params) to your language. We will demonstrate this on the example of Dutch:
-    
-         INPUT=/data/spotlight/import/nlwiki-latest-pages-articles.xml.bz2
-
-         [...]
-         
-         #Lucene Analyzer to use (language-specific)
-         LANG=nl
-         ANALYZER_NAME=DutchAnalyzer
-
-         [...]
-
-         OUTPUT_DIR=/data/spotlight/out/nl_001
-
-         [...]
-
-         STOPLIST_NAME=stopwords.nl.list
-         STOPLIST_PATH=/data/spotlight/import
-
-         PIGNLPROC_JAR=/home/jodaiber/Desktop/spotlight-nl/data/pignlproc/target/pignlproc-0.1.0-SNAPSHOT.jar
+2. Adapt [examples/indexing/token_counts.pig.params](https://github.com/dbpedia-spotlight/pignlproc/blob/master/examples/indexing/token_counts.pig.params) and [examples/indexing/names_and_entities.pig.params](https://github.com/dbpedia-spotlight/pignlproc/blob/master/examples/indexing/names_and_entities.pig.params) to your language. See the two linked files for the example of Dutch.
 
 3. Run Apache Pig:
 
@@ -67,4 +48,3 @@ and for Apache Pig:
 
 4. Move the results of both jobs, so that you have the following files:
 
-         $ ls /data/spotlight/processed/pig
