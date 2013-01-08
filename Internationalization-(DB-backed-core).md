@@ -50,10 +50,43 @@ For more details on Hadoop-based indexing, see [Indexing with Pignlproc and Hado
          $ pig -m examples/indexing/token_counts.pig.params examples/indexing/token_counts.pig
          $ pig -m examples/indexing/name_and_entity_counts.pig.params examples/indexing/name_and_entity_counts.pig
 
-4. Move the results of both jobs, so that you have the following files:
+4. [Move the results](http://hadoop.apache.org/docs/r0.20.2/hdfs_shell.html#copyToLocal) of both jobs, so that you have the following files:
 
-
+         $ ls /data/spotlight/processed/
+         pairCounts  sfAndTotalCounts  token_counts  uriCounts
 
 ## Create the Spotlight model
 
-1. 
+1. Download OpenNLP models for your language:
+
+         $ ls /data/spotlight/models/opennlp
+         nl-chunker.bin  nl-pos-maxent.bin  nl-sent.bin  nl-token.bin
+
+2. Create the Spotlight model `/data/spotlight/model_nl` with :
+
+         $ java -jar dbpedia-spotlight.jar org.dbpedia.spotlight.db.CreateSpotlightModel /data/spotlight/processed/ /data/spotlight/model_nl /data/spotlight/models/opennlp /data/spotlight/import/stopwords.list DutchStemmer
+
+   This will create a Spotlight following model folder:
+
+         $ tree /data/spotlight/model_nl/
+         /data/spotlight/model_nl/
+         ├── model
+         │   ├── candmap.mem
+         │   ├── context.mem
+         │   ├── res.mem
+         │   ├── sf.mem
+         │   └── tokens.mem
+         ├── model.properties
+         ├── opennlp
+         │   ├── chunker.bin
+         │   ├── pos-maxent.bin
+         │   ├── sent.bin
+         │   └── token.bin
+         ├── opennlp_chunker_thresholds.txt
+         └── stopwords.list
+
+## Run the server
+
+That's it, you can run the server 
+
+    $ java -jar dbpedia-spotlight.jar org.dbpedia.spotlight.web.rest.Server /data/spotlight/model_nl http://localhost:2222
