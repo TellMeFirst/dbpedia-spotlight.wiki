@@ -1,17 +1,14 @@
 ## Obtaining the data
 
-1. Download DBpedia data.
+1. Download DBpedia data ([see here](http://downloads.dbpedia.org/current/))
 
          $ mkdir -p /data/spotlight/import/
          $ cd /data/spotlight/import/
-         
-         $ wget http://downloads.dbpedia.org/3.8/nl/labels_nl.nt.bz2
-         $ wget http://downloads.dbpedia.org/3.8/nl/redirects_nl.nt.bz2
-         $ wget 
+         $ curl http://nl.dbpedia.org/downloads/nlwiki/20121003/nlwiki-20121003-redirects.ttl.gz | gzcat > redirects.nt
+         $ curl http://nl.dbpedia.org/downloads/nlwiki/20121003/nlwiki-20121003-disambiguations.ttl.gz | gzcat > disambiguations.nt
 
 2. Download the Wikipedia dump:
 
-         $ cd /data/spotlight/import/
          $ wget http://dumps.wikimedia.org/nlwiki/latest/nlwiki-latest-pages-articles.xml.bz2
   
 ## Processing the data
@@ -38,18 +35,11 @@ and for Apache Pig:
 
         $ git clone git://github.com/dbpedia-spotlight/pignlproc.git
 
-
     Note: There are redirect definitions for most languages that have a local Wikipedia, if you are unsure if your language is among those, check the that the language is supported in the method `getRedirectPatterns` in `src/main/java/pignlproc/markup/AnnotatingMarkupParser.java`.
-
-2. Build PigNLProc:
-
-        $ mvn assembly:assembly
-
-    If you run into problems, it may be necessary to run the assembly step without tests:
 
          $ mvn assembly:assembly -Dmaven.test.skip=true
 
-3. Adapt `token_counts.pig.params` to your language. We will demonstrate this on the example of Dutch:
+2. Adapt [examples/indexing/token_counts.pig.params](https://github.com/dbpedia-spotlight/pignlproc/blob/master/examples/indexing/token_counts.pig.params) and [examples/indexing/names_and_entities.pig.params](https://github.com/dbpedia-spotlight/pignlproc/blob/master/examples/indexing/names_and_entities.pig.params) to your language. We will demonstrate this on the example of Dutch:
     
          INPUT=/data/spotlight/import/nlwiki-latest-pages-articles.xml.bz2
 
@@ -70,14 +60,11 @@ and for Apache Pig:
 
          PIGNLPROC_JAR=/home/jodaiber/Desktop/spotlight-nl/data/pignlproc/target/pignlproc-0.1.0-SNAPSHOT.jar
 
-4. Run Apache Pig:
+3. Run Apache Pig:
 
-         $ pig -m token_counts.pig.params examples/indexing/token_counts.pig
-         $ pig -m name_and_entity_counts.pig.params examples/indexing/name_and_entity_counts.pig
+         $ pig -m examples/indexing/token_counts.pig.params examples/indexing/token_counts.pig
+         $ pig -m examples/indexing/name_and_entity_counts.pig.params examples/indexing/name_and_entity_counts.pig
 
-5. Move the results of both jobs, so that you have the following files:
+4. Move the results of both jobs, so that you have the following files:
 
          $ ls /data/spotlight/processed/pig
-
-
-
