@@ -1,4 +1,17 @@
-## Obtaining the data
+For this part, you need Apache Hadoop and Apache Pig. If you don't have Hadoop and Pig installed, we recommend the following tutorials for setting up Hadoop. 
+The indexing can also be run on a single machine, in this case it is enough to download Apache Pig and run it in local mode.
+
+- [single-node cluster](http://www.michael-noll.com/tutorials/running-hadoop-on-ubuntu-linux-single-node-cluster/)
+- [multi-node cluster](http://www.michael-noll.com/tutorials/running-hadoop-on-ubuntu-linux-multi-node-cluster/)
+
+and for Apache Pig:
+
+- [Apache Pig Quick Setup](http://pig.apache.org/docs/r0.10.0/start.html#Pig+Setup) 
+
+For more details on Hadoop-based indexing, see [Indexing with Pignlproc and Hadoop](Indexing-with-Pignlproc-and-Hadoop), which also contains all required versions.
+
+
+## Download the data
 
 1. Download DBpedia data ([see here](http://downloads.dbpedia.org/current/))
 
@@ -11,25 +24,7 @@
 
          $ wget http://dumps.wikimedia.org/nlwiki/latest/nlwiki-latest-pages-articles.xml.bz2
   
-## Processing the data
-
-For more details on Hadoop-based indexing, see [Indexing with Pignlproc and Hadoop](Indexing-with-Pignlproc-and-Hadoop), which also contains all required versions.
-
-
-### Prerequisites
-
-For this part, you need Apache Hadoop and Apache Pig. If you don't have Hadoop and Pig installed, we recommend the following tutorials for setting up Hadoop. 
-The indexing can also be run on a single machine, in this case it is enough to download Apache Pig and run it in local mode.
-
-- [single-node cluster](http://www.michael-noll.com/tutorials/running-hadoop-on-ubuntu-linux-single-node-cluster/)
-- [multi-node cluster](http://www.michael-noll.com/tutorials/running-hadoop-on-ubuntu-linux-multi-node-cluster/)
-
-and for Apache Pig:
-
-- [Apache Pig Quick Setup](http://pig.apache.org/docs/r0.10.0/start.html#Pig+Setup) 
-
-
-### PigNLProc
+## Process the data
 
 1. Check out and build our version of pignlproc:
 
