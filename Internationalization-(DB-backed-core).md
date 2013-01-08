@@ -23,6 +23,15 @@ For more details on Hadoop-based indexing, see [Indexing with Pignlproc and Hado
 2. Download the Wikipedia dump:
 
          $ wget http://dumps.wikimedia.org/nlwiki/latest/nlwiki-latest-pages-articles.xml.bz2
+
+3. Create a list of stopwords:
+
+         $ head -n5 /data/spotlight/import/stopwords.list 
+         de
+         en
+         van
+         ik
+         te
   
 ## Process the data
 
@@ -43,3 +52,8 @@ For more details on Hadoop-based indexing, see [Indexing with Pignlproc and Hado
 
 4. Move the results of both jobs, so that you have the following files:
 
+
+
+## Create the Spotlight model
+
+1. 
