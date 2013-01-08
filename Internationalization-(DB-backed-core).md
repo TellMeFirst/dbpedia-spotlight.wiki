@@ -87,6 +87,6 @@ For more details on Hadoop-based indexing, see [Indexing with Pignlproc and Hado
 
 ## Run the server
 
-That's it, you can run the server 
+That's it, you can now run the server 
 
     $ java -jar dbpedia-spotlight.jar org.dbpedia.spotlight.web.rest.Server /data/spotlight/model_nl http://localhost:2222
