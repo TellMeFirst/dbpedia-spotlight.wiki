@@ -48,7 +48,7 @@ For more details on Hadoop-based indexing, see [Indexing with Pignlproc and Hado
 3. Run Apache Pig:
 
          $ pig -m examples/indexing/token_counts.pig.params examples/indexing/token_counts.pig
-         $ pig -m examples/indexing/name_and_entity_counts.pig.params examples/indexing/name_and_entity_counts.pig
+         $ pig -m examples/indexing/names_and_entities.pig.params examples/indexing/names_and_entities.pig
 
 4. [Move the results](http://hadoop.apache.org/docs/r0.20.2/hdfs_shell.html#copyToLocal) of both jobs, so that you have the following files:
 
