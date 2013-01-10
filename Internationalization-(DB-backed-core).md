@@ -11,6 +11,8 @@ and for Apache Pig:
 For more details on Hadoop-based indexing, see [Indexing with Pignlproc and Hadoop](Indexing-with-Pignlproc-and-Hadoop), which also contains all required versions.
 
 
+TODO: add types, create script: create_model.sh stopwords.list nl
+
 ## Download the data
 
 1. Download DBpedia data ([see here](http://downloads.dbpedia.org/current/))
