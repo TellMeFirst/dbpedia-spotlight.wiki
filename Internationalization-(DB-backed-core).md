@@ -43,9 +43,13 @@ For more details on Hadoop-based indexing, see [Indexing with Pignlproc and Hado
 
          $ mvn assembly:assembly -Dmaven.test.skip=true
 
-2. Split the corpus in train, tune and test sets and move the dump to HDFS
+2. Split the corpus in train, tune and test sets and move the training part into HDFS:
 
          $ bzcat nlwiki-latest-pages-articles.xml.bz2 | python utilities/split_train_test.py 0.05 /data/spotlight/processed/test.txt | hadoop fs -put - nlwiki-latest-pages-articles.xml
+
+  Move the stopwords into HDFS:
+
+         $ hadoop fs -put /data/spotlight/import/stopwords.list stopwords.nl.list
 
 3. Adapt [examples/indexing/token_counts.pig.params](https://github.com/dbpedia-spotlight/pignlproc/blob/master/examples/indexing/token_counts.pig.params) and [examples/indexing/names_and_entities.pig.params](https://github.com/dbpedia-spotlight/pignlproc/blob/master/examples/indexing/names_and_entities.pig.params) to your language. See the two linked files for the example of Dutch. 
 
