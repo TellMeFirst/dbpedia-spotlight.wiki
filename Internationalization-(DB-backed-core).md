@@ -70,7 +70,7 @@ For more details on Hadoop-based indexing, see [Indexing with Pignlproc and Hado
 
          $ java -jar dbpedia-spotlight.jar org.dbpedia.spotlight.db.CreateSpotlightModel /data/spotlight/processed/ /data/spotlight/model_nl /data/spotlight/models/opennlp /data/spotlight/import/stopwords.list DutchStemmer
 
-   This will create a Spotlight following model folder:
+   This will create the following Spotlight model folder:
 
          $ tree /data/spotlight/model_nl/
          /data/spotlight/model_nl/
@@ -91,6 +91,6 @@ For more details on Hadoop-based indexing, see [Indexing with Pignlproc and Hado
 
 ## Run the server
 
-That's it, you can now run the server 
+That's it, you can now run the server with your newly created model.
 
     $ java -jar dbpedia-spotlight.jar org.dbpedia.spotlight.web.rest.Server /data/spotlight/model_nl http://localhost:2222
