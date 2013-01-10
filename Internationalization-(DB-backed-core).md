@@ -43,14 +43,18 @@ For more details on Hadoop-based indexing, see [Indexing with Pignlproc and Hado
 
          $ mvn assembly:assembly -Dmaven.test.skip=true
 
-2. Adapt [examples/indexing/token_counts.pig.params](https://github.com/dbpedia-spotlight/pignlproc/blob/master/examples/indexing/token_counts.pig.params) and [examples/indexing/names_and_entities.pig.params](https://github.com/dbpedia-spotlight/pignlproc/blob/master/examples/indexing/names_and_entities.pig.params) to your language. See the two linked files for the example of Dutch.
+2. Split the corpus in train, tune and test sets and move the dump to HDFS
 
-3. Run Apache Pig:
+         $ bzcat nlwiki-latest-pages-articles.xml.bz2 | python utilities/split_train_test.py 0.05 /data/spotlight/processed/test.txt | hadoop fs -put - nlwiki-latest-pages-articles.xml
+
+3. Adapt [examples/indexing/token_counts.pig.params](https://github.com/dbpedia-spotlight/pignlproc/blob/master/examples/indexing/token_counts.pig.params) and [examples/indexing/names_and_entities.pig.params](https://github.com/dbpedia-spotlight/pignlproc/blob/master/examples/indexing/names_and_entities.pig.params) to your language. See the two linked files for the example of Dutch. 
+
+4. Run Apache Pig:
 
          $ pig -m examples/indexing/token_counts.pig.params examples/indexing/token_counts.pig
          $ pig -m examples/indexing/names_and_entities.pig.params examples/indexing/names_and_entities.pig
 
-4. [Move the results](http://hadoop.apache.org/docs/r0.20.2/hdfs_shell.html#copyToLocal) of both jobs, so that you have the following files:
+5. [Move the results](http://hadoop.apache.org/docs/r0.20.2/hdfs_shell.html#copyToLocal) of both jobs, so that you have the following files:
 
          $ ls /data/spotlight/processed/
          pairCounts  sfAndTotalCounts  token_counts  uriCounts
