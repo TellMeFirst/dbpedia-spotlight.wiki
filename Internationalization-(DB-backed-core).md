@@ -11,7 +11,12 @@ and for Apache Pig:
 For more details on Hadoop-based indexing, see [Indexing with Pignlproc and Hadoop](Indexing-with-Pignlproc-and-Hadoop), which also contains all required versions.
 
 
-TODO: add types, create script: create_model.sh stopwords.list nl
+TODO:
+
+* add types
+* create script: create_model.sh stopwords.list nl
+* org.dbpedia.spotlight.default_namespace = http://ca.dbpedia.org/resource/
+* blacklists
 
 ## Download the data
 
