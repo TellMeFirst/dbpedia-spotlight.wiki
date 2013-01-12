@@ -14,11 +14,12 @@ For more details on Hadoop-based indexing, see [Indexing with Pignlproc and Hado
 TODO:
 
 * add types
-* create script: create_model.sh stopwords.list nl
 * org.dbpedia.spotlight.default_namespace = http://ca.dbpedia.org/resource/
 * blacklists
 
-# Quick
+# The quick way
+
+You need the following programs: `hadoop`, `pig`, `mvn`, `git`, `curl`
 
 1. Create a list of stopwords:
 
@@ -35,12 +36,12 @@ TODO:
          $ ls /data/spotlight/nl/opennlp
          nl-chunker.bin  nl-pos-maxent.bin  nl-sent.bin  nl-token.bin
   
-3. Run the indexing:
+3. Run the indexing and create the model `/data/spotlight/nl/final_model`:
 
          $ wget https://raw.github.com/jodaiber/dbpedia-spotlight/master/bin/index_db.sh
          $ ./index_db.sh /data/spotlight/nl nl stopwords.nl.list DutchStemmer /data/spotlight/nl/final_model
 
-# Detailed
+# The detailed way
 
 ## Download the data
 
