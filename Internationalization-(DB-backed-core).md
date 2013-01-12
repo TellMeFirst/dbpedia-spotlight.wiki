@@ -18,6 +18,30 @@ TODO:
 * org.dbpedia.spotlight.default_namespace = http://ca.dbpedia.org/resource/
 * blacklists
 
+# Quick
+
+1. Create a list of stopwords:
+
+         $ head -n5 stopwords.nl.list 
+         de
+         en
+         van
+         ik
+         te
+
+2. Create working directory and download OpenNLP models for your language:
+
+         $ mkdir -p /data/spotlight/nl
+         $ ls /data/spotlight/nl/opennlp
+         nl-chunker.bin  nl-pos-maxent.bin  nl-sent.bin  nl-token.bin
+  
+3. Run the indexing:
+
+         $ wget https://raw.github.com/jodaiber/dbpedia-spotlight/master/bin/index_db.sh
+         $ ./index_db.sh /data/spotlight/nl nl stopwords.nl.list DutchStemmer /data/spotlight/nl/final_model
+
+# Detailed
+
 ## Download the data
 
 1. Download DBpedia data ([see here](http://downloads.dbpedia.org/current/))
