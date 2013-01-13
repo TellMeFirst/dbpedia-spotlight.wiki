@@ -51,6 +51,9 @@ You need the following programs: `hadoop`, `pig`, `mvn`, `git`, `curl`
          $ cd /data/spotlight/import/
          $ curl http://nl.dbpedia.org/downloads/nlwiki/20121003/nlwiki-20121003-redirects.ttl.gz | gzcat > redirects.nt
          $ curl http://nl.dbpedia.org/downloads/nlwiki/20121003/nlwiki-20121003-disambiguations.ttl.gz | gzcat > disambiguations.nt
+         $ curl http://nl.dbpedia.org/downloads/nlwiki/20121003/nlwiki-20121003-instance-types.ttl.gz | gzcat > instance_types.nt
+
+
 
 2. Download the Wikipedia dump:
 
