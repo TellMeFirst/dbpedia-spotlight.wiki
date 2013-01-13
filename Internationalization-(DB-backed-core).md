@@ -104,7 +104,7 @@ You need the following programs: `hadoop`, `pig`, `mvn`, `git`, `curl`
 
 2. Create the Spotlight model `/data/spotlight/model_nl` with :
 
-         $ java -jar dbpedia-spotlight.jar org.dbpedia.spotlight.db.CreateSpotlightModel /data/spotlight/processed/ /data/spotlight/model_nl /data/spotlight/models/opennlp /data/spotlight/import/stopwords.list DutchStemmer
+         $ java -jar dbpedia-spotlight.jar org.dbpedia.spotlight.db.CreateSpotlightModel nl /data/spotlight/processed/ /data/spotlight/model_nl /data/spotlight/models/opennlp /data/spotlight/import/stopwords.list DutchStemmer
 
    This will create the following Spotlight model folder:
 
