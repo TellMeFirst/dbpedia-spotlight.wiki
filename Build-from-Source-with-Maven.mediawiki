@@ -4,7 +4,7 @@ Install pre-requisites:
 
   sudo apt-get install subversion maven2
 
-When we say Maven2, we really mean Maven2, not Maven3. It currently fails with anything but Maven2. We haven't had time to find the problem and fix. Your help is welcome.
+When we say Maven2, we really mean Maven2, not Maven3. It currently fails with anything but Maven2. We haven't had time to find the problem and fix. Your help is welcome. (As of January 2013, Maven3 seems to be required.)
 
 If you also want to run the demo in your server, install Apache
 
