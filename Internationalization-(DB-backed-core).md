@@ -85,7 +85,9 @@ You need the following programs: `hadoop`, `pig`, `mvn`, `git`, `curl`
 4. Run Apache Pig:
 
          $ pig -m examples/indexing/token_counts.pig.params examples/indexing/token_counts.pig
-         $ pig -m examples/indexing/names_and_entities.pig.params examples/indexing/names_and_entities.pig
+         $ pig -no_multiquery -m examples/indexing/names_and_entities.pig.params examples/indexing/names_and_entities.pig
+
+   **Important:** `names_and_entities.pig` must be run with `-no_multiquery`, otherwise the script will fail!
 
 5. [Move the results](http://hadoop.apache.org/docs/r0.20.2/hdfs_shell.html#copyToLocal) of both jobs, so that you have the following files:
 
