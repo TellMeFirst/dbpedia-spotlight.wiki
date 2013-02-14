@@ -165,8 +165,8 @@ Make a copy of the following files in the folder /usr/local/spotlight/dbpedia_da
 Create a new file called blackListedUriPattens.es.list to put instructions (one regex pattern per line) that will guide DBpedia Spotlight to remove pages and articles that should not be considered valid resources for annotation (e.g. Disambiguation pages, lists, and optionally anything you'd like: only numbers, letters, etc.). In Catalan the line would look like this:
 
     .+([Dd]esambiguació)$
-    Llista_d'
-    Llista_de
+    Llista_d'.+
+    Llista_de.+
     ^[0-9]+$
 
 
