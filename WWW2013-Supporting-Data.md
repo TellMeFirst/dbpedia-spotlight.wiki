@@ -58,5 +58,5 @@ According to the counts produced by the Pig script, in this corpus  ∑e count(e
 
 - More detailed performance tests, including the impact of the chunking and NER stages can be found here: http://faveeo.github.com/faveeo/perftests/
 
-# Evaluation Results
+# Extended Evaluation Results
 Here we add more tables with all results that we think are worth sharing.
