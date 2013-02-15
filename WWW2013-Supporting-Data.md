@@ -6,6 +6,11 @@ This page contains supporting material for our submission to the WWW2013 Dev Tra
 - German: http://jodaiber.github.com/demo/index_de.html
 - Dutch: http://jodaiber.github.com/demo/index.html
 
+# Downloads and Resources
+
+- Models: [English]() (2.2G), [German]() (549M), [Dutch]() (182M)
+- [Dutch phrase chunker](https://www.dropbox.com/s/jj1kebvxadpadjd/nl-chunker.bin)
+
 # Internationalization Guide
 
 A detailed internationalization guide can be found here: https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Internationalization-(DB-backed-core).
@@ -37,7 +42,7 @@ To run this model on port 2222 using the DBpedia Spotlight server:
 
 ## Detailed explanation of the count corrections
 
-To select the correct annotation candidates from the set of candidates we generate in various ways we estimate the probability that a surface form (sf) is annotated as:
+To select the correct annotation candidates from the set of candidates we generate in various ways we estimate the probability that a surface form (s) is annotated as:
 
 P(annotation|s) =  ∑e count(e, s) / count(s)
 
