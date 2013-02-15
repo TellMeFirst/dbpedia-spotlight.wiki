@@ -16,6 +16,7 @@ This page catalogs some projects that we know are using DBpedia Spotlight.
   * [Melina+](http://www.meducator3.net/melinaplus) by [Dimitris Spachos](http://www.meducator.net/?q=users/dimitris) and [Dimitris Kontokostas](http://auth.academia.edu/DimitrisKontokostas), use DBpedia Spotlight to enrich medical educational content for the [mEducator project](http://www.meducator.net), a Best Practice Network funded by the EC in the [eContentplus programme](http://ec.europa.eu/information_society/activities/econtentplus/projects/index_en.htm).
   * [PySpotlight](https://github.com/newsgrape/pyspotlight) is a thin Python wrapper around the DBpedia Spotlight REST Interface created/used by [NewsGrape.com](http://newsgrape.com).
   * [Notedlinks](http://notedlinks.com/) uses DBpedia Spotlight in their system that analyzes your pages semantically and creates in-text links that open a widget with contextual information.
+  * [Faveeo](http://faveeo.com/) uses DBpedia Spotlight in their web & social media discovery and monitoring tool.
 
 ## Citations
   * [Who’s New in Google Summer of Code 2012](http://google-opensource.blogspot.co.uk/2012/08/whos-new-in-google-summer-of-code-2012_24.html). Post on the Google Open Source Blog.
