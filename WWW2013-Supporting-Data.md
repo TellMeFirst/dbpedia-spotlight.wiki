@@ -13,7 +13,7 @@ This page contains supporting material for our submission to the WWW2013 Dev Tra
 
 # Internationalization Guide
 
-A detailed internationalization guide can be found here: https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Internationalization-(DB-backed-core).
+A detailed internationalization guide can be found [here](http://git.io/9P0qHQ).
 
 In the simplified model, the result of the indexing process is a single directory, containing all necessary files and the system requires no further configuration to run.
 
