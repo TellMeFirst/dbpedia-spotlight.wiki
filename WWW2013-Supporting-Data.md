@@ -8,7 +8,7 @@ This page contains supporting material for our submission to the WWW2013 Dev Tra
 
 # Downloads and Resources
 
-- Models: [English]() (2.2G), [German]() (549M), [Dutch]() (182M)
+- Models: [English](http://spotlight.sztaki.hu:2226/en.tar.gz) (2.2G), [German](http://spotlight.sztaki.hu:2226/de.tar.gz) (549M), [Dutch](http://spotlight.sztaki.hu:2226/nl.tar.gz) (182M)
 - [Dutch phrase chunker](https://www.dropbox.com/s/jj1kebvxadpadjd/nl-chunker.bin)
 
 # Internationalization Guide
