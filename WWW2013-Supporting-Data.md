@@ -59,4 +59,17 @@ According to the counts produced by the Pig script, in this corpus  ∑e count(e
 - More detailed performance tests, including the impact of the chunking and NER stages can be found here: http://faveeo.github.com/faveeo/perftests/
 
 # Extended Evaluation Results
-Here we add more tables with all results that we think are worth sharing.
+
+## Dutch phrase chunking
+
+   | Precision | Recall |  F1 |  
+---|:---------:|:------:|:----|
+PP  |  90.41    | 93.03  | 91.7|
+NP  |  83.19    | 80.75  | 81.95|
+MWU |  87.27    | 75.1   | 80.73|
+**Total** | 86.1 | 84.04 | 85.06
+--------------------------------
+
+
+
+
