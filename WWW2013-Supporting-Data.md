@@ -36,7 +36,7 @@ In the simplified model, the result of the indexing process is a single director
 
 To run this model on port 2222 using the DBpedia Spotlight server:
 
-    $ java -jar dbpedia-spotlight.jar org.dbpedia.spotlight.web.rest.Server /data/spotlight/model_nl http://localhost:2222
+    $ java -jar dbpedia-spotlight.jar /data/spotlight/model_nl http://localhost:2222
 
 # Main Challenges 
 
