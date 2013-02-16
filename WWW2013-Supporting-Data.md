@@ -70,9 +70,8 @@ NP  |  83.19    | 80.75  | 81.95
 MWU |  87.27    | 75.1   | 80.73
 **Total** | 86.1 | 84.04 | 85.06
 
-## German model footprint
+## Disk and memory footprint of the German Model
 
    | Articles | Disk |  Memory |  
 ---|:---------:|:------:|:----|
-PP  |  90.41    | 93.03  | 91.7
 Our build | 1.5m | 1.4GB | 4.8GB
