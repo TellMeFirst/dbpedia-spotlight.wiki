@@ -39,7 +39,7 @@ To run this model on port 2222 using the DBpedia Spotlight server:
 
     $ java -jar dbpedia-spotlight.jar /data/spotlight/model_nl http://localhost:2222
 
-# Main Challenges 
+# Challenges 
 
 ## Detailed explanation of the count corrections
 
@@ -59,7 +59,7 @@ According to the counts produced by the Pig script, in this corpus  ∑e count(e
 
 - More detailed performance tests, including the impact of the chunking and NER stages can be found here: http://faveeo.github.com/faveeo/perftests/
 
-# Extended Evaluation Results
+# Additional Evaluation Results
 
 ## Dutch phrase chunking
 
