@@ -70,7 +70,7 @@ NP  |  83.19    | 80.75  | 81.95
 MWU |  87.27    | 75.1   | 80.73
 **Total** | 86.1 | 84.04 | 85.06
 
-## Disk and memory footprint of the German Model
+## Disk and memory footprint of the German model
 
    | Articles | Disk |  Memory |  
 ---|:---------:|:------:|:----|
