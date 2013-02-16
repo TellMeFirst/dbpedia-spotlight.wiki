@@ -10,6 +10,7 @@ This page contains supporting material for our submission to the WWW2013 Dev Tra
 
 - Models: [English](http://spotlight.sztaki.hu:2226/en.tar.gz) (2.2G), [German](http://spotlight.sztaki.hu:2226/de.tar.gz) (549M), [Dutch](http://spotlight.sztaki.hu:2226/nl.tar.gz) (182M)
 - [Dutch phrase chunker](https://www.dropbox.com/s/jj1kebvxadpadjd/nl-chunker.bin)
+- [Source code](https://github.com/dbpedia-spotlight/dbpedia-spotlight)
 
 # Internationalization Guide
 
@@ -68,6 +69,5 @@ PP  |  90.41    | 93.03  | 91.7
 NP  |  83.19    | 80.75  | 81.95
 MWU |  87.27    | 75.1   | 80.73
 **Total** | 86.1 | 84.04 | 85.06
-
 
 
