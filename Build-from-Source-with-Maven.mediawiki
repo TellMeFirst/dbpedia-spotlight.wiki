@@ -1,8 +1,7 @@
-
 Requirements
 * Java 1.6+
 * Scala 2.9+
-* Maven 2 (not Maven 3)
+* Maven 
 * RAM of appropriate size for the spotter lexicon you need
 
 ==== Running DBpedia Spotlight Server with Maven2 ====
