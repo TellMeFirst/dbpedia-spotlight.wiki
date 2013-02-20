@@ -1,19 +1,8 @@
 In order to run DBpedia Spotlight in your server, you need to download our software and required data, which will vary in size depending on the kind of annotations that you need.
 
 == Software ==
-DBpedia Spotlight is downloadable from: https://github.com/dbpedia-spotlight/dbpedia-spotlight/downloads
 
-The latest source code is available from the project's [https://github.com/dbpedia-spotlight/dbpedia-spotlight Git repository] and can be browsed online. The latest stable build is [https://github.com/dbpedia-spotlight/dbpedia-spotlight/tags 0.5], but if you feel adventurous, you are welcome to compile from the [https://github.com/dbpedia-spotlight/dbpedia-spotlight/commits/master latest]. We are doing our best to keep it always working.
-
-Requirements
-* Java 1.6+
-* Scala 2.9+
-* Maven 2 (not Maven 3)
-* RAM of appropriate size for the spotter lexicon you need
-
-In order to install the software and run a Web service in your machine, you need to download a disambiguation index and a spotter lexicon, change the <code>conf/server.properties</code> file to point to those files, and run <code>mvn scala:run '-DaddArgs=../conf/server.properties'</code> from the <code>rest</code> directory.
-
-The DBpedia Extraction Framework is a requirement for the <code>index</code> module (needed to build an index for DBpedia Spotlight) and is available at: http://dbpedia.hg.sourceforge.net/hgweb/dbpedia/extraction_framework. More info about the DBpedia Extraction Framework here: http://wiki.dbpedia.org/Development
+The latest source code is available from the project's [https://github.com/dbpedia-spotlight/dbpedia-spotlight Git repository] and can be browsed online. 
 
 Please refer to our [https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Installation installation instructions] for more detailed information on how to install DBpedia Spotlight.
 
