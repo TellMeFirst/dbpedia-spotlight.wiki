@@ -98,7 +98,7 @@ wget http://opennlp.sourceforge.net/models-1.5/$lang-chunker.bin;
 wget http://opennlp.sourceforge.net/models-1.5/$lang-ner-location.bin
 wget http://opennlp.sourceforge.net/models-1.5/$lang-ner-organization.bin;
 wget http://opennlp.sourceforge.net/models-1.5/$lang-ner-person.bin;
-wget http://opennlp.sourceforge.net/models-1.5/$lang-ner-pos-maxent.bin;
+wget http://opennlp.sourceforge.net/models-1.5/$lang-pos-maxent.bin;
 wget http://opennlp.sourceforge.net/models-1.5/$lang-sent.bin;
 wget http://opennlp.sourceforge.net/models-1.5/$lang-token.bin;
 ```
