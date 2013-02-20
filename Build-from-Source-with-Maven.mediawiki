@@ -1,16 +1,19 @@
 Requirements
 * Java 1.6+
 * Scala 2.9+
-* Maven 
+* Maven (see note on versions below)
 * RAM of appropriate size for the spotter lexicon you need
 
 ==== Running DBpedia Spotlight Server with Maven2 ====
 
 Install pre-requisites:
+'''NOTE:''' The latest version (0.6.5 and newer) builds only with Maven3. For earlier versions, you ''have to'' use Maven2.
+
+  sudo apt-get install subversion maven3
+
+respectively (for older relases)
 
   sudo apt-get install subversion maven2
-
-When we say Maven2, we really mean Maven2, not Maven3. It currently fails with anything but Maven2. We haven't had time to find the problem and fix. Your help is welcome. (As of January 2013, Maven3 seems to be required.)
 
 If you also want to run the demo in your server, install Apache
 
@@ -38,7 +41,7 @@ Depending on the files you choose (small, medium, large) you will need different
 
   mvn scala:run '-DaddArgs=../conf/server.properties'
 
-==== Generating DBpedia Spotlight Data with Maven2  ====
+==== Generating DBpedia Spotlight Data with Maven  ====
 
 Get DBpedia Extraction
 
@@ -48,7 +51,7 @@ Get DBpedia Extraction
 
 Edit the file <code>dbpedia-spotlight-latest/pom.xml</code> and leave only the modules core, index, rest and demo.
 
-Run install through Maven2
+Run install through Maven
 
   cd dbpedia-spotlight-*
   mvn install
@@ -63,7 +66,7 @@ Some frequently observed errors are collected below.
 
 ===== Whatever build error you get, check maven version =====
 
-if you experience problems with missing dependencies while doing mvn install on the project, you might want to check your installed version of Maven. So far the project seems to only work with Maven 2.2.1. Downgrading from 3.0.3 to 2.2.1 solved all my dependency issues.
+if you experience problems with missing dependencies while doing mvn install on the project, you might want to check your installed version of Maven.
 
 ===== Cannot find (maven) model file =====
 
