@@ -7,11 +7,12 @@ Requirements
 ==== Running DBpedia Spotlight Server with Maven2 ====
 
 Install pre-requisites:
+
 '''NOTE:''' The latest version (0.6.5 and newer) builds only with Maven3. For earlier versions, you ''have to'' use Maven2.
 
   sudo apt-get install subversion maven3
 
-respectively (for older relases)
+or, for older relases:
 
   sudo apt-get install subversion maven2
 
