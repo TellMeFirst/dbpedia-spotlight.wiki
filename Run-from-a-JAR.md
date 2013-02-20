@@ -1,52 +1,42 @@
-This page describes how to run DBpedia Spotlight in your own server. We assume that you are running these commands on a bash command line (Linux) and have wget, curl and java installed.
+This page describes how to run DBpedia Spotlight in your own server by using a pre-packaged JAR. We assume that you are running these commands on a bash command line (Linux) and have wget, curl and java installed.
 
-Shortcuts to the repository:
-<pre>
-DOWNLOAD_URL=http://sourceforge.net/projects/dbp-spotlight/files/DBpedia%20Spotlight
-SVN_URL=http://dbp-spotlight.svn.sourceforge.net/viewvc/dbp-spotlight/tags/release-0.5
-</pre>
+## Quickstart
 
-Download DBpedia Spotlight jar:
-<pre>
-wget $DOWNLOAD_URL/dbpedia-spotlight-0.5-jar-with-dependencies.jar/download \ 
-     --output-document=dbpedia-spotlight-0.5.jar
-</pre>
+The commands below will help you to obtain a pre-packaged lightweight deployment to get you started.
 
-Download a default configuration file:
-<pre>
-wget $SVN_URL/conf/server.properties.default --output-document=server.properties
-</pre>
-
-Download necessary data files:
-<pre>
-  # Download tiny spotter dictionary
-  wget $SVN_URL/dist/src/deb/control/data/usr/share/dbpedia-spotlight/spotter.dict \
-       --output-document=spotter.dict
-  # Download tiny idnex
-  wget $SVN_URL/dist/src/deb/control/data/usr/share/dbpedia-spotlight/index.tgz \
-       --output-document=index.tgz
-  tar zxvf index.tgz
-  # Download pos tagger model
-  wget $SVN_URL/dist/src/deb/control/data/usr/share/dbpedia-spotlight/pos-en-general-brown.HiddenMarkovModel \
-       --output-document=pos-en-general-brown.HiddenMarkovModel
-  # Run the Server class in the jar
-  java -cp dbpedia-spotlight-0.5.jar org.dbpedia.spotlight.web.rest.Server server.properties
-</pre>
-
-The files you've downloaded above contain only a very small subset of the DBpedia resources. They are used to demonstrate DBpedia Spotlight in a lightweight environment. Please see our [[Downloads]] for more information on other alternatives that are more useful in real world scenarios.
-
-If you are using the largest spotter dict, you may need to increase the java heap space -- e.g. -Xmx10G in your command line.
+    wget http://spotlight.dbpedia.org/download/release-0.6/dbpedia-spotlight-quickstart-0.6.5.zip
+    unzip dbpedia-spotlight-quickstart-0.6.5.zip
+    cd dbpedia-spotlight-quickstart-0.6.5/
+    ./run.sh
 
 ## Test your installation
 
 In order to test your new installation, run:
 <pre>
 curl http://localhost:2222/rest/annotate \
-  --data-urlencode "text=President Obama called Wednesday on Congress to extend a tax break
-  for students included in last year's economic stimulus package, arguing
-  that the policy provides more generous assistance." \
-  --data "confidence=0.2" \
-  --data "support=20"
+  -H "Accept: text/xml" \
+  --data-urlencode "text=Brazilian state-run giant oil company Petrobras signed a three-year technology and research cooperation agreement with oil service provider Halliburton." \
+  --data "confidence=0" \
+  --data "support=0"
 </pre>
 
+The expected output is:
+
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<Annotation text="Brazilian state-run giant oil company Petrobras signed a three-year technology and research cooperation agreement with oil service provider Halliburton." confidence="0.0" support="0" types="" sparql="" policy="whitelist">
+<Resources>
+<Resource URI="http://dbpedia.org/resource/Oil" support="803" types="" surfaceForm="oil" offset="26" similarityScore="0.15887564420700073" percentageOfSecondRank="0.4260831775459005"/>
+<Resource URI="http://dbpedia.org/resource/Company" support="427" types="" surfaceForm="company" offset="30" similarityScore="0.1529768407344818" percentageOfSecondRank="0.6243390626744211"/>
+<Resource URI="http://dbpedia.org/resource/Oil" support="803" types="" surfaceForm="oil" offset="119" similarityScore="0.15887564420700073" percentageOfSecondRank="0.4260831775459005"/>
+</Resources>
+</Annotation>
+```
+
 Now you can study more about how to call your newly installed [Web Service](Web-service), which parameters are accepted, etc. [here](Web-service).
+
+## Upgrade your models
+
+The files you've downloaded above contain only a very small subset of the DBpedia resources. They are used to demonstrate DBpedia Spotlight in a lightweight environment. Please see our [[Downloads]] for more information on other alternatives that are more useful in real world scenarios.
+
+If you are using the largest spotter dict, you may need to increase the java heap space -- e.g. -Xmx10G in your command line.
