@@ -9,6 +9,8 @@ The commands below will help you to obtain a pre-packaged lightweight deployment
     cd dbpedia-spotlight-quickstart-0.6.5/
     ./run.sh
 
+Older jars are downloadable from: https://github.com/dbpedia-spotlight/dbpedia-spotlight/downloads
+
 ## Test your installation
 
 In order to test your new installation, run:
