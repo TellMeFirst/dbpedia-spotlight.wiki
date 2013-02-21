@@ -13,7 +13,7 @@ Please make sure you have read the Developer's Certificate of Origin, further do
 5. When you are done with a bugfix or feature, `rebase` your branch onto `dbpedia-spotlight/master` (`git pull --rebase git://github.com/dbpedia-spotlight/dbpedia-spotlight.git`). Resolve possible conflicts and commit.
 6. Push your branch to GitHub (`git push origin fixRestApiParams`).
 7. Send a pull request from your development branch into `dbpedia-spotlight/master` via GitHub.
-  * In the description, reference the associated commit (for example, _"Fixes #123 by ..."_ for issue number 123).
+  * In the description (not in the title), reference the associated commit (for example, _"Fixes #123 by ..."_ for issue number 123).
   * Your changes will be reviewed and discussed on GitHub.
   * In addition, [Travis-CI](http://about.travis-ci.org/) will test if the merged version passes the build.
   * If there are further changes you need to make, because Travis said the build fails or because somebody caught something you overlooked, go back to item 4. Stay on the same branch (if it is still related to the same issue). GitHub will add the new commits to the same pull request.
