@@ -34,14 +34,6 @@ Take a look at our [Known Uses] (http://dbpedia.org/spotlight/knownuses) page fo
 
 You can try out DBpedia Spotlight through our Web Application or Web Service endpoints. The Web Application is a user interface that allows you to enter text in a form and generates an HTML annotated version of the text with links to DBpedia. The Web Service endpoints provide programmatic access to the demo, allowing you to retrieve data also in XML or JSON.
 
-## Support and Feedback
-
-The best way to get help with DBpedia Spotlight is to send a message to our [mailing list](https://lists.sourceforge.net/mailman/listinfo/dbp-spotlight-users) at *dbp-spotlight-users@lists.sourceforge.net*.
-
-You can also join the #dbpedia-spotlight IRC channel on Freenode. We also listen to [Tweets](http://search.twitter.com/search.atom?q=+dbpedia+spotlight).
-
-We'd love if you gave us some feedback.
-
 ## Downloads
 
 DBpedia Spotlight looks for ~3.5M things of ~320 types in text and tries to disambiguate them to their global unique identifiers in DBpedia. It uses the entire Wikipedia in order to learn how to annotate DBpedia Resources, the entire dataset cannot be distributed alongside the code, and can be downloaded in varied sizes from the [download page](https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Downloads). A tiny dataset is included in the distribution for demonstration purposes only.
@@ -65,6 +57,14 @@ Pablo N. Mendes, Max Jakob, Andrés García-Silva and Christian Bizer. [DBpedia 
 ```
 
 The corpus used to evaluate DBpedia Spotlight in this work is described [here](http://wiki.dbpedia.org/spotlight/evaluation).
+
+## Support and Feedback
+
+The best way to get help with DBpedia Spotlight is to send a message to our [mailing list](https://lists.sourceforge.net/mailman/listinfo/dbp-spotlight-users) at *dbp-spotlight-users@lists.sourceforge.net*.
+
+You can also join the #dbpedia-spotlight IRC channel on Freenode. We also listen to [Tweets](http://search.twitter.com/search.atom?q=+dbpedia+spotlight).
+
+We'd love if you gave us some feedback.
 
 ## Team
 
