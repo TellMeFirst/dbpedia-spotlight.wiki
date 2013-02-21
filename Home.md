@@ -19,6 +19,7 @@ If you are a **researcher**:
 * [[Publications]]
 * [[Known uses]]
 * Related work
+* If you use this work on your research, please see the citation note below.
 
 If you are a **Google Summer of Code** student:
 * [[GSoC2012]]
