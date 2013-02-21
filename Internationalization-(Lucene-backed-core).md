@@ -18,8 +18,6 @@ cd bin/
 ./index.sh
 ```
 
-Internationalization requires at least version 0.6.5 of DBpedia Spotlight.
-
 The script [download.sh](https://raw.github.com/dbpedia-spotlight/dbpedia-spotlight/master/bin/download.sh) will download all necessary files. By default all files will be downloaded to `/usr/local/spotlight`. The default language is Portuguese. You should edit your copy of download.sh for your language and chosen destination. Edit at least:
 
     export lang_i18n=ca
@@ -41,6 +39,11 @@ The script [index.sh](https://raw.github.com/dbpedia-spotlight/dbpedia-spotlight
     org.dbpedia.spotlight.data.badURIs.catalan = /var/local/spotlight/dbpedia_data/blacklistedURIPatterns.ca.list
 
 In the remainder of this guide we will describe the process step-by-step.
+
+##0. Requirements
+
+* You’ll need at least DBpedia Spotlight version 0.6.5.
+* For this part, Java 1.7 is required. (Contrary to the rest of Spotlight, for which Java 1.6 is sufficient.)
 
 ##1. Obtaining Data
 
