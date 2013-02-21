@@ -4,6 +4,8 @@ Requirements
 * Maven (see note on versions below)
 * RAM of appropriate size for the spotter lexicon you need
 
+'''NOTE:''' Whereas most of DBpedia Spotlight works with Java 1.6, the submodule <code>index</code> requires Java 1.7.
+
 ==== Running DBpedia Spotlight Server with Maven2 ====
 
 Install pre-requisites:
