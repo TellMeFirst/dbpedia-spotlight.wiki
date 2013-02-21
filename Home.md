@@ -2,7 +2,7 @@
 <br/><br/>
 [[http://dbpedia-spotlight.github.com/demo/dbpedia_spotlight_logo.jpg]]
 
-<br/><big><strong>Shedding Light on the Web of Documents</strong></big><br/><br/><br/>
+<br/><big><strong>Shedding Light on the Web of Documents</strong></big><br/><br/>
 </p>
 
 This is the main page for the DBpedia Spotlight documentation. Some shortcuts are presented below:
