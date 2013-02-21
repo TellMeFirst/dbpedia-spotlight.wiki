@@ -35,6 +35,7 @@ Take a look at our [Known Uses] (http://dbpedia.org/spotlight/knownuses) page fo
 You can try out DBpedia Spotlight through our Web Application or Web Service endpoints. The Web Application is a user interface that allows you to enter text in a form and generates an HTML annotated version of the text with links to DBpedia. The Web Service endpoints provide programmatic access to the demo, allowing you to retrieve data also in XML or JSON.
 
 ## Support and Feedback
+
 The best way to get help with DBpedia Spotlight is to send a message to our [mailing list](https://lists.sourceforge.net/mailman/listinfo/dbp-spotlight-users) at *dbp-spotlight-users@lists.sourceforge.net*.
 
 You can also join the #dbpedia-spotlight IRC channel on Freenode. We also listen to [Tweets](http://search.twitter.com/search.atom?q=+dbpedia+spotlight).
@@ -53,15 +54,7 @@ If you use this work on your research, please cite:
 
 Pablo N. Mendes, Max Jakob, Andrés García-Silva and Christian Bizer. [DBpedia Spotlight: Shedding Light on the Web of Documents](http://www.wiwiss.fu-berlin.de/en/institute/pwo/bizer/research/publications/Mendes-Jakob-GarciaSilva-Bizer-DBpediaSpotlight-ISEM2011.pdf). *Proceedings of the 7th International Conference on Semantic Systems (I-Semantics)*. Graz, Austria, 7–9 September 2011. 
 
-```bibtex
-@inproceedings{isem2011mendesetal,
-  title = {DBpedia Spotlight: Shedding Light on the Web of Documents},
-  author = {Pablo N. Mendes and Max Jakob and Andr\'{e}s Garc\'{i}a-Silva and Christian Bizer},
-  year = {2011},
-  booktitle = {Proceedings of the 7th International Conference on Semantic Systems (I-Semantics)},
-  abstract = {Interlinking text documents with Linked Open Data enables the Web of Data to be used as background knowledge within document-oriented applications such as search and faceted browsing. As a step towards interconnecting the Web of Documents with the Web of Data, we developed DBpedia Spotlight, a system for automatically annotating text documents with DBpedia URIs. DBpedia Spotlight allows users to configure the annotations to their specific needs through the DBpedia Ontology and quality measures such as prominence, topical pertinence, contextual ambiguity and disambiguation confidence. We compare our approach with the state of the art in disambiguation, and evaluate our results in light of three baselines and six publicly available annotation systems, demonstrating the competitiveness of our system. DBpedia Spotlight is shared as open source and deployed as a Web Service freely available for public use.}
-}
-```
+
 
 The corpus used to evaluate DBpedia Spotlight in this work is described [here](http://wiki.dbpedia.org/spotlight/evaluation).
 
@@ -70,20 +63,17 @@ The corpus used to evaluate DBpedia Spotlight in this work is described [here](h
 The DBpedia Spotlight team includes the names cited below. Individual contributions are acknowledged in the source code and publications.
 
 #### Maintainers
-[Pablo Mendes](http://www.wiwiss.fu-berlin.de/en/institute/pwo/bizer/team/MendesPablo.html) (Freie Universität Berlin), Jun 2010-present.
 
-[Max Jakob](http://www.wiwiss.fu-berlin.de/en/institute/pwo/bizer/team/JakobMax.html) (Freie Universität Berlin), Jun 2010-Sep 2011, Apr 2012-present.
-
-[Jo Daiber](http://jodaiber.de/) (Charles University in Prague), Mar 2011-present.
-
-Prof. Dr. [Chris Bizer](http://www.wiwiss.fu-berlin.de/en/institute/pwo/bizer/team/BizerChristian.html) (Freie Universität Berlin),  supervisor, Jun 2010-present.
+* [Pablo Mendes](http://www.wiwiss.fu-berlin.de/en/institute/pwo/bizer/team/MendesPablo.html) (Freie Universität Berlin), Jun 2010-present.
+* [Max Jakob](http://www.wiwiss.fu-berlin.de/en/institute/pwo/bizer/team/JakobMax.html) (Freie Universität Berlin), Jun 2010-Sep 2011, Apr 2012-present.
+* [Jo Daiber](http://jodaiber.de/) (Charles University in Prague), Mar 2011-present.
+* Prof. Dr. [Chris Bizer](http://www.wiwiss.fu-berlin.de/en/institute/pwo/bizer/team/BizerChristian.html) (Freie Universität Berlin),  supervisor, Jun 2010-present.
 
 #### Collaborators
-[Andrés García-Silva](http://grafias.dia.fi.upm.es/Sem4Tags/about.html) (Universidad Politécnica de Madrid), Jul-Dec 2010.
 
-[Rohana Rajapakse](http://www.linkedin.com/pub/rohana-rajapakse/3/9a1/8) (Goss Interactive Ltd.), Oct-2011, Jun-Jul2012.
-
-Iavor Jelev, May-Jun 2012.
+* [Andrés García-Silva](http://grafias.dia.fi.upm.es/Sem4Tags/about.html) (Universidad Politécnica de Madrid), Jul-Dec 2010.
+* [Rohana Rajapakse](http://www.linkedin.com/pub/rohana-rajapakse/3/9a1/8) (Goss Interactive Ltd.), Oct-2011, Jun-Jul2012.
+* Iavor Jelev, May-Jun 2012.
 
 **Google Summer of Code Students**
 
@@ -101,3 +91,4 @@ This work has been partially funded by:
     * [LOD2 - Creating Knowledge out of Linked Data](http://lod2.eu/). (Jun 2010-Oct 2012)
     * [IKS - Interactive Knowledge Stack](http://www.iks-project.eu/) via the Early Adopters Program. (Jun 2011)
   * Google Summer of Code 2012, with 4 students. (May 2012-Sep 2012)
+
