@@ -4,7 +4,7 @@ If you are interested in collaborating with DBpedia Spotlight's page describes s
     * Description: http://pablomendes.wordpress.com/2011/09/13/lod2-indian-summer-school-project-ideas/
     * Project sizes: 3-5 days, part-time
   * Project Ideas that we suggested for the Google Summer of Code 2012:
-    * Description: http://wiki.dbpedia.org/spotlight/gsoc2012/ideas/
+    * Description: [GSoC2012-Project-Ideas](GSoC2012-Project-Ideas)
     * Project sizes: 3 months
   * Project Ideas for the AISLOD 2012
     * Description: (see below)
