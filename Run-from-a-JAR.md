@@ -46,10 +46,12 @@ Now you can study more about how to call your newly installed [Web Service](Web-
 The files you've downloaded above contain only a very small subset of the DBpedia resources. They are used to demonstrate DBpedia Spotlight in a lightweight environment. Please see our [[Downloads]] for more information on other alternatives that are more useful in real world scenarios. See below one example.
 
 First rename your small model files:
+
     mv data/index data/index-small
     mv data/spotter.dict data/spotter-small.dict
 
 Now obtain new copies with larger models:
+
     cd data
     wget http://spotlight.dbpedia.org/download/release-0.5/context-index-compact.tgz
     tar zxvf context-index-compact.tgz
