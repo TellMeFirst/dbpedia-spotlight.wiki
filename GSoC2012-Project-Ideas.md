@@ -73,12 +73,12 @@ We have a super international team of mentors eager to work with you to build a 
 
 # More Information
 
-  * [More about our project proposal](http://wiki.dbpedia.org/spotlight/gsoc2012)
-  * [An application to help you explore GSoC projects](http://spotlight.dbpedia.org/gsoc/)
+  * [More about our project proposal from 2012](http://wiki.dbpedia.org/spotlight/gsoc2012)
+  * [An application to help you explore GSoC projects](http://spotlight.dbpedia.org/gsoc-searcher/)
   * Where can I get more information about DBpedia Spotlight?
-  * [Our publications](http://wiki.dbpedia.org/spotlight/publications)
-    * [All pages under our wiki](http://wiki.dbpedia.org/spotlight)
-    * [Our codebase](http://dbp-spotlight.sf.net)
+  * [Our publications](https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/publications)
+    * [All pages under our wiki](https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki)
+    * [Our codebase](http://github.com/dbpedia-spotlight/dbpedia-spotlight)
     * [Our feature requests](https://github.com/dbpedia-spotlight/dbpedia-spotlight/issues)
     * [Our users mailing list archives](http://sourceforge.net/mailarchive/forum.php?forum_name=dbp-spotlight-users)
     * [Our developers mailing list archives](http://sourceforge.net/mailarchive/forum.php?forum_name=dbp-spotlight-developers)
