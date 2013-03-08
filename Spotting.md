@@ -52,7 +52,24 @@ Output types:
 * text/xml
 * application/json
 
+## Custom Spotting
+
+If you want to run Phrase Recognition on your own, and send over your spots for us to disambiguate, you can encode them in [SpotXml] and use the parameter ```&spotter=SpotXmlParser``` when sending the input to us.
+
+For example, consider the text below:   
+> President Obama on Monday will call for a new minimum tax rate for individuals making more than  million a year to ensure that they pay at least the same percentage of their earnings as other taxpayers, according to administration officials.
+
+If you want only the word Monday to be disambiguated, you can send the following request:
+
+```xml
+
+http://spotlight.dbpedia.org/rest/annotate?spotter=SpotXmlParser&text=<annotation text="President Obama on Monday will call for a new minimum tax rate for individuals making more than $1 million a year to ensure that they pay at least the same percentage of their earnings as other taxpayers, according to administration officials."> <surfaceForm name="Monday" offset="19"/> </annotation>
+
+```
+
 ## Citation
+
+The publication below describes and evaluates some of the phrase recognition implementations in DBpedia Spotlight:
 
 ```bibtex
 @InProceedings{MENDES12.545,
