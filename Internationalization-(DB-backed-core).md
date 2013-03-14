@@ -128,4 +128,4 @@ You need the following programs: `hadoop`, `pig`, `mvn`, `git`, `curl`
 
 That's it, you can now run the server with your newly created model.
 
-    $ java -jar dbpedia-spotlight.jar org.dbpedia.spotlight.web.rest.Server /data/spotlight/model_nl http://localhost:2222
+    $ java -jar dbpedia-spotlight.jar org.dbpedia.spotlight.web.rest.Server /data/spotlight/model_nl http://localhost:2222/rest
