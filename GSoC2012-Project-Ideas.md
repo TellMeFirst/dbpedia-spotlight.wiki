@@ -1,6 +1,8 @@
 DBpedia Spotlight Project Ideas - for Google Summer of Code 2012
 
-DBpedia Spotlight took part on GSoC2012 with 4 students, who did a great job in implementing some of the ideas that were discussed in this page. Their projects are available online: http://www.google-melange.com/gsoc/org/google/gsoc2012/dbpediaspotlight
+DBpedia Spotlight took part on GSoC2012 with 4 students, who did a great job in implementing some of the ideas that were discussed in this page. Take a look at [their projects](GSoC2012) or read the descriptions on [Google Melange](http://www.google-melange.com/gsoc/org/google/gsoc2012/dbpediaspotlight).
+
+DBpedia Spotlight will apply to GSoC 2013 in conjunction with the [DBpedia project](http://wiki.dbpedia.org/gsoc2013).
 
 **TODO**: **_fix links and delete finished tasks_**
 
@@ -14,7 +16,7 @@ DBpedia Spotlight took part on GSoC2012 with 4 students, who did a great job in 
 
 This new Web of interlinked databases provides useful knowledge that can complement the textual Web in many ways. See, for example, how bloggers tag their posts or assign them to categories in order to organize and interconnect their blog posts. Or see how BBC has created the [World Cup 2010 website](http://www.bbc.co.uk/blogs/bbcinternet/2010/07/bbc_world_cup_2010_dynamic_sem.html) by interconnecting textual content and facts from their knowledge base. By the way, [they use DBpedia](http://wtlab.um.ac.ir/parameters/wtlab/filemanager/LD_resources/other/eswc2009-bbc-dbpedia.pdf).
 
-[DBpedia Spotlight](http://spotlight.dbpedia.org) is an open source (Apache license) text annotation tool that connects text to Linked Data by marking names of things in text (we call that Spotting) and selecting between multiple interpretations of these names (we call that Disambiguation). For example, "Washington" can be interpreted in more than 50 ways including a [state](http://en.wikipedia.org/wiki/Washington_(state)), a [government](http://en.wikipedia.org/wiki/Federal_government_of_the_United_States) or a [person](http://en.wikipedia.org/wiki/George_Washington). You can already imagine that this is not a trivial task, especially when we're talking 3.64 million "things" of 320 different "types" with over half a billion "facts" (July 2011).
+[DBpedia Spotlight](http://spotlight.dbpedia.org) is an open source (Apache license) text annotation tool that connects text to Linked Data by marking names of things in text (we call that Spotting) and selecting between multiple interpretations of these names (we call that Disambiguation). For example, "Washington" can be interpreted in more than 50 ways including a [state](http://en.wikipedia.org/wiki/Washington_(state\)), a [government](http://en.wikipedia.org/wiki/Federal_government_of_the_United_States) or a [person](http://en.wikipedia.org/wiki/George_Washington). You can already imagine that this is not a trivial task, especially when we're talking 3.64 million "things" of 320 different "types" with over half a billion "facts" (July 2011).
 
 But we think we're doing quite well. And we could use your help to do even better! 
 
@@ -77,11 +79,11 @@ We have a super international team of mentors eager to work with you to build a 
   * [An application to help you explore GSoC projects](http://spotlight.dbpedia.org/gsoc-searcher/)
   * Where can I get more information about DBpedia Spotlight?
   * [Our publications](https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/publications)
-    * [All pages under our wiki](https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki)
-    * [Our codebase](http://github.com/dbpedia-spotlight/dbpedia-spotlight)
-    * [Our feature requests](https://github.com/dbpedia-spotlight/dbpedia-spotlight/issues)
-    * [Our users mailing list archives](http://sourceforge.net/mailarchive/forum.php?forum_name=dbp-spotlight-users)
-    * [Our developers mailing list archives](http://sourceforge.net/mailarchive/forum.php?forum_name=dbp-spotlight-developers)
+  * [All pages under our wiki](https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki)
+  * [Our codebase](http://github.com/dbpedia-spotlight/dbpedia-spotlight)
+  * [Our feature requests](https://github.com/dbpedia-spotlight/dbpedia-spotlight/issues)
+  * [Our users mailing list archives](http://sourceforge.net/mailarchive/forum.php?forum_name=dbp-spotlight-users)
+  * [Our developers mailing list archives](http://sourceforge.net/mailarchive/forum.php?forum_name=dbp-spotlight-developers)
   * Where can I apply? Directly at the [GSoC2012 website](http://www.google-melange.com/gsoc/homepage/google/gsoc2012).
   * Where can I get more information about GSoC2012? Directy at the [GSoC FAQs](http://www.google-melange.com/gsoc/document/show/gsoc_program/google/gsoc2012/faqs).
   * What should I include in my application? We've put together a [template application](http://wiki.dbpedia.org/spotlight/gsoc2012/apply) for you.
