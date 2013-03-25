@@ -1,4 +1,4 @@
-This page contains supporting material for our submission to the WWW2013 Dev Track.
+This page contains supporting material for our submission to ISemantics 2013.
 
 # Demos
 
