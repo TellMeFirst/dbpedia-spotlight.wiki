@@ -17,7 +17,11 @@ Look for tasks in our [**issue tracker**](https://github.com/dbpedia-spotlight/d
 
 Here are some additional ideas:
 * Design some "powered by dbpedia spotlight" logos. Size suggestions: 80x20 ([example](http://assets.okfn.org/images/ok_buttons/ok_80x15_blue.png)), 200x80, 140x56, 100x40, and 70x28 ([example](http://www.python.org/community/logos/))
-* Create/enhance step-by-step instructions to configure dev environment on [IntelliJ](Setting-up-IntelliJ-IDEA), [Eclipse](Setting-up-Eclipse), or whatever is your favourite IDE.
-* Create new data splitters for indexing: [Test/Train](https://github.com/dbpedia-spotlight/dbpedia-spotlight/issues/52), [By Type](https://github.com/dbpedia-spotlight/dbpedia-spotlight/issues/53)
+* Create/enhance step-by-step instructions to configure dev environment on [IntelliJ](Setting-up-IntelliJ-IDEA), [Eclipse](Setting-up-Eclipse), [TypeSafe Scala-IDE](https://github.com/dbpedia-spotlight/dbpedia-spotlight/issues/109), or whatever is your favourite IDE.
 * Run indexing for one or two entity types or categories (small data set).
 * Run indexing for [another language besides English](Internationalization) (as long as you have working knowledge of that language)
+
+Earn major props if you build test cases for ongoing issues, or others that you may find for yourself:
+* https://github.com/dbpedia-spotlight/dbpedia-spotlight/issues/136
+* https://github.com/dbpedia-spotlight/dbpedia-spotlight/issues/39
+
