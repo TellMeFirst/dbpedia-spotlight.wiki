@@ -9,7 +9,7 @@ from http://www.jetbrains.com/idea/download/index.html
 On the start screen (when all projects are closed), on the top right corner:
 
 Open Plugin Manager > Browse repositories > search for Scala > right-click on Scala > Download and install > Restart
-
+(For new version of IDEA,configure > plugins >search for Scala > right-click on Scala > Download and install > Restart).
 ## Set up Maven
 Please install Maven3. Builds with Maven2 are not supported any more.
 
@@ -20,11 +20,12 @@ VCS > Checkout from version control > Git > git@github.com:dbpedia-spotlight/dbp
 
 ## Create project
 File > New project... > Import project from external model > Maven > Root directory: $PATH_TO_DBPEDIA_SPOTLIGHT_CODE
-
+(For new version of IDEA,import project > choose path > Import project from external model > Maven)
 Tick "Import maven projects automatically"
 
 Next > Next > Finish
 
+Note:For new version of IDEA,
 ## Next steps
 IntelliJ should handle all Maven dependencies correctly. If it does not, [build the project with Maven](https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Build-from-Source-with-Maven) outside of IDEA.
 
