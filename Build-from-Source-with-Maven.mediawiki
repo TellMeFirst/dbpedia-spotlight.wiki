@@ -60,7 +60,7 @@ Run install through Maven
   mvn install
   
 Follow instructions in ??dbpedia-spotlight-*/bin/index.sh??
-See also the [/spotlight/datageneration Data Generation Manual] to learn more about the steps to create your own datasets for DBpedia Spotlight.
+See also the [/spotlight/Data-generation-manual Data Generation Manual] to learn more about the steps to create your own datasets for DBpedia Spotlight.
 
 
 ==== FAQ ====
