@@ -156,4 +156,4 @@ If this problem occurs when installing dbpedia spotlight, try running (in root f
 ===== Cannot find spotter file =====
 
 Server needs dictionary and other data files.You need to download all this file and edit paths in server.properties to point to these files.
-If you don't know what files are needed,you can simplely download the [quitstart jar version](http://wifo5-04.informatik.uni-mannheim.de/downloads/release-0.6/dbpedia-spotlight-quickstart-0.6.5.zip) and look into its data folder and compare to its server.properties.you may also need stopwords file like [this](http://wifo5-04.informatik.uni-mannheim.de/downloads/release-0.4/stopwords.en.list).
+If you don't know what files are needed,you can simplely download the [http://wifo5-04.informatik.uni-mannheim.de/downloads/release-0.6/dbpedia-spotlight-quickstart-0.6.5.zip quitstart jar version] and look into its data folder and compare to its server.properties.you may also need stopwords file like [http://wifo5-04.informatik.uni-mannheim.de/downloads/release-0.4/stopwords.en.list this].
