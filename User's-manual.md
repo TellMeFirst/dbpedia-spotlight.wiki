@@ -67,6 +67,7 @@ curl -i -X POST \
 </pre>
 Please note that you *must* use content-type ``application/x-www-form-urlencoded`` for POST requests.
 
+The following are 4 examples, each consists of a query url and the result.
 #### Example 1: without type restriction
 <pre>
 http://spotlight.dbpedia.org/rest/annotate?text=President%20Obama%20called%20Wednesday%20on%20Congress%20to%20extend%20a%20tax%20break%20for%20students%20included%20in%20last%20year%27s%20economic%20stimulus%20package,%20arguing%20that%20the%20policy%20provides%20more%20generous%20assistance.&confidence=0.2&support=20
@@ -141,10 +142,7 @@ The parameters are the same as in Example 1, but you will send your request to <
 <pre>
 http://spotlight.dbpedia.org/rest/candidates?text=President%20Obama%20called%20Wednesday%20on%20Congress%20to%20extend%20a%20tax%20break%20for%20students%20included%20in%20last%20year%27s%20economic%20stimulus%20package,%20arguing%20that%20the%20policy%20provides%20more%20generous%20assistance.&confidence=0.2&support=20
 </pre>
-Input: 
-
-
-Output example:
+returns XML
 ```
   <annotation text="President Obama on Monday will call for a new minimum tax rate for individuals making more than $1 million a year to ensure that they pay at least the same percentage of their earnings as other taxpayers, according to administration officials. ">
   <surfaceForm name="individuals" offset="67">
