@@ -81,7 +81,7 @@ Note: if ``gzcat`` is not available, then replace it with ``gunzip -c``.
 2. Split the corpus in train, tune and test sets and move the training part into HDFS:
          
          $ cd /data/spotlight/nl
-         $ bzcat nlwiki-latest-pages-articles.xml.bz2 | python utilities/split_train_test.py 0.05 /data/spotlight/nl/processed/test.txt | hadoop fs -put  nlwiki-latest-pages-articles.xml
+         $ bzcat nlwiki-latest-pages-articles.xml.bz2 | python pig/pignlproc/utilities/split_train_test.py 0.05 /data/spotlight/nl/processed/test.txt | hadoop fs -put  nlwiki-latest-pages-articles.xml
 
   Move the stopwords into HDFS:
 
