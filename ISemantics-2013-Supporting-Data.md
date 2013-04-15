@@ -8,7 +8,7 @@ This page contains supporting material for our submission to ISemantics 2013.
 
 # Downloads and Resources
 
-- Models: [English](http://spotlight.sztaki.hu:2226/en.tar.gz) (2.2G), [German](http://spotlight.sztaki.hu:2226/de.tar.gz) (549M), [Dutch](http://spotlight.sztaki.hu:2226/nl.tar.gz) (182M)
+- Models: [download page](http://spotlight.sztaki.hu:2226/)
 - [Dutch phrase chunker](http://spotlight.sztaki.hu:2226/nl-chunker.bin)
 - [Source code](https://github.com/dbpedia-spotlight/dbpedia-spotlight)
 
