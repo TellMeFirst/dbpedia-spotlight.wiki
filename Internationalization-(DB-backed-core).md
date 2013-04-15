@@ -13,27 +13,30 @@ For more details on Hadoop-based indexing, see [Indexing with Pignlproc and Hado
 
 # The quick way
 
-You need the following programs: `hadoop`, `pig`, `mvn`, `git`, `curl`
+You need the following programs: `hadoop`, `pig`, `mvn`, `git`, `curl`. 
 
-1. Create a list of stopwords:
+1. Create working directory and download OpenNLP models for your language:
 
-         $ head -n5 stopwords.nl.list 
+         $ mkdir -p /data/spotlight/nl
+         $ ls /data/spotlight/nl/opennlp
+         nl-chunker.bin  nl-pos-maxent.bin  nl-sent.bin  nl-token.bin
+Note: the working directory is given as an absolute path. The NLP models can be download from <http://opennlp.sourceforge.net/models-1.5/>.
+
+2. Create a list of stopwords:
+
+         $ head -n5 /data/spotlight/nl/stopwords.nl.list 
          de
          en
          van
          ik
          te
-
-2. Create working directory and download OpenNLP models for your language:
-
-         $ mkdir -p /data/spotlight/nl
-         $ ls /data/spotlight/nl/opennlp
-         nl-chunker.bin  nl-pos-maxent.bin  nl-sent.bin  nl-token.bin
   
 3. Run the indexing and create the model `/data/spotlight/nl/final_model`:
 
+         $ cd /data/spotlight/nl
          $ wget https://raw.github.com/jodaiber/dbpedia-spotlight/master/bin/index_db.sh
-         $ ./index_db.sh /data/spotlight/nl nl stopwords.nl.list DutchStemmer /data/spotlight/nl/final_model
+         $ ./index_db.sh /data/spotlight/nl nl /data/spotlight/nl/stopwords.nl.list DutchAnalyzer /data/spotlight/nl/final_model
+Note: start up the hadoop workers before you try the above commands; paths in this command are absolute paths. ``nl`` is the language code for Dutch. You can change it to other language code. But remember to change ``DutchStemmer`` to the corresponding language specific Lucene Analyzer, e.g., ``EnglishAnalyzer``.
 
 # The detailed way
 
@@ -41,21 +44,22 @@ You need the following programs: `hadoop`, `pig`, `mvn`, `git`, `curl`
 
 1. Download DBpedia data ([see here](http://downloads.dbpedia.org/current/))
 
-         $ mkdir -p /data/spotlight/import/
-         $ cd /data/spotlight/import/
+         $ mkdir -p /data/spotlight/nl/processed/
+         $ cd /data/spotlight/nl/processed/
          $ curl http://nl.dbpedia.org/downloads/nlwiki/20121003/nlwiki-20121003-redirects.ttl.gz | gzcat > redirects.nt
          $ curl http://nl.dbpedia.org/downloads/nlwiki/20121003/nlwiki-20121003-disambiguations.ttl.gz | gzcat > disambiguations.nt
          $ curl http://nl.dbpedia.org/downloads/nlwiki/20121003/nlwiki-20121003-instance-types.ttl.gz | gzcat > instance_types.nt
-
+Note: if ``gzcat`` is not available, then replace it with ``gunzip -c``.
 
 
 2. Download the Wikipedia dump:
 
+         $cd /data/spotlight/nl
          $ wget http://dumps.wikimedia.org/nlwiki/latest/nlwiki-latest-pages-articles.xml.bz2
 
 3. Create a list of stopwords:
 
-         $ head -n5 /data/spotlight/import/stopwords.list 
+         $ head -n5 /data/spotlight/nl/stopwords.nl.list 
          de
          en
          van
@@ -66,6 +70,8 @@ You need the following programs: `hadoop`, `pig`, `mvn`, `git`, `curl`
 
 1. Check out and build our version of pignlproc:
 
+        $mkdir pig
+        $cd pig
         $ git clone git://github.com/dbpedia-spotlight/pignlproc.git
 
     Note: There are redirect definitions for most languages that have a local Wikipedia, if you are unsure if your language is among those, check the that the language is supported in the method `getRedirectPatterns` in [AnnotatingMarkupParser](https://github.com/dbpedia-spotlight/pignlproc/blob/master/src/main/java/pignlproc/markup/AnnotatingMarkupParser.java).
@@ -73,17 +79,19 @@ You need the following programs: `hadoop`, `pig`, `mvn`, `git`, `curl`
          $ mvn assembly:assembly -Dmaven.test.skip=true
 
 2. Split the corpus in train, tune and test sets and move the training part into HDFS:
-
-         $ bzcat nlwiki-latest-pages-articles.xml.bz2 | python utilities/split_train_test.py 0.05 /data/spotlight/processed/test.txt | hadoop fs -put - nlwiki-latest-pages-articles.xml
+         
+         $cd /data/spotlight/nl
+         $ bzcat nlwiki-latest-pages-articles.xml.bz2 | python utilities/split_train_test.py 0.05 /data/spotlight/nl/processed/test.txt | hadoop fs -put  nlwiki-latest-pages-articles.xml
 
   Move the stopwords into HDFS:
 
-         $ hadoop fs -put /data/spotlight/import/stopwords.list stopwords.nl.list
+         $ hadoop fs -put /data/spotlight/nl/stopwords.nl.list stopwords.nl.list
 
 3. Adapt [examples/indexing/token_counts.pig.params](https://github.com/dbpedia-spotlight/pignlproc/blob/master/examples/indexing/token_counts.pig.params) and [examples/indexing/names_and_entities.pig.params](https://github.com/dbpedia-spotlight/pignlproc/blob/master/examples/indexing/names_and_entities.pig.params) to your language. See the two linked files for the example of Dutch. 
 
 4. Run Apache Pig:
 
+         $cd /data/spotlight/nl/pig/pignlproc
          $ pig -m examples/indexing/token_counts.pig.params examples/indexing/token_counts.pig
          $ pig -no_multiquery -m examples/indexing/names_and_entities.pig.params examples/indexing/names_and_entities.pig
 
@@ -91,24 +99,24 @@ You need the following programs: `hadoop`, `pig`, `mvn`, `git`, `curl`
 
 5. [Move the results](http://hadoop.apache.org/docs/r0.20.2/hdfs_shell.html#copyToLocal) of both jobs, so that you have the following files:
 
-         $ ls /data/spotlight/processed/
+         $ ls /data/spotlight/nl/processed/
          pairCounts  sfAndTotalCounts  token_counts  uriCounts
 
 ## Create the Spotlight model
 
 1. Download OpenNLP models for your language:
 
-         $ ls /data/spotlight/models/opennlp
+         $ ls /data/spotlight/nl/models/opennlp
          nl-chunker.bin  nl-pos-maxent.bin  nl-sent.bin  nl-token.bin
 
-2. Create the Spotlight model `/data/spotlight/model_nl` with :
+2. Create the Spotlight model `/data/spotlight/nl/model_nl` with :
 
-         $ java -jar dbpedia-spotlight.jar org.dbpedia.spotlight.db.CreateSpotlightModel nl /data/spotlight/processed/ /data/spotlight/model_nl /data/spotlight/models/opennlp /data/spotlight/import/stopwords.list DutchStemmer
+         $ java -jar dbpedia-spotlight.jar org.dbpedia.spotlight.db.CreateSpotlightModel nl /data/spotlight/nl/processed/ /data/spotlight/nl/model_nl /data/spotlight/nl/models/opennlp /data/spotlight/nl/stopwords.nl.list DutchStemmer
 
    This will create the following Spotlight model folder:
 
-         $ tree /data/spotlight/model_nl/
-         /data/spotlight/model_nl/
+         $ tree /data/spotlight/nl/model_nl/
+         /data/spotlight/nl/model_nl/
          ├── model
          │   ├── candmap.mem
          │   ├── context.mem
@@ -128,4 +136,4 @@ You need the following programs: `hadoop`, `pig`, `mvn`, `git`, `curl`
 
 That's it, you can now run the server with your newly created model.
 
-    $ java -jar dbpedia-spotlight.jar org.dbpedia.spotlight.web.rest.Server /data/spotlight/model_nl http://localhost:2222/rest
+    $ java -jar dbpedia-spotlight.jar org.dbpedia.spotlight.web.rest.Server /data/spotlight/nl/model_nl http://localhost:2222/rest
