@@ -32,7 +32,7 @@ In the simplified model, the result of the indexing process is a single director
     │   ├── pos-maxent.bin
     │   ├── sent.bin
     │   └── token.bin
-    ├── opennlp_chunker_thresholds.txt
+    ├── spotter_thresholds.txt
     └── stopwords.list
 
 To run this model on port 2222 using the DBpedia Spotlight server:
