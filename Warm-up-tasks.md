@@ -25,3 +25,6 @@ Earn major props if you build test cases for ongoing issues, or others that you 
 * https://github.com/dbpedia-spotlight/dbpedia-spotlight/issues/136
 * https://github.com/dbpedia-spotlight/dbpedia-spotlight/issues/39
 
+Other small tasks that we'd be very glad to receive as contributions:
+- Code to read from [Google's 40M mentions corpus](http://googleresearch.blogspot.nl/2013/03/learning-from-big-data-40-million.html) and set up a Nutch job to crawl the corresponding pages. Run a test crawl of 100 pages (just need to cut one of the files to contain 100 URL entries along with mentions).
+- Code to read from [Google's 40M mentions corpus](http://googleresearch.blogspot.nl/2013/03/learning-from-big-data-40-million.html) and a directory of HTML pages and produce occurrence TSV files such as the ones output by DBpedia Spotlight.
