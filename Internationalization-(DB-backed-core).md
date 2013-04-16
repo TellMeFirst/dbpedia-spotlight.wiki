@@ -1,4 +1,7 @@
-This page will tell you how to create Spotlight model on your own server. For this part, you need Apache Hadoop and Apache Pig. If you don't have Hadoop and Pig installed, we recommend the following tutorials for setting up Hadoop. 
+This page will tell you how to create Spotlight model on your own server. 
+This is a detailed tutorial to explain each step, a fully automated script can be found [here](https://github.com/jodaiber/model-quickstarter).
+
+For this part, you need Apache Hadoop and Apache Pig. If you don't have Hadoop and Pig installed, we recommend the following tutorials for setting up Hadoop. 
 The indexing can also be run on a single machine, in this case it is enough to download Apache Pig and run it in local mode.
 
 - [single-node cluster](http://www.michael-noll.com/tutorials/running-hadoop-on-ubuntu-linux-single-node-cluster/)
@@ -10,7 +13,7 @@ and for Apache Pig:
 
 For more details on Hadoop-based indexing, see [Indexing with Pignlproc and Hadoop](Indexing-with-Pignlproc-and-Hadoop), which also contains all required versions.
 
-In the following sections, we take Dutch language as an example. If you want to run the indexing for other languages, just replace the `nl`(the language code for Dutch) with its corresponding language code.
+In the following sections, we take the Dutch language as an example. If you want to run the indexing for other languages, just replace the `nl` (the language code for Dutch) with its corresponding language code.
 
 # The quick way
 This section provides a quick way of creating the Spotlight model by executing the indexing script. Before that, you need to prepare some models as shown in the following two points. Meanwhile, the following programs must be available on your server: `hadoop`, `pig`, `mvn`, `git`, `curl`. 
@@ -39,7 +42,7 @@ Note: the working directory is given as an absolute path. The NLP models can be 
 Note: start up the hadoop workers before you try the above commands; paths in this command are absolute paths. You can change `nl` to other language code. But remember to change `DutchStemmer` to the corresponding language specific Lucene Analyzer, e.g., `EnglishAnalyzer`.
 
 # The detailed way
-This section describes the detailed steps for creating the Spotlight model. Put these steps together is just the [index_db.sh](https://raw.github.com/jodaiber/dbpedia-spotlight/master/bin/index_db.sh).
+This section describes the detailed steps for creating the Spotlight model. These steps are all performed by [index_db.sh](https://raw.github.com/jodaiber/dbpedia-spotlight/master/bin/index_db.sh).
 ## Download the data
 
 1. Download DBpedia data ([see here](http://downloads.dbpedia.org/current/))
