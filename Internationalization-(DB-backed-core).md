@@ -1,4 +1,4 @@
-This page will tell you how to create Spotlight model on your own server. 
+This page will tell you how to create a Spotlight model on your own server. 
 This is a detailed tutorial to explain each step, a fully automated script can be found [here](https://github.com/jodaiber/model-quickstarter).
 
 For this part, you need Apache Hadoop and Apache Pig. If you don't have Hadoop and Pig installed, we recommend the following tutorials for setting up Hadoop. 
