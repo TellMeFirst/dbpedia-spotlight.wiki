@@ -43,8 +43,9 @@ Note: the working directory is given as an absolute path. The NLP models can be 
 
          $ cd /data/spotlight/nl
          $ wget https://raw.github.com/jodaiber/dbpedia-spotlight/master/bin/index_db.sh
-         $ ./index_db.sh /data/spotlight/nl nl /data/spotlight/nl/stopwords.nl.list DutchAnalyzer /data/spotlight/nl/model_nl
-Note: start up the hadoop workers before you try the above commands; paths in this command are absolute paths. You can change `nl` to other language code. But remember to change `DutchStemmer` to the corresponding language specific Lucene Analyzer, e.g., `EnglishAnalyzer`.
+         $ ./index_db.sh -o  /data/spotlight/nl/opennlp /data/spotlight/nl nl_NL /data/spotlight/nl/stopwords.nl.list Dutch /data/spotlight/nl/model_nl
+
+Note: start up the hadoop workers before you try the above commands; paths in this command are absolute paths. You can change `nl` to other language code. But remember to change `Dutch` to the corresponding language specific Lucene Analyzer, e.g. `English` for `EnglishAnalyzer`.
 
 # The detailed way
 This section describes the detailed steps for creating the Spotlight model. These steps are all performed by [index_db.sh](https://raw.github.com/jodaiber/dbpedia-spotlight/master/bin/index_db.sh).
@@ -86,10 +87,8 @@ Note: if ``gzcat`` is not available, then replace it with ``gunzip -c``.
 2. Split the corpus in train, tune and test sets and move the training part into HDFS:
          
          $ cd /data/spotlight/nl
-         $ bzcat nlwiki-latest-pages-articles.xml.bz2 | python pig/pignlproc/utilities/split_train_test.py 0.05 /data/spotlight/nl/processed/test.txt | hadoop fs -put  nlwiki-latest-pages-articles.xml
+         $ bzcat nlwiki-latest-pages-articles.xml.bz2 | python pig/pignlproc/utilities/split_train_test.py 12000 /data/spotlight/nl/processed/test.txt | hadoop fs -put  nlwiki-latest-pages-articles.xml
   
-    Note: remove `and p_test < args.test_size` in line 35 of [split_train_test.py](https://github.com/dbpedia-spotlight/pignlproc/blob/master/utilities/split_train_test.py).
-
   Move the stopwords and tokenizer model into HDFS:
 
          $ hadoop fs -put /data/spotlight/nl/stopwords.nl.list stopwords.nl.list
@@ -103,14 +102,12 @@ Note: if ``gzcat`` is not available, then replace it with ``gunzip -c``.
 
          $ cd /data/spotlight/nl/pig/pignlproc
          $ pig -m examples/indexing/token_counts.pig.params examples/indexing/token_counts.pig
-         $ pig -no_multiquery -m examples/indexing/names_and_entities.pig.params examples/indexing/names_and_entities.pig
-
-   **Important:** `names_and_entities.pig` must be run with `-no_multiquery`, otherwise the script will fail!
+         $ pig -m examples/indexing/names_and_entities.pig.params examples/indexing/names_and_entities.pig
 
 5. [Move the results](http://hadoop.apache.org/docs/r0.20.2/hdfs_shell.html#copyToLocal) of both jobs, so that you have the following files:
 
          $ ls /data/spotlight/nl/processed/
-         pairCounts  sfAndTotalCounts  token_counts  uriCounts
+         pairCounts  sfAndTotalCounts  tokenCounts  uriCounts
 
 ## Create the Spotlight model
 
