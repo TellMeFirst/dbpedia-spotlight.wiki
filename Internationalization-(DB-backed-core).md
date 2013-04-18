@@ -15,7 +15,7 @@ For more details on Hadoop-based indexing, see [Indexing with Pignlproc and Hado
 
 In the following sections, we take the Dutch language as an example. If you want to run the indexing for other languages, just replace the `nl` (the language code for Dutch) with its corresponding language code.
 
-# The quick way
+# The quick way<a id="quickway"></a>
 This section provides a quick way of creating the Spotlight model by executing the indexing script. Before that, you need to prepare some models as shown in the following two points. Meanwhile, the following programs must be available on your server: `hadoop`, `pig`, `mvn`, `git`, `curl`. 
 
 1. Create working directory and download OpenNLP models for your language:
@@ -45,7 +45,9 @@ Note: start up the hadoop workers before you try the above commands; paths in th
 This section describes the detailed steps for creating the Spotlight model. These steps are all performed by [index_db.sh](https://raw.github.com/jodaiber/dbpedia-spotlight/master/bin/index_db.sh).
 ## Download the data
 
-1. Download DBpedia data ([see here](http://downloads.dbpedia.org/current/))
+1. Prepare a stopword list file under `/data/spotlight/nl` as the [quick way](#quickway).
+
+2. Download DBpedia data ([see here](http://downloads.dbpedia.org/current/))
 
          $ mkdir -p /data/spotlight/nl/processed/
          $ cd /data/spotlight/nl/processed/
@@ -55,19 +57,12 @@ This section describes the detailed steps for creating the Spotlight model. Thes
 Note: if ``gzcat`` is not available, then replace it with ``gunzip -c``.
 
 
-2. Download the Wikipedia dump:
+3. Download the Wikipedia dump:
 
          $ cd /data/spotlight/nl
          $ wget http://dumps.wikimedia.org/nlwiki/latest/nlwiki-latest-pages-articles.xml.bz2
 
-3. Create a list of stopwords:
 
-         $ head -n5 /data/spotlight/nl/stopwords.nl.list 
-         de
-         en
-         van
-         ik
-         te
   
 ## Process the data
 
@@ -79,7 +74,9 @@ Note: if ``gzcat`` is not available, then replace it with ``gunzip -c``.
 
     Note: There are redirect definitions for most languages that have a local Wikipedia, if you are unsure if your language is among those, check the that the language is supported in the method `getRedirectPatterns` in [AnnotatingMarkupParser](https://github.com/dbpedia-spotlight/pignlproc/blob/master/src/main/java/pignlproc/markup/AnnotatingMarkupParser.java).
 
-         $ mvn assembly:assembly -Dmaven.test.skip=true
+        $ mvn assembly:assembly -Dmaven.test.skip=true
+
+    Note: if fails due to the `core-0.6.jar` of `org.dbpedia.spotlight` is not available from the `info-bliki-repository`, then you need prepare that jar file by downloading the code of [Spotlgith](https://github.com/dbpedia-spotlight/dbpedia-spotlight) and `mvn install` it manually. 
 
 2. Split the corpus in train, tune and test sets and move the training part into HDFS:
          
