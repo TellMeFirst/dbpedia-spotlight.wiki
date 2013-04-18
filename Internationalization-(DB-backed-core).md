@@ -1,4 +1,3 @@
-
 ***
 
 **Important note:** This page explains how to create a Spotlight model on your own server. 
@@ -19,7 +18,7 @@ and for Apache Pig:
 
 For more details on Hadoop-based indexing, see [Indexing with Pignlproc and Hadoop](Indexing-with-Pignlproc-and-Hadoop), which also contains all required versions.
 
-In the following sections, we take the Dutch language as an example. If you want to run the indexing for other languages, just replace the `nl` (the language code for Dutch) with its corresponding language code.
+In the following sections, we take the Dutch language as an example. If you want to run the indexing for other languages, just replace the `nl` (the language code for Dutch) with its corresponding language code. We also assume the default working directory is `/user/hadoop` in HDFS. 
 
 # The quick way<a id="quickway"></a>
 This section provides a quick way of creating the Spotlight model by executing the indexing script. Before that, you need to prepare some models as shown in the following two points. Meanwhile, the following programs must be available on your server: `hadoop`, `pig`, `mvn`, `git`, `curl`. 
@@ -51,7 +50,7 @@ Note: start up the hadoop workers before you try the above commands; paths in th
 This section describes the detailed steps for creating the Spotlight model. These steps are all performed by [index_db.sh](https://raw.github.com/jodaiber/dbpedia-spotlight/master/bin/index_db.sh).
 ## Download the data
 
-1. Prepare a stopword list file under `/data/spotlight/nl` as the [quick way](#quickway).
+1. Prepare a stopword list file under `/data/spotlight/nl` and NLP models under `/data/spotlight/nl/opennlp` as the [quick way](#quickway).
 
 2. Download DBpedia data ([see here](http://downloads.dbpedia.org/current/))
 
@@ -82,22 +81,27 @@ Note: if ``gzcat`` is not available, then replace it with ``gunzip -c``.
 
         $ mvn assembly:assembly -Dmaven.test.skip=true
 
-    Note: if fails due to the `core-0.6.jar` of `org.dbpedia.spotlight` is not available from the `info-bliki-repository`, then you need prepare that jar file by downloading the code of [Spotlgith](https://github.com/dbpedia-spotlight/dbpedia-spotlight) and `mvn install` it manually. 
+    Note: if fails due to the `core-0.6.jar` of `org.dbpedia.spotlight` is not available from the `info-bliki-repository`, then you need to prepare that jar file by downloading the code of [Spotlgith](https://github.com/dbpedia-spotlight/dbpedia-spotlight) and `mvn install` it manually. 
 
 2. Split the corpus in train, tune and test sets and move the training part into HDFS:
          
          $ cd /data/spotlight/nl
          $ bzcat nlwiki-latest-pages-articles.xml.bz2 | python pig/pignlproc/utilities/split_train_test.py 0.05 /data/spotlight/nl/processed/test.txt | hadoop fs -put  nlwiki-latest-pages-articles.xml
+  
+    Note: remove `and p_test < args.test_size` in line 35 of [split_train_test.py](https://github.com/dbpedia-spotlight/pignlproc/blob/master/utilities/split_train_test.py).
 
-  Move the stopwords into HDFS:
+  Move the stopwords and tokenizer model into HDFS:
 
          $ hadoop fs -put /data/spotlight/nl/stopwords.nl.list stopwords.nl.list
+         $ hadoop fs -put /data/spotlight/nl/opennlp/nl-token.bin nl.tokenizer_model
 
 3. Adapt [examples/indexing/token_counts.pig.params](https://github.com/dbpedia-spotlight/pignlproc/blob/master/examples/indexing/token_counts.pig.params) and [examples/indexing/names_and_entities.pig.params](https://github.com/dbpedia-spotlight/pignlproc/blob/master/examples/indexing/names_and_entities.pig.params) to your language. See the two linked files for the example of Dutch. 
 
+Note: Due to line 87 of [RestrictedNGramGenerator.java](https://github.com/dbpedia-spotlight/pignlproc/blob/master/src/main/java/pignlproc/helpers/RestrictedNGramGenerator.java), the path for the tokenizer model is fixed to `./nl.tokenizer_model`. Thus, you have to make your working directory be the default working directory `./` in HDFS, i.e, `/user/hadoop` for our example. Otherwise the function would report error for missing the `nl.tokenizr_model` file.
+
 4. Run Apache Pig:
 
-         $cd /data/spotlight/nl/pig/pignlproc
+         $ cd /data/spotlight/nl/pig/pignlproc
          $ pig -m examples/indexing/token_counts.pig.params examples/indexing/token_counts.pig
          $ pig -no_multiquery -m examples/indexing/names_and_entities.pig.params examples/indexing/names_and_entities.pig
 
@@ -110,12 +114,7 @@ Note: if ``gzcat`` is not available, then replace it with ``gunzip -c``.
 
 ## Create the Spotlight model
 
-1. Download OpenNLP models for your language:
-
-         $ ls /data/spotlight/nl/models/opennlp
-         nl-chunker.bin  nl-pos-maxent.bin  nl-sent.bin  nl-token.bin
-
-2. Create the Spotlight model `/data/spotlight/nl/model_nl` with :
+1. Create the Spotlight model `/data/spotlight/nl/model_nl` with :
 
          $ java -jar dbpedia-spotlight.jar org.dbpedia.spotlight.db.CreateSpotlightModel nl /data/spotlight/nl/processed/ /data/spotlight/nl/model_nl /data/spotlight/nl/opennlp /data/spotlight/nl/stopwords.nl.list DutchStemmer
 
