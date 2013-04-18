@@ -97,7 +97,7 @@ Note: if ``gzcat`` is not available, then replace it with ``gunzip -c``.
 
 3. Adapt [examples/indexing/token_counts.pig.params](https://github.com/dbpedia-spotlight/pignlproc/blob/master/examples/indexing/token_counts.pig.params) and [examples/indexing/names_and_entities.pig.params](https://github.com/dbpedia-spotlight/pignlproc/blob/master/examples/indexing/names_and_entities.pig.params) to your language. See the two linked files for the example of Dutch. 
 
-Note: Due to line 87 of [RestrictedNGramGenerator.java](https://github.com/dbpedia-spotlight/pignlproc/blob/master/src/main/java/pignlproc/helpers/RestrictedNGramGenerator.java), the path for the tokenizer model is fixed to `./nl.tokenizer_model`. Thus, you have to make your working directory be the default working directory `./` in HDFS, i.e, `/user/hadoop` for our example. Otherwise the function would report error for missing the `nl.tokenizr_model` file.
+    Note: Due to line 87 of [RestrictedNGramGenerator.java](https://github.com/dbpedia-spotlight/pignlproc/blob/master/src/main/java/pignlproc/helpers/RestrictedNGramGenerator.java), the path for the tokenizer model is fixed to `./nl.tokenizer_model`. Thus, you have to make your working directory be the default working directory `./` in HDFS, i.e, `/user/hadoop` for our example. Otherwise the function would report error for missing the `nl.tokenizr_model` file.
 
 4. Run Apache Pig:
 
