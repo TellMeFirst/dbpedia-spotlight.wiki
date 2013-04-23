@@ -7,7 +7,7 @@ This is a detailed tutorial to explain each step, however a fully automated scri
 
 
 For this part, you need Apache Hadoop and Apache Pig. If you don't have Hadoop and Pig installed, we recommend the following tutorials for setting up Hadoop. 
-The indexing can also be run on a single machine, in this case it is enough to download Apache Pig and run it in local mode.
+The indexing can also be run on a single machine, in this case it is enough to download Apache Pig and run it in local mode (add "-x local" after every pig command to run locally without hadoop).
 
 - [single-node cluster](http://www.michael-noll.com/tutorials/running-hadoop-on-ubuntu-linux-single-node-cluster/)
 - [multi-node cluster](http://www.michael-noll.com/tutorials/running-hadoop-on-ubuntu-linux-multi-node-cluster/)
@@ -103,6 +103,10 @@ Note: if ``gzcat`` is not available, then replace it with ``gunzip -c``.
          $ cd /data/spotlight/nl/pig/pignlproc
          $ pig -m examples/indexing/token_counts.pig.params examples/indexing/token_counts.pig
          $ pig -m examples/indexing/names_and_entities.pig.params examples/indexing/names_and_entities.pig
+
+Note: If you got "java.lang.OutOfMemoryError" error,try to set heap space larger by the following:
+1) added this line to the script: SET mapred.child.java.opts '-Xmx2048m'
+2) _commented out_ this line: --set io.sort.mb 1024
 
 5. [Move the results](http://hadoop.apache.org/docs/r0.20.2/hdfs_shell.html#copyToLocal) of both jobs, so that you have the following files:
 
