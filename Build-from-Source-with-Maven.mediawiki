@@ -122,6 +122,8 @@ Solution:
   cd /home/user/workspace/dbpedia-spotlight-0.5/
   mvn install
 
+In case you are using Maven3 and still could not solve the problem, refer to http://sourceforge.net/mailarchive/forum.php?thread_name=CA%2B3KvkOfTzMsdwUutx625WZK6VOJApADyKatmwQo2Gv49AbmqQ%40mail.gmail.com&forum_name=dbp-spotlight-users
+
 ===== Problems with installation of rest/ jersey dependencies =====
 
 problems with jersey dependencies:
