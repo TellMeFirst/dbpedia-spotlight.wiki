@@ -8,8 +8,8 @@ This page contains supporting material for our submission to ISemantics 2013.
 
 # Downloads and Resources
 
-- Models: [download page](http://spotlight.sztaki.hu:2226/)
-- [Dutch phrase chunker](http://spotlight.sztaki.hu:2226/nl-chunker.bin)
+- Models: [download page](http://193.225.89.3:2226/)
+- [Dutch phrase chunker](http://193.225.89.3:2226/nl-chunker.bin)
 - [Source code](https://github.com/dbpedia-spotlight/dbpedia-spotlight)
 
 # Internationalization Guide
