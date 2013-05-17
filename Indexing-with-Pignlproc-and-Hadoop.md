@@ -16,7 +16,7 @@ A stopword list with one word per line, such as [the one used by DBpedia-Spotlig
 ## Steps
 1. Clone this fork of pignlproc
 ```
-git clone git@github.com:chrishokamp/pignlproc /your/local/dir
+git clone git@github.com:dbpedia-spotlight/pignlproc /your/local/dir
 ```
 2. From the top dir of pignlproc, build the project by running:
 ```
@@ -35,7 +35,7 @@ export JAVA_HOME=/usr/lib/jvm/jdk1.7.0
 Add Apache Pig to your PATH:   
 i.e.
 ```
-export PATH=/home/chris/programs/pig-0.10.0/bin:$PATH
+export PATH=/home/<user>/programs/pig-0.10.0/bin:$PATH
 ```
 
 4. You're now ready to test in local mode. Modify the parameters in indexer-local.pig.params to control the indexing scripts. Note that not all params are used in all scripts - you can look at the top of each script to find the params that it uses. 
@@ -60,11 +60,7 @@ export PATH=/home/chris/programs/pig-0.10.0/bin:$PATH
 | $PIGNLPROC_JAR    | The local path to the JAR containing the Pignlproc UDFs                  |
 | **Hadoop Configuration**||                                                                   |
 | $DEFAULT_PARALLEL | The default number of reducers to use (may be overridden by your cluster config}|
-
-* The redirect patterns must be manually added to pignlproc.markup.AnnotatingMarkupParser getRedirectPatterns()
-      - currently only English, French, and German are supported           
          
-
    To test in local mode, modify indexer-local.pig.params for your local setup, then run **examples/indexing/indexer_small_cluster.pig**
    From top dir of pignlproc:    
    ```   
