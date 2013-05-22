@@ -1,3 +1,10 @@
+NLP tools 
+
+| Library        | Description           | Spotlight version  |  Current version | License |
+| -------------- |:---------------------:| ------------------:| ----------------:| -------:|
+
+
+
 
 
 Testing tools 
