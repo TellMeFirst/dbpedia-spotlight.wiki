@@ -2,14 +2,16 @@
 
 | Library        | Description           | Spotlight version  |  Current version | License |
 | -------------- |:---------------------:| ------------------:| ----------------:| -------:|
+| [LingPipe](http://alias-i.com/lingpipe/index.html)|A tool kit for processing text using computational linguistics|4.1|4.1|[Alias-i License](http://alias-i.com/lingpipe/web/licensing.html)
 
 ### Search Engine / Backend tools 
 
 | Library        | Description           | Spotlight version  |  Current version | License |
 | -------------- |:---------------------:| ------------------:| ----------------:| -------:|
 |[Lucene (Core, Analyzer, Queries, Misc, Phonetic)](http://lucene.apache.org)|information retrieval software library| 3.6| 4.0| [ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
-
-
+|[Cloud9](http://lintool.github.io/Cloud9/)|A collection of Hadoop tools that tries to make working with big data a bit easier|SNAPSHOT|1.4.14|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
+|[Kea-goss-weka](http://www.nzdl.org/Kea/)|An implementation of keyphrases extraction algorithm|5.0|5.0|[GPL](http://www.gnu.org/copyleft/gpl.html)
+|[Weka](http://www.cs.waikato.ac.nz/ml/weka/)|A collection of machine learning algorithms for data mining tasks that contains tools for data pre-processing, classification, regression, clustering, association rules, and visualization|3.7.3|3.7.8|[GPL](http://www.gnu.org/copyleft/gpl.html)
 
 ### Parsing tools 
 
