@@ -1,17 +1,43 @@
-NLP tools 
+### NLP tools 
 
 | Library        | Description           | Spotlight version  |  Current version | License |
 | -------------- |:---------------------:| ------------------:| ----------------:| -------:|
 
-
-
-
-
-Testing tools 
+### Search Engine / Backend tools 
 
 | Library        | Description           | Spotlight version  |  Current version | License |
 | -------------- |:---------------------:| ------------------:| ----------------:| -------:|
-|JUnit           | Unit testing framework for Java                      | 4.8.2              | 4.11             | [CPL-1.0](https://github.com/junit-team/junit/blob/master/LICENSE.txt)|
-|ScalaTest       | Unit testing framework for Scala |2.0.M4|2.0.M5b|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
+|[Lucene (Core, Analyzer, Queries, Misc, Phonetic)](http://lucene.apache.org)|information retrieval software library| 3.6| 4.0| [ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
 
+
+
+### Parsing tools 
+
+| Library        | Description           | Spotlight version  |  Current version | License |
+| -------------- |:---------------------:| ------------------:| ----------------:| -------:|
+| [Xerces](http://xerces.apache.org/xerces-j/)|Parser for XML|2.9.1|?|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
+| [Liftweb JSON](http://liftweb.net)|JSON Library|2.5-M1|2.5-M1|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
+|[Neko HTML](http://nekohtml.sourceforge.net/)|Simple html scanner to parse HTML documents and access the information using standard XML interfaces|0.9.5|1.9.18|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
+
+
+### Logging tools
+
+| Library        | Description           | Spotlight version  |  Current version | License |
+| -------------- |:---------------------:| ------------------:| ----------------:| -------:|
+| [Log4j](http://logging.apache.org/log4j)|Logging utility|1.2.16|2.x|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
+
+### Testing tools 
+
+| Library        | Description           | Spotlight version  |  Current version | License |
+| -------------- |:---------------------:| ------------------:| ----------------:| -------:|
+|[JUnit](http://junit.org/)           | Unit testing framework for Java                      | 4.8.2              | 4.11             | [CPL-1.0](https://github.com/junit-team/junit/blob/master/LICENSE.txt)|
+|[ScalaTest](http://www.scalatest.org/)       | Unit testing framework for Scala |2.0.M4|2.0.M5b|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
+
+### Miscellaneous tools
+
+| Library        | Description           | Spotlight version  |  Current version | License |
+| -------------- |:---------------------:| ------------------:| ----------------:| -------:|
+|[Apache Commons](http://commons.apache.org/)|Reusable Java components|2.5|3.1|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
+|[Guava](http://code.google.com/p/guava-libraries/)|Collections, caching, primitives support, concurrency libraries, common annotations, string processing, I/O|r07|r14|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
+|[Http Client](http://hc.apache.org/httpclient-3.x/)|Rich package that implementing the client side of the most recent HTTP standards and recommendations|4.2|4.2.5 - Replaced by [Apache HttpComponents ](http://hc.apache.org/)|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
 
