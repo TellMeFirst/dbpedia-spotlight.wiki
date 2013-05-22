@@ -18,6 +18,7 @@
 | [Xerces](http://xerces.apache.org/xerces-j/)|Parser for XML|2.9.1|?|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
 | [Liftweb JSON](http://liftweb.net)|JSON Library|2.5-M1|2.5-M1|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
 |[Neko HTML](http://nekohtml.sourceforge.net/)|Simple html scanner to parse HTML documents and access the information using standard XML interfaces|0.9.5|1.9.18|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
+|[NxParser](http://code.google.com/p/nxparser/)|NxParser is a Java open source, streaming, non-validating parser for the Nx format, where x = Triples, Quads, or any other number|1.1|1.2.3|[BSD-3-Clause](http://opensource.org/licenses/BSD-3-Clause)
 
 
 ### Logging tools
