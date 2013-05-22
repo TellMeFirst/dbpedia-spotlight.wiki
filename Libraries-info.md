@@ -3,6 +3,8 @@
 | Library        | Description           | Spotlight version  |  Current version | License |
 | -------------- |:---------------------:| ------------------:| ----------------:| -------:|
 | [LingPipe](http://alias-i.com/lingpipe/index.html)|A tool kit for processing text using computational linguistics|4.1|4.1|[Alias-i License](http://alias-i.com/lingpipe/web/licensing.html)
+|[Maxent OpenNLP](http://maxent.sourceforge.net/about.html)|Maximum entropy modeling is a framework for integrating information from many heterogeneous information sources for classification|3.0|3.0|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html) / [LGPL v.2](http://www.gnu.org/licenses/lgpl-2.1.html)
+|[Apache OpenNLP](http://opennlp.apache.org/)|Apache OpenNLP library is a machine learning based toolkit for the processing of natural language text|1.5.2|1.5.3|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
 
 ### Search Engine / Backend tools 
 
@@ -12,6 +14,10 @@
 |[Cloud9](http://lintool.github.io/Cloud9/)|A collection of Hadoop tools that tries to make working with big data a bit easier|SNAPSHOT|1.4.14|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
 |[Kea-goss-weka](http://www.nzdl.org/Kea/)|An implementation of keyphrases extraction algorithm|5.0|5.0|[GPL](http://www.gnu.org/copyleft/gpl.html)
 |[Weka](http://www.cs.waikato.ac.nz/ml/weka/)|A collection of machine learning algorithms for data mining tasks that contains tools for data pre-processing, classification, regression, clustering, association rules, and visualization|3.7.3|3.7.8|[GPL](http://www.gnu.org/copyleft/gpl.html)
+|[HSQLDB](http://hsqldb.org/)|HSQLDB (HyperSQL DataBase) is a SQL relational database engine written in Java that offers a small, fast multithreaded and transactional database engine with in-memory and disk-based tables and supports embedded and server modes|1.8.0.1|2.2.9|[HSQLDB License](http://hsqldb.org/web/hsqlLicense.html)
+|[Fastutil](http://fastutil.di.unimi.it/)|Providing type-specific maps, sets, lists and queues with a small memory footprint and fast access and insertion|6.3|6.5.4|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
+|[JDBM](https://github.com/jankotek/JDBM3)|JDBM provides TreeMap, HashMap and other collections backed up by disk storage|3.0-SNAPSHOT|[MapDB](https://github.com/jankotek/mapdb)|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html) 
+
 
 ### Parsing tools 
 
@@ -21,6 +27,9 @@
 | [Liftweb JSON](http://liftweb.net)|JSON Library|2.5-M1|2.5-M1|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
 |[Neko HTML](http://nekohtml.sourceforge.net/)|Simple html scanner to parse HTML documents and access the information using standard XML interfaces|0.9.5|1.9.18|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
 |[NxParser](http://code.google.com/p/nxparser/)|NxParser is a Java open source, streaming, non-validating parser for the Nx format, where x = Triples, Quads, or any other number|1.1|1.2.3|[BSD-3-Clause](http://opensource.org/licenses/BSD-3-Clause)
+|[OpenCSV](http://opencsv.sourceforge.net)|Opencsv is a very simple csv (comma-separated values) parser library for Java|2.0|2.3|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
+
+
 
 
 ### Logging tools
@@ -43,4 +52,6 @@
 |[Apache Commons](http://commons.apache.org/)|Reusable Java components|2.5|3.1|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
 |[Guava](http://code.google.com/p/guava-libraries/)|Collections, caching, primitives support, concurrency libraries, common annotations, string processing, I/O|r07|r14|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
 |[Http Client](http://hc.apache.org/httpclient-3.x/)|Rich package that implementing the client side of the most recent HTTP standards and recommendations|4.2|4.2.5 - Replaced by [Apache HttpComponents ](http://hc.apache.org/)|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
+|[JSON (binder for Java)](http://json.org/java/)|JSON data interchange format support in Java|20090211|?|[JSON License](https://github.com/douglascrockford/JSON-java/blob/master/README)
+|[Kryo](http://code.google.com/p/kryo/)|Fast and efficient object graph serialization framework for Java|2.20|2.21|[BSD-3-Clause](http://opensource.org/licenses/BSD-3-Clause)
 
