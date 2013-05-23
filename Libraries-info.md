@@ -5,6 +5,16 @@
 | [LingPipe](http://alias-i.com/lingpipe/index.html)|A tool kit for processing text using computational linguistics|4.1|4.1|[Alias-i License](http://alias-i.com/lingpipe/web/licensing.html)
 |[Maxent OpenNLP](http://maxent.sourceforge.net/about.html)|Maximum entropy modeling is a framework for integrating information from many heterogeneous information sources for classification|3.0|3.0|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html) / [LGPL v.2](http://www.gnu.org/licenses/lgpl-2.1.html)
 |[Apache OpenNLP](http://opennlp.apache.org/)|Apache OpenNLP library is a machine learning based toolkit for the processing of natural language text|1.5.2|1.5.3|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
+|[Scala AhoCorasick](https://github.com/corruptmemory/scala-aho-corasick)|This is an imperative implementation of the Aho-Corasick string-matching algorithm written entirely in Scala|0.1|0.1|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
+|[ScalaNLP](http://www.scalanlp.org/)|ScalaNLP is a suite of Natural Language Processing,Machine Learning and numerical computing libraries|0.1|0.3-SNAPSHOT|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
+
+### Machine learning tools
+
+| Library        | Description           | Spotlight version  |  Current version | License |
+| -------------- |:---------------------:| ------------------:| ----------------:| -------:|
+|[Weka](http://www.cs.waikato.ac.nz/ml/weka/)|A collection of machine learning algorithms for data mining tasks that contains tools for data pre-processing, classification, regression, clustering, association rules, and visualization|3.7.3|3.7.8|[GPL](http://www.gnu.org/copyleft/gpl.html)
+
+
 
 ### Search Engine / Backend tools 
 
@@ -13,10 +23,11 @@
 |[Lucene (Core, Analyzer, Queries, Misc, Phonetic)](http://lucene.apache.org)|information retrieval software library| 3.6| 4.0| [ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
 |[Cloud9](http://lintool.github.io/Cloud9/)|A collection of Hadoop tools that tries to make working with big data a bit easier|SNAPSHOT|1.4.14|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
 |[Kea-goss-weka](http://www.nzdl.org/Kea/)|An implementation of keyphrases extraction algorithm|5.0|5.0|[GPL](http://www.gnu.org/copyleft/gpl.html)
-|[Weka](http://www.cs.waikato.ac.nz/ml/weka/)|A collection of machine learning algorithms for data mining tasks that contains tools for data pre-processing, classification, regression, clustering, association rules, and visualization|3.7.3|3.7.8|[GPL](http://www.gnu.org/copyleft/gpl.html)
 |[HSQLDB](http://hsqldb.org/)|HSQLDB (HyperSQL DataBase) is a SQL relational database engine written in Java that offers a small, fast multithreaded and transactional database engine with in-memory and disk-based tables and supports embedded and server modes|1.8.0.1|2.2.9|[HSQLDB License](http://hsqldb.org/web/hsqlLicense.html)
 |[Fastutil](http://fastutil.di.unimi.it/)|Providing type-specific maps, sets, lists and queues with a small memory footprint and fast access and insertion|6.3|6.5.4|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
-|[JDBM](https://github.com/jankotek/JDBM3)|JDBM provides TreeMap, HashMap and other collections backed up by disk storage|3.0-SNAPSHOT|[MapDB](https://github.com/jankotek/mapdb)|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html) 
+|[JDBM](https://github.com/jankotek/JDBM3)|JDBM provides TreeMap, HashMap and other collections backed up by disk storage|3.0-SNAPSHOT|[MapDB](https://github.com/jankotek/mapdb)|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
+|[Trove](http://trove.starlight-systems.com/)|The Trove library provides high speed regular and primitive collections for Java| 1.1-beta-5|3.0.3| [LGPL v.2](http://www.gnu.org/licenses/lgpl-2.1.html)
+|[Mahout collection](https://cwiki.apache.org/MAHOUT/collections.html)|The Mahout Collections library is a set of container classes that address some limitations/performance problems of the standard collections in Java.|1.0|1.0|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
 
 
 ### Parsing tools 
@@ -54,4 +65,9 @@
 |[Http Client](http://hc.apache.org/httpclient-3.x/)|Rich package that implementing the client side of the most recent HTTP standards and recommendations|4.2|4.2.5 - Replaced by [Apache HttpComponents ](http://hc.apache.org/)|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
 |[JSON (binder for Java)](http://json.org/java/)|JSON data interchange format support in Java|20090211|?|[JSON License](https://github.com/douglascrockford/JSON-java/blob/master/README)
 |[Kryo](http://code.google.com/p/kryo/)|Fast and efficient object graph serialization framework for Java|2.20|2.21|[BSD-3-Clause](http://opensource.org/licenses/BSD-3-Clause)
+|[ScalaJ](https://github.com/scalaj/scalaj-collection)|A library for converting between Java and Scala collections|1.2|1.2|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
+|[Apache Commons Math](http://commons.apache.org/proper/commons-math/)| Commons Math is a library of lightweight, self-contained mathematics and statistics components addressing the most common problems not available in the Java programming language or Commons Lang|2.2|3.2|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
+|[Scalaz](https://github.com/scalaz/scalaz)|It provides purely functional data structures to complement those from the Scala standard library. It defines a set of foundational type classes (e.g. Functor, Monad) and corresponding instances for a large number of data structure|6.0.4|7.0.0|[Scalaz license](https://github.com/scalaz/scalaz/blob/scalaz-seven/etc/LICENCE)
+|[Akka actor](http://akka.io/)|Process messages asynchronously using an event-driven receive loop|2.0.5|2.1.4|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
+
 
