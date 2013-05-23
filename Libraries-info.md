@@ -16,6 +16,13 @@
 
 
 
+### WEB
+
+| Library        | Description           | Spotlight version  |  Current version | License |Runtime Dependencies
+| -------------- |:---------------------:| ------------------:| ----------------:| -------:|-------:|
+|[Jersey(CLient/Grizzly/Bundle/Server)](https://jersey.java.net/)|Jersey is the open source, production quality, JAX-RS (JSR 311) Reference Implementation for building RESTful Web services|1.10|2.0-m12|[CDDL/GPL v.1.1](https://glassfish.java.net/public/CDDL+GPL_1_1.html)
+|[Grizzly](https://grizzly.java.net/)|Grizzlys goal is to help developers to build scalable and robust servers using NIO as well as offering extended framework components: Web Framework (HTTP/S), WebSocket, Comet, and more|1.9.48|2.3.2|[CDDL v.1.1](https://grizzly.java.net/license.html)
+
 ### Search Engine / Backend tools 
 
 | Library        | Description           | Spotlight version  |  Current version | License |Runtime Dependencies
@@ -34,7 +41,7 @@
 
 | Library        | Description           | Spotlight version  |  Current version | License | Runtime Dependencies
 | -------------- |:---------------------:| ------------------:| ----------------:| -------:| -----------:|
-| [Xerces](http://xerces.apache.org/xerces-j/)|Parser for XML|2.9.1|?|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
+| [Xerces](http://xerces.apache.org/xerces-j/)|Parser for XML|2.6.2(Parser API)/2.9.1(XercesImpl)|?|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
 | [Liftweb JSON](http://liftweb.net)|JSON Library|2.5-M1|2.5-M1|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
 |[Neko HTML](http://nekohtml.sourceforge.net/)|Simple html scanner to parse HTML documents and access the information using standard XML interfaces|0.9.5|1.9.18|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
 |[NxParser](http://code.google.com/p/nxparser/)|NxParser is a Java open source, streaming, non-validating parser for the Nx format, where x = Triples, Quads, or any other number|1.1|1.2.3|[BSD-3-Clause](http://opensource.org/licenses/BSD-3-Clause)
@@ -43,8 +50,13 @@
 |[Jericho HTML Parser](http://jericho.htmlparser.net/docs/index.html)|Jericho HTML Parser is a java library allowing analysis and manipulation of parts of an HTML document, including server-side tags, while reproducing verbatim any unrecognised or invalid HTML|3.1|3.2|[EPL v1.0 ](http://www.eclipse.org/legal/epl-v10.html)/[LGPL v.2](http://www.gnu.org/licenses/lgpl-2.1.html)
 |[OpenRDF (RIO)](http://www.openrdf.org)|RDF parsers and -writers for various RDF file formats|1.0.10|1.0.10|[LGPL v.2](http://www.gnu.org/licenses/lgpl-2.1.html)
 |[Jackson JSON Processor](http://jackson.codehaus.org/)|JSON processor (JSON parser + JSON generator) written in Java|1.9.8|2.2|[LGPL v.2](http://www.gnu.org/licenses/lgpl-2.1.html)
-
-
+|[XML-APIS](http://xml.apache.org/)|Xml-commons provides an Apache-hosted set of DOM, SAX, and JAXP interfaces for use in other xml-based projects|1.0.b2|2.02(has been retired)|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
+|[XOM](http://xom.nu/)| is a new XML object model. It is an open source (LGPL), tree-based API for processing XML with Java that strives for correctness, simplicity, and performance, in that order|1.2.5|1.2.9|[LGPL v.2](http://www.gnu.org/licenses/lgpl-2.1.html)
+|[Apache Any23](http://any23.apache.org/)|Anything To Triples (any23) is a library, a web service and a command line tool that extracts structured data in RDF format from a variety of Web documents|0.7.0-incubating| 0.7.1-SNAPSHOT|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
+|[XStream](http://xstream.codehaus.org/)|XStream is a simple library to serialize objects to XML and back again|1.3.1|1.4.4|[XStream License](http://xstream.codehaus.org/license.html)
+|[Jettison](http://jettison.codehaus.org/)|Jettison is a collection of Java APIs (like STaX and DOM) which read and write JSON|1.3|1.3.3|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
+|[Stax](http://stax.codehaus.org/)| StAX is a standard XML processing API that allows you to stream XML data from and to your application|1.0.1|1.2.0|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
+|[Boilerpipe](http://code.google.com/p/boilerpipe/)|boilerpipe library provides algorithms to detect and remove the surplus "clutter" (boilerplate, templates) around the main textual content of a web page|1.1.0|1.2.0|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
 
 
 
@@ -65,7 +77,7 @@
 
 | Library        | Description           | Spotlight version  |  Current version | License |Runtime Dependencies
 | -------------- |:---------------------:| ------------------:| ----------------:| -------:|-------:|
-|[Apache Commons](http://commons.apache.org/)|Reusable Java components|2.5|3.1|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
+|[Apache Commons Lang](http://commons.apache.org/proper/commons-lang/)|Reusable Java components/The standard Java libraries fail to provide enough methods for manipulation of its core classes. Apache Commons Lang provides these extra methods|2.5|3.1|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
 |[Guava](http://code.google.com/p/guava-libraries/)|Collections, caching, primitives support, concurrency libraries, common annotations, string processing, I/O|r07|r14|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
 |[Http Client](http://hc.apache.org/httpclient-3.x/)|Rich package that implementing the client side of the most recent HTTP standards and recommendations|4.2|4.2.5 - Replaced by [Apache HttpComponents ](http://hc.apache.org/)|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
 |[JSON (binder for Java)](http://json.org/java/)|JSON data interchange format support in Java|20090211|?|[JSON License](https://github.com/douglascrockford/JSON-java/blob/master/README)
@@ -77,5 +89,6 @@
 |[Paranamer](http://paranamer.codehaus.org/)|It is a library that allows the parameter names of non-private methods and constructors to be accessed at runtime (Reflection)|2.3|2.3|[BSD-3-Clause](http://opensource.org/licenses/BSD-3-Clause)|
 |[Apache Commons IO](http://commons.apache.org/proper/commons-io/)|Commons IO is a library of utilities to assist with developing IO functionality|2.4|2.4|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)|
 |[Apache Commons Compress](http://commons.apache.org/proper/commons-io/)|Apache Commons Compress library defines an API for working with ar, cpio, Unix dump, tar, zip, gzip, XZ, Pack200 and bzip2 files|1.4.1|1.5|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
+|[Apache Commons Codec](http://commons.apache.org/proper/commons-codec/)|Apache Commons Codec (TM) software provides implementations of common encoders and decoders such as Base64, Hex, Phonetic and URLs|1.6|1.8|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
 
 
