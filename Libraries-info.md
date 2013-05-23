@@ -40,6 +40,7 @@
 |[NxParser](http://code.google.com/p/nxparser/)|NxParser is a Java open source, streaming, non-validating parser for the Nx format, where x = Triples, Quads, or any other number|1.1|1.2.3|[BSD-3-Clause](http://opensource.org/licenses/BSD-3-Clause)
 |[OpenCSV](http://opencsv.sourceforge.net)|Opencsv is a very simple csv (comma-separated values) parser library for Java|2.0|2.3|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
 |[JSON Lib](http://json-lib.sourceforge.net/)|JSON-lib is a java library for transforming beans, maps, collections, java arrays and XML to JSON and back again to beans and DynaBeans|jdk15 (?)|jdk15 (?)| ?|  jakarta commons-lang 2.5 , jakarta commons-beanutils 1.8.0 , jakarta commons-collections 3.2.1 , jakarta commons-logging 1.1.1 , ezmorph 1.0.6
+|[Jericho HTML Parser](http://jericho.htmlparser.net/docs/index.html)|Jericho HTML Parser is a java library allowing analysis and manipulation of parts of an HTML document, including server-side tags, while reproducing verbatim any unrecognised or invalid HTML|3.1|3.2|[EPL v1.0 ](http://www.eclipse.org/legal/epl-v10.html)/[LGPL v.2](http://www.gnu.org/licenses/lgpl-2.1.html)
 
 
 
