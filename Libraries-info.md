@@ -41,6 +41,8 @@
 |[OpenCSV](http://opencsv.sourceforge.net)|Opencsv is a very simple csv (comma-separated values) parser library for Java|2.0|2.3|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
 |[JSON Lib](http://json-lib.sourceforge.net/)|JSON-lib is a java library for transforming beans, maps, collections, java arrays and XML to JSON and back again to beans and DynaBeans|jdk15 (?)|jdk15 (?)| ?|  jakarta commons-lang 2.5 , jakarta commons-beanutils 1.8.0 , jakarta commons-collections 3.2.1 , jakarta commons-logging 1.1.1 , ezmorph 1.0.6
 |[Jericho HTML Parser](http://jericho.htmlparser.net/docs/index.html)|Jericho HTML Parser is a java library allowing analysis and manipulation of parts of an HTML document, including server-side tags, while reproducing verbatim any unrecognised or invalid HTML|3.1|3.2|[EPL v1.0 ](http://www.eclipse.org/legal/epl-v10.html)/[LGPL v.2](http://www.gnu.org/licenses/lgpl-2.1.html)
+|[OpenRDF (RIO)](http://www.openrdf.org)|RDF parsers and -writers for various RDF file formats|1.0.10|1.0.10|[LGPL v.2](http://www.gnu.org/licenses/lgpl-2.1.html)
+|[Jackson JSON Processor](http://jackson.codehaus.org/)|JSON processor (JSON parser + JSON generator) written in Java|1.9.8|2.2|[LGPL v.2](http://www.gnu.org/licenses/lgpl-2.1.html)
 
 
 
@@ -73,5 +75,7 @@
 |[Scalaz](https://github.com/scalaz/scalaz)|It provides purely functional data structures to complement those from the Scala standard library. It defines a set of foundational type classes (e.g. Functor, Monad) and corresponding instances for a large number of data structure|6.0.4|7.0.0|[Scalaz license](https://github.com/scalaz/scalaz/blob/scalaz-seven/etc/LICENCE)
 |[Akka actor](http://akka.io/)|Process messages asynchronously using an event-driven receive loop|2.0.5|2.1.4|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
 |[Paranamer](http://paranamer.codehaus.org/)|It is a library that allows the parameter names of non-private methods and constructors to be accessed at runtime (Reflection)|2.3|2.3|[BSD-3-Clause](http://opensource.org/licenses/BSD-3-Clause)|
+|[Apache Commons IO](http://commons.apache.org/proper/commons-io/)|Commons IO is a library of utilities to assist with developing IO functionality|2.4|2.4|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)|
+|[Apache Commons Compress](http://commons.apache.org/proper/commons-io/)|Apache Commons Compress library defines an API for working with ar, cpio, Unix dump, tar, zip, gzip, XZ, Pack200 and bzip2 files|1.4.1|1.5|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
 
 
