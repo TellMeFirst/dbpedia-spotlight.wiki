@@ -142,4 +142,4 @@ Note: If you got "java.lang.OutOfMemoryError" error,try to set heap space larger
 
 That's it, you can now run the server with your newly created model.
 
-    $ java -jar dbpedia-spotlight.jar org.dbpedia.spotlight.web.rest.Server /data/spotlight/nl/model_nl http://localhost:2222/rest
+    $ java -jar dbpedia-spotlight.jar /data/spotlight/nl/model_nl http://localhost:2222/rest
