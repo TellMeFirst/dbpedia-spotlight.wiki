@@ -28,6 +28,7 @@ Please keep in mind:
 [_"Rebase is awesome, I use rebase exclusively for everything local. Never for anything that I've already pushed."_](http://jeffkreeftmeijer.com/2010/the-magical-and-not-harmful-rebase/#comment-87479247)  
 [_"Never ever rebase a branch that you pushed, or that you pulled from another person_"](http://blog.experimentalworks.net/2009/03/merge-vs-rebase-a-deep-dive-into-the-mysteries-of-revision-control/)
 - In general, we prefer Scala over Java.
+- For Scala, we try to follow the [Scala style guide](http://docs.scala-lang.org/style/) within reason.
 
 More tips:
 - Guides to setup your development environment for [Intellij](Setting up IntelliJ IDEA) or [Eclipse](Setting up eclipse).
