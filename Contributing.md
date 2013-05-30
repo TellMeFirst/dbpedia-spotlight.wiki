@@ -6,7 +6,7 @@ Please make sure you have read the Developer's Certificate of Origin, further do
 
 1. Fork the [main dbpedia-spotlight repository](https://github.com/dbpedia-spotlight/dbpedia-spotlight) on GitHub.
 2. Clone this fork onto your machine (`git clone <your_repo_url_on_github>`).
-3. From the latest revision of the master branch, make a new development branch from the latest revision. Name the branch something meaningful, for example _fix-RestApiParams_ (`git checkout development -b fix-RestApiParams`).
+3. From the latest revision of the master branch, make a new branch from the latest revision. Name the branch something meaningful, for example _fix-RestApiParams_ (`git checkout development -b fix-RestApiParams`).
 4. Make changes and commit them to this branch.
   * Please commit regularly in small batches of things "that go together" (for example, changing a constructor and all the instance creating calls). Putting a huge batch of changes in one commit is bad for code reviews.
   * In the commit messages, summarize the commit in the first line using not more than 70 characters. Leave one line blank and describe the details in the following lines, preferably in bullet points, like in [7776e31...](https://github.com/dbpedia-spotlight/dbpedia-spotlight/commit/7776e314d4363c4254e921998b0165a43782589c).
