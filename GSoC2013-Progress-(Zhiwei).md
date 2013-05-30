@@ -1,7 +1,10 @@
 ##Link
 Github Link:[github](https://github.com/caizhiwei/dbpedia-spotlight)
+
 Blog Link: [blog](http://zhiwei-cai.blogspot.com/)
+
 Proposal Link: [gsoc](http://zhiwei-cai.blogspot.com/2013/05/project-project-name-input-formats.html)
+
 
 ###Proposal Short Description
   My proposal is a combination of two ideas, Generalize input formats and add support for Google mention corpus and Efficient graph-based disambiguation and general performance improvements. 
