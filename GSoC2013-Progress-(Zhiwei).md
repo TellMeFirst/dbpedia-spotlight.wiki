@@ -11,11 +11,12 @@ Proposal Link: [gsoc](http://zhiwei-cai.blogspot.com/2013/05/project-project-nam
   The first part of the project aims to support more input format for training the model, which may improve Spotlight performance and widen usage range. The second part of the project is about integration and optimization of the graph-based disambiguation. Graph-based disambiguation is implemented last year but still not integrate with Spotlight master branch so we haven't take the advantages of graph-base disambiguation . In this part, I will integrate graph-base disambiguation with DB-backed back-end. 
 
 ##Progress
-Applying Period(April 10-May 3)
+###Applying Period(April 10-May 3)
 1.Set up development environment for Spotlight and pignlproc with intellij.
 2.Created SpotlightModel using both pignlproc and lucene. Ran Spotlight to annotate some text. Figured out the code structure of pignlproc and Spotlight.
 3.Ran Graph-based Disambiguation Model in Hector's repository. Figured out the code structure of Graph-based Disambiguation.
 4.Extended DBpediaResourceSource and CandidateMapSource to get uriCount and candidateMap from Wiki-link data.
 
-Community Bonding Period(May 27-Now)
+###Community Bonding Period(May 27-Now)
+
 1.Read documents about Hadoop.
