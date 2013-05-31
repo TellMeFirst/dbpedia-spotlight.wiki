@@ -13,9 +13,13 @@ Proposal Link: [gsoc](http://zhiwei-cai.blogspot.com/2013/05/project-project-nam
 ##Progress
 ###Applying Period(April 10-May 3)
 1.Set up development environment for Spotlight and pignlproc with intellij.
+
 2.Created SpotlightModel using both pignlproc and lucene. Ran Spotlight to annotate some text. Figured out the code structure of pignlproc and Spotlight.
+
 3.Ran Graph-based Disambiguation Model in Hector's repository. Figured out the code structure of Graph-based Disambiguation.
+
 4.Extended DBpediaResourceSource and CandidateMapSource to get uriCount and candidateMap from Wiki-link data.
+
 
 ###Community Bonding Period(May 27-Now)
 
