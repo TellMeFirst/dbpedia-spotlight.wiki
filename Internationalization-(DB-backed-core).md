@@ -117,7 +117,7 @@ Note: If you got "java.lang.OutOfMemoryError" error,try to set heap space larger
 
 1. Create the Spotlight model `/data/spotlight/nl/model_nl` with :
 
-         $ java -jar dbpedia-spotlight.jar org.dbpedia.spotlight.db.CreateSpotlightModel nl /data/spotlight/nl/processed/ /data/spotlight/nl/model_nl /data/spotlight/nl/opennlp /data/spotlight/nl/stopwords.nl.list DutchStemmer
+         $ java -jar dbpedia-spotlight.jar org.dbpedia.spotlight.db.CreateSpotlightModel nl_NL /data/spotlight/nl/processed/ /data/spotlight/nl/model_nl /data/spotlight/nl/opennlp /data/spotlight/nl/stopwords.nl.list None
 
    This will create the following Spotlight model folder:
 
