@@ -18,5 +18,5 @@ In this project, I am going to implement the entity-topic model[1] for entity li
 
 * Set up IntelliJ. 
 * Build dbpedia-spotlight from source inside IntelliJ.
-* Create dbpedia-spotlight model (DB backed core)[https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Internationalization-(DB-backed-core)]
+* Create dbpedia-spotlight model ([DB backed core](https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Internationalization-(DB-backed-core))
 * Reading code about DBTwoStepDisambiguation.
