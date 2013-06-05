@@ -24,3 +24,4 @@ Proposal Link: [gsoc](http://zhiwei-cai.blogspot.com/2013/05/project-project-nam
 ###Community Bonding Period(May 27-Now)
 
 1.Read documents about Hadoop.
+2.Set up a cluster of 3 small computer with hadoop.(June 5th)
