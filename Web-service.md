@@ -59,6 +59,10 @@ The content types we currently support are:
   * "application/json"
 
 The application/xhtml+xml comes with embedded RDFa that you can give to the [RDFa Distiller](http://www.w3.org/2007/08/pyRdfa/) and get RDF triples in Turtle, RDF+XML, etc. as output.
+Additionally the Web service supports the [NLP2RDF](http://nlp2rdf.org/) Interchange Format which is provided by these content types:
+  * "text/plain" (N-Triples)
+  * "text/turtle"
+  * "application/rdf+xml" 
 
 If your input text is long, you may prefer using POST instead of GET. 
 
