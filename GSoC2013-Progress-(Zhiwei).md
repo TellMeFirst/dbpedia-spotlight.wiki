@@ -1,8 +1,6 @@
 ##About
 Github Link:[github](https://github.com/caizhiwei/dbpedia-spotlight)
 
-Blog Link: [blog](http://zhiwei-cai.blogspot.com/)
-
 Proposal Link: [gsoc](http://zhiwei-cai.blogspot.com/2013/05/project-project-name-input-formats.html)
 
 
@@ -26,3 +24,9 @@ Proposal Link: [gsoc](http://zhiwei-cai.blogspot.com/2013/05/project-project-nam
 1.Read documents about Hadoop.
 
 2.Set up a cluster of 3 small computer with hadoop.(June 5th)
+
+3.Read documents about PigLatin and UDF.(June 11th)
+
+4.Read some documents about RDF.
+Todo: try to transform output format of nerd-stats.pig to RDF.
+Considering using Apache Jena.
