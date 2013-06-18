@@ -25,4 +25,4 @@ Now you can start your server via /usr/bin/dbpedia-spotlight-[language]
 
 You should also know:
 - All DBpedia Spotlight logs are stored in /var/log/;
-- You can edit the line command generated during the installation process, to modify memory parameters, logs etc. 
+- You can edit the line command generated during the installation process to modify memory parameters, logs etc. 
