@@ -61,7 +61,7 @@ In this project, I am going to implement the entity-topic model[1] for entity li
                 foreach mention m in d:
                     ta[d,d_m]=t=sampleRandom(T)//randomly select a topic id from [0,T)
                     Ct[d,t]++                    
-                    ea[d,d_m]=e=sampleFromDistribution(m)//sample an entity from m's entity distribution
+                    ea[d,d_m]=e=getEntityFor(m)//sample an entity from m's entity distribution, if m is a link, return the target entity
                     Ce[d,e]++
 
                     Cte[t,e]++
@@ -93,3 +93,8 @@ In this project, I am going to implement the entity-topic model[1] for entity li
             calculate and store entity distribution for each topic from Cte[,]
             calculate and store mention distribution for each entity from Cem[,]
             calculate and store context word distribution for each entity from Cew[,]
+
+
+###June 19,2013
+* read lda related papers, namely, online-lda, supervised-lda, multi-modal lda, correspondence lda, topic-regression-lda
+* trying to formulate the learning part as online-lda, i.e., 1)replace gibbs sampling with variational inference; 2)turning variational inference into online algorithm/learning. One potential problem is that  the accuracy of variational inference is usually not as goog as gibbs sampling.
