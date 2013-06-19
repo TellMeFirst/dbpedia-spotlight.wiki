@@ -1,3 +1,5 @@
+0) Download the DBpedia Spotlight Debian Package clicking [here](https://www.dropbox.com/s/ubzm327tvjibac8/dbpedia-spotlight-0.6.deb) 
+
 1) Type  dpkg -i dbpedia-spotlight-0.6.deb on terminal
 
 
