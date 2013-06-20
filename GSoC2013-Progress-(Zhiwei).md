@@ -19,7 +19,7 @@ Proposal Link: [gsoc](http://zhiwei-cai.blogspot.com/2013/05/project-project-nam
 4.Extended DBpediaResourceSource and CandidateMapSource to get uriCount and candidateMap from Wiki-link data.
 
 
-###Community Bonding Period(May 27-Now)
+###Community Bonding Period(May 27-June 16)
 
 1.Read documents about Hadoop.
 
@@ -30,3 +30,12 @@ Proposal Link: [gsoc](http://zhiwei-cai.blogspot.com/2013/05/project-project-nam
 4.Read some documents about RDF.
 Todo: try to transform output format of nerd-stats.pig to RDF.
 Considering using Apache Jena.
+
+###Coding Period(June 17-Now)
+June 17-18
+* Fugure out the structure of LoadFunc and FileInputFormat.
+* Implement a skeleton of WikilinkLoader and WikilinkInputFormat.
+
+June 19-20
+
+The APIs provided by UMass may not works in hadoop since they only support iteration rather than random access. Try to read from wikilink dataset in Thrift .gz file format directly using Apache Thrift.
