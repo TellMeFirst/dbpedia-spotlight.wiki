@@ -32,10 +32,18 @@ Todo: try to transform output format of nerd-stats.pig to RDF.
 Considering using Apache Jena.
 
 ###Coding Period(June 17-Now)
+Branch: https://github.com/caizhiwei/pignlproc/tree/wiki-link
+
 June 17-18
 * Fugure out the structure of LoadFunc and FileInputFormat.
 * Implement a skeleton of WikilinkLoader and WikilinkInputFormat.
 
 June 19-20
 
-The APIs provided by UMass may not works in hadoop since they only support iteration rather than random access. Try to read from wikilink dataset in Thrift .gz file format directly using Apache Thrift.
+* The APIs provided by UMass may not works in hadoop since they only support iteration reading from local file. Try to read inside the wiki-link code and find a way to read in hadoop FS.
+* Solve some compatibility between Scala code(provided by UMass) and java.
+
+June 21
+
+Implement a rougth version of LoadFunc and InputFormat for wiki-link Dataset.
+ 
