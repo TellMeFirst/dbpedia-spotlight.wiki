@@ -1,15 +1,14 @@
 This page contains supporting material for our submission to ISemantics 2013.
 
-# Demos
+# Demo
 
-- English: http://jodaiber.github.com/demo/index_en.html
-- German: http://jodaiber.github.com/demo/index_de.html
-- Dutch: http://jodaiber.github.com/demo/index.html
+- A demo for most of our supported languages can be found [here](http://dbpedia-spotlight.github.io/demo/).
+
 
 # Downloads and Resources
 
-- Models: [download page](http://193.225.89.3:2226/)
-- [Dutch phrase chunker](http://193.225.89.3:2226/nl-chunker.bin)
+- Models: [download page](http://spotlight.sztaki.hu/downloads)
+- [Dutch phrase chunker](http://spotlight.sztaki.hu/nl-chunker.bin)
 - [Source code](https://github.com/dbpedia-spotlight/dbpedia-spotlight)
 
 # Internationalization Guide
