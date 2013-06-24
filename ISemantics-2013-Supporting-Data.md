@@ -54,10 +54,6 @@ When we analyzed the values of P(annotation|s) for Dutch, we observed that for s
 
 According to the counts produced by the Pig script, in this corpus  ∑e count(e, "Apple")  would be 1 and count("Apple") would be 4. Hence P(annotation|"Apple") = 1 / 4. However, the annotated mentions of "Apple MacBook", "Apple iPod" and "Apple iPad" should not count as unannotated occurrences of the surface form "Apple" since there can be only one annotation in the text span "Apple X" and not both annotations (e.g. [[Apple] iPad]). Hence, in our build, we correct the counts from the Pig script by subtracting the annotated counts of bigger surface forms from the total counts of their surface form substrings.
 
-# Performance Tests
-
-- More detailed performance tests, including the impact of the chunking and NER stages can be found here: http://faveeo.github.com/faveeo/perftests/
-
 # Additional Evaluation Results
 
 ## Dutch phrase chunking
