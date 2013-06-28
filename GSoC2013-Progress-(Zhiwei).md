@@ -46,4 +46,8 @@ June 19-20
 June 21
 
 Implement a rougth version of LoadFunc and InputFormat for wiki-link Dataset.
+
+June 24-27
+
+Prepare for final exam this week. I will try to keep on progress using this weekend.
  
