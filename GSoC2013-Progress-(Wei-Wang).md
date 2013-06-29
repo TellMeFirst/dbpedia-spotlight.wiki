@@ -98,3 +98,21 @@ In this project, I am going to implement the entity-topic model[1] for entity li
 ###June 19,2013
 * read lda related papers, namely, online-lda, supervised-lda, multi-modal lda, correspondence lda, topic-regression-lda
 * trying to formulate the learning part as online-lda, i.e., 1)replace gibbs sampling with variational inference; 2)turning variational inference into online algorithm/learning. One potential problem is that  the accuracy of variational inference is usually not as goog as gibbs sampling.
+
+
+###June 29, 2013
+* collect statistics from wikipedia training data using the pignlp tool
+* create entity topic model, i.e., the EntityTopicModel class, which is based on the SpotlightModel with MemoryContextStore ignored.
+* create class Document for each wikipedia page, which includes: 
+
+        val mentions:Array[Int] //all mentions represented using surfaceform id 
+        val words:Array[Int],  //all words represented using token id
+        val entityOfMention:Array[Int], //entity for each mention, represented using dbpedia resource id
+        val topicOfMention:Array[Int], //topic for each mention, represented using topic id
+        val entityOfWord:Array[Int], //entity for each word, represented using dbpedia resource id
+        val topicCount:HashMap[Int,Int], //count for each topic 
+        val entityForMentionCount:HashMap[Int,Int], /# of entity e assigned to mention m 
+        val entityForWordCount:HashMap[Int,Int] //# of entity e assigned to word w
+		
+    the document instance is created by Document.initAssignment, which parses a wikipedia page. For every two succinct link anchors: each token within them is assigned with the nearest link anchor's target entity(i.e.,resource id); each mention within them is assigned with an entity sampled from the entity distribution; Besides, a topic is sampled randomly to every mention. The token and mention of the link anchor are assigned with the link anchor's target entity.
+	
