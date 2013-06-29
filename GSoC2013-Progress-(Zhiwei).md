@@ -50,4 +50,8 @@ Implement a rougth version of LoadFunc and InputFormat for wiki-link Dataset.
 June 24-27
 
 Prepare for final exam this week. I will try to keep on progress using this weekend.
- 
+
+June 28
+
+* Extract context in sentence format.
+* Write testing code for WikiLinkInputFormat and WikiLinkLoader.
