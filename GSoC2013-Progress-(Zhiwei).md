@@ -55,3 +55,26 @@ June 28
 
 * Extract context in sentence format.
 * Write testing code for WikiLinkInputFormat and WikiLinkLoader.
+
+June 29
+
+Simple processing code for wiki-link in pigLatin.
+
+https://github.com/caizhiwei/pignlproc/blob/wiki-link/examples/indexing/wikilink.pig
+
+idAndMentions contains two field (docId,mentions) and mentions is a dataBag containing tuples in three fields (anchorText,wikiUrl,context).
+
+Steps to run my code:
+
+1. Get my code [here](https://github.com/caizhiwei/pignlproc/tree/wiki-link).
+
+2. Compile and get a jar.
+`mvn assembly:assembly -Dmaven.test.skip=true`
+
+3. Get part of [dataSet](http://iesl.cs.umass.edu/downloads/wiki-link/context-only/) or use my created small dataset in src/test/resources/wikilink-small.
+Put them into HDFS and edit wikilink.pig.param to point to the folder containing .gz files.
+
+4. `cd example/index`
+`pig -m wikilink.pig.params wikilink.pig`
+
+5. The ouput is a TSV file containing three field (anchorText,wikiUrl,context).
