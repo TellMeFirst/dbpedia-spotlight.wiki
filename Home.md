@@ -39,13 +39,53 @@ Take a look at our [Known Uses] (http://dbpedia.org/spotlight/knownuses) page fo
 
 You can try out DBpedia Spotlight through our Web Application or Web Service endpoints. The Web Application is a user interface that allows you to enter text in a form and generates an HTML annotated version of the text with links to DBpedia. The Web Service endpoints provide programmatic access to the demo, allowing you to retrieve data also in XML or JSON.
 
-## Downloads
+## Statistical implementation
+
+Our latest implementation is based on statistical methods and is available in a number of languages. Data collection can be performed on a Hadoop cluster using our version of [PigNLProc](https://github.com/dbpedia-spotlight/pignlproc). More details on the indexing process of this implementation can be found [here](https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Internationalization-%28DB-backed-core%29) and a fully automated indexing tool can be found [here](https://github.com/dbpedia-spotlight/model-quickstarter). 
+
+### Open issues and questions
+
+There are still several open issues with this implementation, see the open issues listed in our [Issue tracker](https://github.com/dbpedia-spotlight/dbpedia-spotlight/issues?direction=desc&labels=Statistical+backend&sort=created&state=open).
+
+**Q:** Can the memory footprint be reduced? **A:** The memory footprint of this implementation is mainly due to context words, there are three ways to reduce it: 1. use disk-based context instead of memory-based context lookup (see Issue [#187](https://github.com/dbpedia-spotlight/dbpedia-spotlight/issues/187)) 2. do not consider context (en_small.tar.gz) 3. Prune context data (see Issue [#167](https://github.com/dbpedia-spotlight/dbpedia-spotlight/issues/167)).
+
+**Q:** I want to pass a parameter to show more or less entities depending on their score. **A:** See Issue [#188](https://github.com/dbpedia-spotlight/dbpedia-spotlight/issues/188)
+
+
+### Downloads
+
+Models for a number of languages can be downloaded [here](http://spotlight.sztaki.hu/downloads/). You can also use Spotlight out of the box on a Linux machine by following [this guide](https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Debian-Package-Installation:-How-To).
+
+For the memory requirements of the models, see our [paper](http://jodaiber.de/doc/entity.pdf). As the English model is fairly big, `en_small.tar.gz` is a low-memory alternative for the English model that does not consider context words and hence will provide lower accuracy.
+
+### Citation
+
+If you use this work on your research, please cite:
+
+Joachim Daiber, Max Jakob, Chris Hokamp, Pablo N. Mendes [Improving Efficiency and Accuracy in Multilingual Entity Extraction](http://jodaiber.de/doc/entity.pdf). *Proceedings of the 9th International Conference on Semantic Systems (I-Semantics)*. Graz, Austria, 4–6 September 2013. 
+
+
+```bibtex
+@inproceedings{isem2013daiber,
+  title = {Improving Efficiency and Accuracy in Multilingual Entity Extraction},
+  author = {Joachim Daiber and Max Jakob and Chris Hokamp and Pablo N. Mendes},
+  year = {2013},
+  booktitle = {Proceedings of the 9th International Conference on Semantic Systems (I-Semantics)}
+}
+```
+
+
+## Lucene-backed implementation
+
+The original DBpedia Spotlight implementation uses Apache Lucene for disambiguation and LingPipe for spotting. Pre-built indexes and spotter models are available for English.
+
+### Downloads
 
 DBpedia Spotlight looks for ~3.5M things of ~320 types in text and tries to disambiguate them to their global unique identifiers in DBpedia. It uses the entire Wikipedia in order to learn how to annotate DBpedia Resources, the entire dataset cannot be distributed alongside the code, and can be downloaded in varied sizes from the [download page](https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Downloads). A tiny dataset is included in the distribution for demonstration purposes only.
 After you've downloaded the files, you need to modify the configuration in server.properties with the correct path to the files. More info [here](https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Installation).
 
 
-## Citation
+### Citation
 
 If you use this work on your research, please cite:
 
