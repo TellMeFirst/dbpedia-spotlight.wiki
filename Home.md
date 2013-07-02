@@ -49,7 +49,7 @@ There are still several open issues with this implementation, see the open issue
 
 **Q:** Can the memory footprint be reduced? **A:** The memory footprint of this implementation is mainly due to context words, there are three ways to reduce it: 1. use disk-based context instead of memory-based context lookup (see Issue [#187](https://github.com/dbpedia-spotlight/dbpedia-spotlight/issues/187)) 2. do not consider context (en_small.tar.gz) 3. Prune context data (see Issue [#167](https://github.com/dbpedia-spotlight/dbpedia-spotlight/issues/167)).
 
-**Q:** I want to pass a parameter to show more or less entities depending on their score. **A:** See Issue [#188](https://github.com/dbpedia-spotlight/dbpedia-spotlight/issues/188)
+**Q:** I want to pass a parameter to show more or fewer entities depending on their score. **A:** See Issue [#188](https://github.com/dbpedia-spotlight/dbpedia-spotlight/issues/188)
 
 
 ### Downloads
@@ -60,7 +60,7 @@ For the memory requirements of the models, see our [paper](http://jodaiber.de/do
 
 ### Citation
 
-If you use this work on your research, please cite:
+If you use this work in your research, please <a name="cite_statistical">cite</a>:
 
 Joachim Daiber, Max Jakob, Chris Hokamp, Pablo N. Mendes [Improving Efficiency and Accuracy in Multilingual Entity Extraction](http://jodaiber.de/doc/entity.pdf). *Proceedings of the 9th International Conference on Semantic Systems (I-Semantics)*. Graz, Austria, 4–6 September 2013. 
 
