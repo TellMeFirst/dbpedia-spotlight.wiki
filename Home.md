@@ -49,18 +49,20 @@ There are still several open issues with this implementation, see the open issue
 
 **Q:** Can the memory footprint be reduced? **A:** The memory footprint of this implementation is mainly due to context words, there are three ways to reduce it: 1. use disk-based context instead of memory-based context lookup (see Issue [#187](https://github.com/dbpedia-spotlight/dbpedia-spotlight/issues/187)) 2. do not consider context (en_small.tar.gz) 3. Prune context data (see Issue [#167](https://github.com/dbpedia-spotlight/dbpedia-spotlight/issues/167)).
 
-**Q:** I want to pass a parameter to show more or fewer entities depending on their score. **A:** See Issue [#188](https://github.com/dbpedia-spotlight/dbpedia-spotlight/issues/188)
+**Q:** I want to pass a parameter to show more or fewer entities depending on their score. **A:** See Issue [#188](https://github.com/dbpedia-spotlight/dbpedia-spotlight/issues/t188)
 
 
 ### Downloads
 
-Models for a number of languages can be downloaded [here](http://spotlight.sztaki.hu/downloads/). You can also use Spotlight out of the box on a Linux machine by following [this guide](https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Debian-Package-Installation:-How-To).
+[Download page](http://spotlight.sztaki.hu/downloads/)
+
+You can also use Spotlight out of the box on a Linux machine by following [this guide](https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Debian-Package-Installation:-How-To).
 
 For the memory requirements of the models, see our [paper](http://jodaiber.de/doc/entity.pdf). As the English model is fairly big, `en_small.tar.gz` is a low-memory alternative for the English model that does not consider context words and hence will provide lower accuracy.
 
 ### Citation
 
-If you use this work in your research, please <a name="cite_statistical">cite</a>:
+If you use this work in your research, please <a id="cite_statistical">cite</a>:
 
 Joachim Daiber, Max Jakob, Chris Hokamp, Pablo N. Mendes [Improving Efficiency and Accuracy in Multilingual Entity Extraction](http://jodaiber.de/doc/entity.pdf). *Proceedings of the 9th International Conference on Semantic Systems (I-Semantics)*. Graz, Austria, 4–6 September 2013. 
 
@@ -75,7 +77,7 @@ Joachim Daiber, Max Jakob, Chris Hokamp, Pablo N. Mendes [Improving Efficiency a
 ```
 
 
-## Lucene-backed implementation
+## IR-based implementation (Lucene)
 
 The original DBpedia Spotlight implementation uses Apache Lucene for disambiguation and LingPipe for spotting. Pre-built indexes and spotter models are available for English.
 
