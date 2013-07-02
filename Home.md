@@ -49,7 +49,7 @@ There are still several open issues with this implementation, see the open issue
 
 **Q:** Can the memory footprint be reduced? **A:** The memory footprint of this implementation is mainly due to context words, there are three ways to reduce it: 1. use disk-based context instead of memory-based context lookup (see Issue [#187](https://github.com/dbpedia-spotlight/dbpedia-spotlight/issues/187)) 2. do not consider context (en_small.tar.gz) 3. Prune context data (see Issue [#167](https://github.com/dbpedia-spotlight/dbpedia-spotlight/issues/167)).
 
-**Q:** I want to pass a parameter to show more or fewer entities depending on their score. **A:** See Issue [#188](https://github.com/dbpedia-spotlight/dbpedia-spotlight/issues/t188)
+**Q:** I want to pass a parameter to show more or fewer entities depending on their score. **A:** See Issue [#188](https://github.com/dbpedia-spotlight/dbpedia-spotlight/issues/188)
 
 
 ### Downloads
