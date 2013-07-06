@@ -8,6 +8,22 @@ Proposal Link: [gsoc](http://zhiwei-cai.blogspot.com/2013/05/project-project-nam
   My project is a combination of two parts, Generalize input formats and add support for Google mention corpus and Efficient graph-based disambiguation and general performance improvements. 
   The first part of the project aims to support more input format for training the model, which may improve Spotlight performance and widen usage range. The second part of the project is about integration and optimization of the graph-based disambiguation. Graph-based disambiguation is implemented last year but still not integrate with Spotlight master branch so we haven't take the advantages of graph-base disambiguation . In this part, I will integrate graph-base disambiguation with DB-backed back-end. 
 
+###Steps to run my code:
+
+1. Get my code [here](https://github.com/caizhiwei/pignlproc/tree/wiki-link).
+
+2. Compile and get a jar.
+`mvn assembly:assembly -Dmaven.test.skip=true`
+
+3. Get part of [dataSet](http://iesl.cs.umass.edu/downloads/wiki-link/context-only/) or use my created small dataset in src/test/resources/wikilink-small.
+Put them into HDFS and edit wikilink.pig.param to point to the folder containing .gz files.
+
+4. `cd example/index`
+`pig -m wikilink.pig.params wikilink.pig`
+
+5. The ouput is a TSV file containing five field (anchorText,wikiUrl,context,begin,end).
+
+
 ##Progress
 ###Applying Period(April 10-May 3)
 1.Set up development environment for Spotlight and pignlproc with intellij.
@@ -64,17 +80,8 @@ https://github.com/caizhiwei/pignlproc/blob/wiki-link/examples/indexing/wikilink
 
 idAndMentions contains two field (docId,mentions) and mentions is a dataBag containing tuples in three fields (anchorText,wikiUrl,context).
 
-Steps to run my code:
-
-1. Get my code [here](https://github.com/caizhiwei/pignlproc/tree/wiki-link).
-
-2. Compile and get a jar.
-`mvn assembly:assembly -Dmaven.test.skip=true`
-
-3. Get part of [dataSet](http://iesl.cs.umass.edu/downloads/wiki-link/context-only/) or use my created small dataset in src/test/resources/wikilink-small.
-Put them into HDFS and edit wikilink.pig.param to point to the folder containing .gz files.
-
-4. `cd example/index`
-`pig -m wikilink.pig.params wikilink.pig`
-
-5. The ouput is a TSV file containing three field (anchorText,wikiUrl,context).
+July 1-5
+* Add position of mention
+* Deal with redirect
+* transform the URIs into DBpedia URIs format
+* trying to find a way to normalize the intermediate data.
