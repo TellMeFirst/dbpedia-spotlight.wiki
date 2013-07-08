@@ -38,4 +38,4 @@ The only interesting parameters are assigning threshold and iterations. The assi
     0.5 - 0.29 - 0.89 
 
 The number of iterations can be low, e.g. 1 or 2. If it is one, then we use only the classifier trained on the initial split for splitting. So 2 is maybe the better option since the initial split is biased. After the first iteration. Splitting will be done incrementally, i.e. that the algorithm only tries to assign unassigned occurrences with the newly trained classifier, keeping the previously assigned occurrences.
-After the occs have been split into the output directory, one or more of them (by merging) can be used to build a spotlight model that will only annotate topically related terms. 
+After the occs have been split into the output directory, one or more of them (by merging) can be used to build a spotlight model that will only annotate topically related terms. The duration of this process is about 9 hours for 2 iterations with threshold 0.3 with the example topic description file on a single core i7. Unfortunately this algorithm has not been parallelized yet.
