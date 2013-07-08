@@ -3,7 +3,7 @@ Splitting the extracted occs file (Lucene based core) into topical splits is eas
     
       <!-- Arts and entertainment-->
     
-      <topic name="tvseries_animation_cartoon">  <!-- renamed from animation_cartoon because many tv series occurred-->
+      <topic name="tvseries_animation_cartoon">  
         <iptc mediatopic="20000003"/>
         <iptc mediatopic="20000004"/>
         <categories>Animation,Cartooning</categories>
