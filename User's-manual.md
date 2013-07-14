@@ -18,7 +18,7 @@ External dependencies:
 
 ## System Requirements
   * Java 1.6+
-  * Scala 2.8+
+  * Scala 2.9+
   * Spotlight JAR  
   * Spotlight Library JARs  
   * Lucene disambiguation index
