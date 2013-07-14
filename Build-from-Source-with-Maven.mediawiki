@@ -6,7 +6,7 @@ Requirements
 
 '''NOTE:''' Whereas most of DBpedia Spotlight works with Java 1.6, the submodule <code>index</code> requires Java 1.7.
 
-==== Running DBpedia Spotlight Server with Maven2 ====
+==== Running DBpedia Spotlight Server with Maven ====
 
 Install pre-requisites:
 
