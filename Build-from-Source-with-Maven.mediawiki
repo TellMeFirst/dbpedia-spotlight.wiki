@@ -50,7 +50,7 @@ Run install through Maven
    cd dbpedia-spotlight-*
    mvn install
 
-Follow instructions in dbpedia-spotlight-*/bin/index.sh. See also the [https://github.com/dbpedia-spotlight/dbpedia.-spotlight/wiki/Data-generation-manual Data Generation Manual] and [https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Internationalization Internationalization Manual] to learn more about the steps to create your own datasets for DBpedia Spotlight.
+Follow instructions in dbpedia-spotlight-*/bin/index.sh. See also at the [https://github.com/dbpedia-spotlight/dbpedia.-spotlight/wiki/Data-generation-manual Data Generation Manual] and [https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Internationalization Internationalization Manual] to learn more about the steps to create your own datasets for DBpedia Spotlight.
 
 
 ==== FAQ ====
