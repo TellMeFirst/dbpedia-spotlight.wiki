@@ -24,7 +24,7 @@ External dependencies:
   * Lucene disambiguation index
   * Spotter dictionary
   * large RAM to set the heap size big enough for the Spotter (approx. 8G)  
-  * Maven 2 for the automagic installation of dependencies.  
+  * Maven 3 for the automagic installation of dependencies.  
   * **Indexing Java/Scala API**, executing the data processing necessary to enable the annotation/disambiguation algorithms used.
 
 ## Programmatic usage
