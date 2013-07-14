@@ -2,6 +2,7 @@ Requirements
 * Java 1.6+
 * Scala 2.9+
 * Maven (see note on versions below)
+* Git
 * RAM of appropriate size for the spotter lexicon you need
 
 '''NOTE:''' Whereas most of DBpedia Spotlight works with Java 1.6, the submodule <code>index</code> requires Java 1.7.
@@ -10,27 +11,17 @@ Requirements
 
 Install pre-requisites:
 
-'''NOTE:''' The latest version (0.6.5 and newer) builds only with Maven3. For earlier versions, you ''have to'' use Maven2.
+'''NOTE:''' The latest version (0.6.5 and newer) builds only with Maven3.
 
-  sudo apt-get install subversion maven3
-
-or, for older relases:
-
-  sudo apt-get install subversion maven2
+  sudo apt-get install git maven3
 
 If you also want to run the demo in your server, install Apache
 
   sudo apt-get install apache2
 
-Checkout the release you would like to use. We recommend using a stable release from /tags subdirectory (e.g. 0.5):
+Checkout all code using the command:
 
-  svn co https://spotlight.svn.sourceforge.net/svnroot/dbp-spotlight/tags/release-0.5 dbpedia-spotlight-0.5
-
-...or get the latest from trunk (which contains daily updates and often bugs). Use at your own risk!
-
-  svn co https://spotlight.svn.sourceforge.net/svnroot/dbp-spotlight/trunk dbpedia-spotlight-latest
-
-Edit the file <code>dbpedia-spotlight-latest/pom.xml</code> and leave only the modules core, rest and demo.
+  git clone https://github.com/dbpedia-spotlight/dbpedia-spotlight.git
 
 Run install through Maven
 
@@ -55,12 +46,11 @@ Get DBpedia Extraction
 Edit the file <code>dbpedia-spotlight-latest/pom.xml</code> and leave only the modules core, index, rest and demo.
 
 Run install through Maven
-
-  cd dbpedia-spotlight-*
-  mvn install
   
-Follow instructions in ??dbpedia-spotlight-*/bin/index.sh??
-See also the [https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Data-generation-manual Data Generation Manual] to learn more about the steps to create your own datasets for DBpedia Spotlight.
+   cd dbpedia-spotlight-*
+   mvn install
+
+Follow instructions in dbpedia-spotlight-*/bin/index.sh. See also the [https://github.com/dbpedia-spotlight/dbpedia.-spotlight/wiki/Data-generation-manual Data Generation Manual] and [https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Internationalization Internationalization Manual] to learn more about the steps to create your own datasets for DBpedia Spotlight.
 
 
 ==== FAQ ====
@@ -90,7 +80,7 @@ You may need to update your pom.xml with adequate heap space for the dictionary 
   <properties>
     <heapspace.Xmx.server>-Xmx16g</heapspace.Xmx.server>
   </properties>
-  
+
 ===== How much memory? =====
 
 The memory requirements are directly tied to your target lexicon, as our most rudimentary implementation loads the entire lexicon into memory in order to speed up spotting.
@@ -106,10 +96,9 @@ This should load with a lot less (maybe 5x) less RAM than the one we use in prod
 See:
 http://sourceforge.net/mailarchive/message.php?msg_id=28255247
 
-
 ===== Could not resolve dependencies =====
 
-For some dependencies that either did not have a maven repo or that we had to patch, we distribute the jars alongside our code, and install them via install-file in the parent pom.xml. Make sure you run ??mvn install?? from the parent directory (e.g. /home/user/workspace/dbpedia-spotlight-0.5/)
+For some dependencies that either did not have a maven repo or that we had to patch, we distribute the jars alongside our code, and install them via install-file in the parent pom.xml. Make sure you run *mvn install* from the parent directory (e.g. /home/user/workspace/dbpedia-spotlight-*/)
 
 Error:
   (Failed to execute goal on project core: Could not resolve dependencies for project org.dbpedia.spotlight:core:jar:0.5)  dependencies are missing for:
@@ -119,7 +108,7 @@ Error:
   weka:weka:jar:3.7.3
 
 Solution:
-  cd /home/user/workspace/dbpedia-spotlight-0.5/
+  cd /home/user/workspace/dbpedia-spotlight-*/
   mvn install
 
 In case you are using Maven3 and still could not solve the problem, refer to http://sourceforge.net/mailarchive/forum.php?thread_name=CA%2B3KvkOfTzMsdwUutx625WZK6VOJApADyKatmwQo2Gv49AbmqQ%40mail.gmail.com&forum_name=dbp-spotlight-users
@@ -158,4 +147,4 @@ If this problem occurs when installing dbpedia spotlight, try running (in root f
 ===== Cannot find spotter file =====
 
 Server needs dictionary and other data files.You need to download all this file and edit paths in server.properties to point to these files.
-If you don't know what files are needed,you can simplely download the [http://wifo5-04.informatik.uni-mannheim.de/downloads/release-0.6/dbpedia-spotlight-quickstart-0.6.5.zip quitstart jar version] and look into its data folder and compare to its server.properties.you may also need stopwords file like [http://wifo5-04.informatik.uni-mannheim.de/downloads/release-0.4/stopwords.en.list this].
+If you don't know what files are needed,you can simplely download the [http://wifo5-04.informatik.uni-mannheim.de/downloads/release-0.6/dbpedia-spotlight-quickstart-0.6.5.zip quick start jar version] and look into its data folder and compare to its server.properties.you may also need stopwords file like [http://wifo5-04.informatik.uni-mannheim.de/downloads/release-0.4/stopwords.en.list this].
