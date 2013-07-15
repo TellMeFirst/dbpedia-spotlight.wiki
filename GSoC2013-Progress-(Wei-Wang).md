@@ -116,3 +116,13 @@ In this project, I am going to implement the entity-topic model[1] for entity li
 		
 [initializeDocuments](https://github.com/forrestgithub/dbpedia-spotlight/blob/entitytopic/index/src/main/scala/org/dbpedia/spotlight/db/entityTopic/EntityTopicModel.scala) parses each wikipedia page and passes the parsed page to [Document.initDocument](https://github.com/forrestgithub/dbpedia-spotlight/blob/entitytopic/index/src/main/scala/org/dbpedia/spotlight/db/entityTopic/Document.scala) For every two succinct link anchors: each token within them is assigned with the nearest link anchor's target entity(i.e.,resource id); each mention within them is assigned with an entity sampled from the entity distribution; Besides, a topic is sampled randomly to every mention. The token and mention of the link anchor are assigned with the link anchor's target entity. Finally a [Document](https://github.com/forrestgithub/dbpedia-spotlight/blob/entitytopic/core/src/main/scala/org/dbpedia/spotlight/db/entityTopic/Document.scala) instance is created.
 	
+
+###July 7, 2013
+*Code for the gibbs sampling processing. Specifically, 1) add GlobalCounter.scala for Cem[,], Cew[,], Cte[,]; 2) for each [document](https://github.com/forrestgithub/dbpedia-spotlight/blob/entitytopic/core/src/main/scala/org/dbpedia/spotlight/db/entityTopic/Document.scala), update all assignments(topic assignments, entity assignments) and local/global counters.
+
+*TODO: implement GlobalCounter.scala
+
+###July 14, 2013
+*Learn breeze library from scalanlp. Implement the [GlobalCounter.scala](https://github.com/forrestgithub/dbpedia-spotlight/blob/c911b1e54ba079cad58c8badb42a557a19efe8d2/core/src/main/scala/org/dbpedia/spotlight/db/entityTopic/GlobalCounter.scala) by CSCMatrix from breeze.
+
+*TODO: Debug the gibbs sampling process. 
