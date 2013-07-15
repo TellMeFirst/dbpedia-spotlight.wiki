@@ -85,3 +85,7 @@ July 1-5
 * Deal with redirect
 * transform the URIs into DBpedia URIs format
 * trying to find a way to normalize the intermediate data.
+
+July 8-12
+* try contact Sameer who maintain wiki-link dataset, and he finally distributed [the first part full dataset](http://iesl.cs.umass.edu/downloads/wiki-link/full-content/part1/) in my request. The size of first part is about 100G and total size is about 180G.
+* look into the full dataset and see if there is a way to cut down the size and discuss with Sameer.
