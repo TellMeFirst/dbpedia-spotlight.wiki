@@ -91,7 +91,7 @@ It is possible to remove unwanted annotations through the endpoints using filter
 
 It is a heuristic that seeks coreference in all text and infer the surface form. When is true, no other filter will be applied.
 
-'''Available in''': (Lucene/JDBM) - /candidates, /annotate
+'''Available in''': (Lucene/statistical) - /candidates, /annotate
 
 '''Parameter name''': coreferenceResolution
 
@@ -104,7 +104,7 @@ It is a heuristic that seeks coreference in all text and infer the surface form.
 
 Selects all entities that have a percentageOfSecondRank greater than the square of value informed.
 
-'''Available in''': (Lucene/JDBM) - /candidates, /annotate
+'''Available in''': (Lucene/statistical) - /candidates, /annotate
 
 '''Parameter name''': confidence
 
@@ -117,7 +117,7 @@ Selects all entities that have a percentageOfSecondRank greater than the square 
 
 Selects all entities that have a support greater than informed.
 
-'''Available in''': (Lucene/JDBM) - /candidates, /annotate
+'''Available in''': (Lucene/statistical) - /candidates, /annotate
 
 '''Parameter name''': support
 
@@ -133,7 +133,7 @@ Usage:
 
 types=DBpedia:PopulatedPlaces,DBpedia:Thing
 
-'''Available in''': (Lucene/JDBM) - /candidates, /annotate
+'''Available in''': (Lucene/statistical) - /candidates, /annotate
 
 '''Parameter name''': types
 
@@ -143,7 +143,7 @@ types=DBpedia:PopulatedPlaces,DBpedia:Thing
 
 Combined with policy parameter, select all entities that match with the query result - if policy is whitelist. Otherwise - if policy is blacklist - select all entities that no match with the query result.
 
-'''Available in''': (Lucene/JDBM) - /candidates, /annotate
+'''Available in''': (Lucene/statistical) - /candidates, /annotate
 
 '''Parameter name''': sparql
 
