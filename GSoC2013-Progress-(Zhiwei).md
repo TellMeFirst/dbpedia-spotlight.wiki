@@ -21,8 +21,12 @@ Put them into HDFS and edit wikilink.pig.param to point to the folder containing
 4. `cd example/index`
 `pig -m wikilink.pig.params wikilink.pig`
 
-5. The ouput is a TSV file containing five field (anchorText,wikiUrl,context,begin,end).
+5. Move the results into a local folder and combine them into four files "pairCounts","sfAndTotalCounts","tokenCounts",  "uriCounts"
 
+6. Create a model from it.
+`java -jar dbpedia-spotlight.jar org.dbpedia.spotlight.db.CreateSpotlightModel en_US 
+/data/spotlight/nl/processed/ /data/spotlight/nl/model_nl /data/spotlight/nl/opennlp 
+/data/spotlight/nl/stopwords.nl.list EnglishStemmer`
 
 ##Progress
 ###Applying Period(April 10-May 3)
@@ -89,3 +93,53 @@ July 1-5
 July 8-12
 * try contact Sameer who maintain wiki-link dataset, and he finally distributed [the first part full dataset](http://iesl.cs.umass.edu/downloads/wiki-link/full-content/part1/) in my request. The size of first part is about 100G and total size is about 180G.
 * look into the full dataset and see if there is a way to cut down the size and discuss with Sameer.
+
+July 21
+
+I had a online discussion with Chris. With the help of Chris, I understood some details better. We came to a conclusion that context-only dataset is not enough to build a good model. I realized that I should not rely on UMass code and spent too much time on some details on their dataset. We would try to release a better version of database from his dataset or just try a version that can extract information directly from network by URLs.
+Although it's not ideal, I would try to have a runnable version first on the code I had so far. 
+
+July 22
+
+* Extend wikilink.pig to get token counts.
+* Extend wikilink.pig to get pariCounts,uriCounts,sfAndTotalCounts.
+* Build a model from the counts
+* Evaluation the result
+
+I use all contexts to calculate the total counts of surface form and the contexts have overlaps, so the annotation rate would be low. And for convenient, I only use the wikipedia dump to evaluate , so the result is bad.
+
+Evaluation Result for wikilink
+********************
+Corpus: AnnotatedTextSource
+Number of occs: 2926 (original), 2926 (processed)
+Disambiguator: Database-backed 2 Step disambiguator (GenerativeContextSimilarity, UnweightedMixture[P(e),P(c|e),P(s|e)])
+ Correct URI not found = 687 / 2926 = 0.235
+Accuracy = 1925 / 2926 = 0.658
+Global MRR: 0.3389267075121255
+Elapsed time: 26 sec
+********************
+SpotterWrapper[OpenNLPSpotter] and corpus AnnotatedTextSource
+            | actual Y  | actual N
+ expected Y |   796     |    11784
+ expected N |   976     |    N/A
+ precision: 0.449210  recall: 0.063275
+ --------------------------------
+
+For comparision, I also run the evaluation for another model built from wikipedia dumps using the same test set.
+
+evaluation result for wikipedia dump
+ ********************
+ Corpus: AnnotatedTextSource
+ Number of occs: 3799 (original), 3799 (processed)
+ Disambiguator: Database-backed 2 Step disambiguator (GenerativeContextSimilarity, UnweightedMixture[P(e),P(c|e),P(s|e)])
+Correct URI not found = 535 / 3799 = 0.141
+Accuracy = 3090 / 3799 = 0.813
+Global MRR: 0.46658653655054527
+Elapsed time: 26 sec
+********************
+SpotterWrapper[OpenNLPSpotter] and corpus AnnotatedTextSource
+            | actual Y  | actual N
+expected Y |   7920     |    4660
+expected N |   10694     |    N/A
+precision: 0.425486  recall: 0.629571
+-------------------------------->
