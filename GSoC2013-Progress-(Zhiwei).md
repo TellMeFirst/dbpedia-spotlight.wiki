@@ -24,9 +24,8 @@ Put them into HDFS and edit wikilink.pig.param to point to the folder containing
 5. Move the results into a local folder and combine them into four files "pairCounts","sfAndTotalCounts","tokenCounts",  "uriCounts"
 
 6. Create a model from it.
-`java -jar dbpedia-spotlight.jar org.dbpedia.spotlight.db.CreateSpotlightModel en_US 
-/data/spotlight/nl/processed/ /data/spotlight/nl/model_nl /data/spotlight/nl/opennlp 
-/data/spotlight/nl/stopwords.nl.list EnglishStemmer`
+
+         java -jar dbpedia-spotlight.jar org.dbpedia.spotlight.db.CreateSpotlightModel en_US /data/spotlight/nl/processed/ /data/spotlight/nl/model_nl /data/spotlight/nl/opennlp /data/spotlight/nl/stopwords.nl.list EnglishStemmer
 
 ##Progress
 ###Applying Period(April 10-May 3)
@@ -108,38 +107,38 @@ July 22
 
 I use all contexts to calculate the total counts of surface form and the contexts have overlaps, so the annotation rate would be low. And for convenient, I only use the wikipedia dump to evaluate , so the result is bad.
 
-Evaluation Result for wikilink
-********************
-Corpus: AnnotatedTextSource
-Number of occs: 2926 (original), 2926 (processed)
-Disambiguator: Database-backed 2 Step disambiguator (GenerativeContextSimilarity, UnweightedMixture[P(e),P(c|e),P(s|e)])
- Correct URI not found = 687 / 2926 = 0.235
-Accuracy = 1925 / 2926 = 0.658
-Global MRR: 0.3389267075121255
-Elapsed time: 26 sec
-********************
-SpotterWrapper[OpenNLPSpotter] and corpus AnnotatedTextSource
-            | actual Y  | actual N
- expected Y |   796     |    11784
- expected N |   976     |    N/A
- precision: 0.449210  recall: 0.063275
- --------------------------------
+         Evaluation Result for wikilink
+         ********************
+         Corpus: AnnotatedTextSource
+         Number of occs: 2926 (original), 2926 (processed)
+         Disambiguator: Database-backed 2 Step disambiguator (GenerativeContextSimilarity,UnweightedMixture[P(e),P(c|e),P(s|e)])
+         Correct URI not found = 687 / 2926 = 0.235
+         Accuracy = 1925 / 2926 = 0.658
+         Global MRR: 0.3389267075121255
+         Elapsed time: 26 sec
+         ********************
+         SpotterWrapper[OpenNLPSpotter] and corpus AnnotatedTextSource
+                     | actual Y  | actual N
+         expected Y |   796     |    11784
+         expected N |   976     |    N/A
+         precision: 0.449210  recall: 0.063275
+         --------------------------------
 
 For comparision, I also run the evaluation for another model built from wikipedia dumps using the same test set.
 
-evaluation result for wikipedia dump
- ********************
- Corpus: AnnotatedTextSource
- Number of occs: 3799 (original), 3799 (processed)
- Disambiguator: Database-backed 2 Step disambiguator (GenerativeContextSimilarity, UnweightedMixture[P(e),P(c|e),P(s|e)])
-Correct URI not found = 535 / 3799 = 0.141
-Accuracy = 3090 / 3799 = 0.813
-Global MRR: 0.46658653655054527
-Elapsed time: 26 sec
-********************
-SpotterWrapper[OpenNLPSpotter] and corpus AnnotatedTextSource
-            | actual Y  | actual N
-expected Y |   7920     |    4660
-expected N |   10694     |    N/A
-precision: 0.425486  recall: 0.629571
--------------------------------->
+         evaluation result for wikipedia dump
+         ********************
+         Corpus: AnnotatedTextSource
+         Number of occs: 3799 (original), 3799 (processed)
+         Disambiguator: Database-backed 2 Step disambiguator (GenerativeContextSimilarity,UnweightedMixture[P(e),P(c|e),P(s|e)])
+         Correct URI not found = 535 / 3799 = 0.141
+         Accuracy = 3090 / 3799 = 0.813
+         Global MRR: 0.46658653655054527
+         Elapsed time: 26 sec
+         ********************
+         SpotterWrapper[OpenNLPSpotter] and corpus AnnotatedTextSource
+                     | actual Y  | actual N
+         expected Y |   7920     |    4660
+         expected N |   10694     |    N/A
+         precision: 0.425486  recall: 0.629571
+         --------------------------------
