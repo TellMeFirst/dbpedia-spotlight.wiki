@@ -95,7 +95,7 @@ July 8-12
 
 July 21
 
-I had a online discussion with Chris. With the help of Chris, I understood some details better. We came to a conclusion that context-only dataset is not enough to build a good model. I realized that I should not rely on UMass code and spent too much time on some details on their dataset. We would try to release a better version of database from his dataset or just try a version that can extract information directly from network by URLs.
+I had a online discussion with Chris. With the help of Chris, I understood some details better. We came to a conclusion that context-only dataset is not enough to build a good model. I realized that I should not rely on UMass code and spent too much time on some details on their dataset. We would try to release a better version of database from his dataset or just implement a version that can extract information directly from network by URLs.
 Although it's not ideal, I would try to have a runnable version first on the code I had so far. 
 
 July 22
