@@ -142,3 +142,14 @@ For comparision, I also run the evaluation for another model built from wikipedi
          expected N |   10694     |    N/A
          precision: 0.425486  recall: 0.629571
          --------------------------------
+
+July 23-24
+* Looked into different html extractor, and couldn't find a perfect solution to extract article text. 
+* boilerpipe works fine for extracting article text from html. But it doesn't have good api to control the output format. 
+* Use boilerpipe HTMLHighlighter to generate Highlight html and try to process its generated html to get data we need.
+
+here is an example for boilerpipe HTMLHighlighter input and output.
+
+input: http://www.lsdimension.com/tag/electronic-music/
+
+output: http://boilerpipe-web.appspot.com/extract?url=http%3A%2F%2Fwww.lsdimension.com%2Ftag%2Felectronic-music%2F&extractor=ArticleExtractor&output=htmlFragment&extractImages=
