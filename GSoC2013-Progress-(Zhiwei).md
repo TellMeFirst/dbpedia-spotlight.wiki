@@ -155,5 +155,7 @@ input: http://www.lsdimension.com/tag/electronic-music/
 output: http://boilerpipe-web.appspot.com/extract?url=http%3A%2F%2Fwww.lsdimension.com%2Ftag%2Felectronic-music%2F&extractor=ArticleExtractor&output=htmlFragment&extractImages=
 
 TODO: 
+
 1. Use Boilerpipe HTMLHighlighter to process the wikilink full content dataset and output the pages into  clean html compressed in bz2. I have tried this on a small subset of size 895Mb and the output size is about 183Mb and almost all useful information is preserved.
+
 2. Extract mentions directly from HTMLHighlighter output in pignlproc. The current extracted mentions provided by UMass is not good enough.
