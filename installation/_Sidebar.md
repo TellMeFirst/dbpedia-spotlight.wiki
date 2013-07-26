@@ -8,6 +8,7 @@
 - [Debian package][debian-how-to]
 - [Run from a JAR][run-from-jar]
 - [Build from Source with Maven][build-from-source-with-maven]
+- [WAR Files/Tomcat]
 
 
 _Tools_
