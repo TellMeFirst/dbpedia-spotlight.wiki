@@ -7,7 +7,7 @@ Note: Netbeans seem to yet to handle java and scala together (at least in this s
 ### Requirements (What I used in my setup)
 1. Java 1.6.0 
 2. Netbeans IDE 7.2.1
-3. Maven 3 (some documents suggests Maven2 but in my case, there was an error when I used Maven2)
+3. Maven 3
 4. Maven installed to netbeans (http://wiki.netbeans.org/Maven)
 
 ### Procedures
