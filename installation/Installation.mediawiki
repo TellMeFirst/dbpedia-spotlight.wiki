@@ -5,8 +5,8 @@ You can run [http://spotlight.dbpedia.org DBpedia Spotlight] from the comfort of
 * '''Ubuntu'''/Debian package. We are also starting to share our downloads as debian packages so that anybody can just install DBpedia Spotlight directly from apt-get, Synaptic or their favorite package manager. See:[[Debian-Package-Installation:-How-To]]
 
 We distribute a small amount of data along with source code, so that you can just download and test the tool immediately. However, if you would like to run a complete version of the service, please check the links below.
-*Lucene:  you will need to [[Downloads|download]] some larger datasets (spotter dictionary, spotter selectors, disambiguation index, dbpedia resource types, etc.) 
-*Statistical: [http://spotlight.sztaki.hu/downloads/](http://spotlight.sztaki.hu/downloads/)
+*'''Lucene''':  you will need to [[Downloads|download]] some larger datasets (spotter dictionary, spotter selectors, disambiguation index, dbpedia resource types, etc.) 
+*'''Statistical''': [http://spotlight.sztaki.hu/downloads/](http://spotlight.sztaki.hu/downloads/)
 
 If you would like to run DBpedia Spotlight form an IDE, please see:
 * [[Setting-up-IntelliJ-IDEA]] (preferred for the Scala plugin maturity)
