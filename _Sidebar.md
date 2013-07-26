@@ -26,6 +26,7 @@
 
 **Statistical**
 - [Introduction][introduction-statistical]
+- [Downloads][http://spotlight.sztaki.hu/downloads]
 - Architecture
 - [Internacionalization][Internacionalization-statistical]
 - [Web service parameters  / API][statistical-web-service-parameters]
