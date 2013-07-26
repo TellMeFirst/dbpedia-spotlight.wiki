@@ -14,7 +14,7 @@ This page gives an introduction on how to use the DBpedia Spotlight Web Service.
 
 ## Annotate 
 
-[[Annotation]]: runs spotting and disambiguation. Takes text as input, recognizes entities/concepts to annotate and chooses an identifier for each recognized entity/concept given the context.
+**Annotation**: runs spotting and disambiguation. Takes text as input, recognizes entities/concepts to annotate and chooses an identifier for each recognized entity/concept given the context.
 
 **Supported types (POST/GET):** XML, JSON, HTML, RDFa, NIF
 
