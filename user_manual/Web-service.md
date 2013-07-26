@@ -1,24 +1,24 @@
 This page gives an introduction on how to use the DBpedia Spotlight Web Service. The available service endpoints are listed below and described in more details in the [[User's Manual]].
 
-#### Spotting 
+## Spotting 
 
 [[Spotting]] : takes text as input and recognizes entities/concepts to annotate. Several spotting techniques are available, such as dictionary lookup and Named Entity Recognition (NER). 
 
 **Supported types (POST/GET):** XML, JSON, NIF
 
-#### Disambiguate 
+## Disambiguate 
 
 [[Disambiguation]]: takes spotted text input, where entities/concepts have already been recognized and marked as wiki markup or xml. Chooses an identifier for each recognized entity/concept given the context. 
 
 **Supported types (POST/GET):**XML, JSON, HTML, RDFa, NIF
 
-#### Annotate 
+## Annotate 
 
 [[Annotation]]: runs spotting and disambiguation. Takes text as input, recognizes entities/concepts to annotate and chooses an identifier for each recognized entity/concept given the context.
 
 **Supported types (POST/GET):** XML, JSON, HTML, RDFa, NIF
 
-#### Candidates
+## Candidates
 
 Similar to annotate, but returns a ranked list of candidates instead of deciding on one. These list contains some properties as described below:
 
@@ -30,13 +30,13 @@ Similar to annotate, but returns a ranked list of candidates instead of deciding
 
 **Supported types (POST/GET):**XML, JSON
 
-#### Feedback
+## Feedback
 
 In development
 
 **Supported types (POST/GET):**XML
 
-#### Examples 
+## Examples 
 
 
 **Example 1: Simple request**
@@ -74,4 +74,4 @@ curl http://spotlight.dbpedia.org/rest/annotate \
 
 **Notice**: Due to system resources restrictions, for this demo we only use the first 2000 results returned for each query (default for the public DBpedia SPARQL endpoint). However you are welcome to download the software+data and install in your server for real world use cases.
 
-**Attention**: Make sure to encode your SPARQL query before adding it as the value of the //&sparql// parameter - see [java.net.URLEncoder.encode()](http://download.oracle.com/javase/6/docs/api/java/net/URLEncoder.html).
+**Attention**: Make sure to encode your SPARQL query before adding it as the value of the ``&sparql`` parameter - see [java.net.URLEncoder.encode()](http://download.oracle.com/javase/6/docs/api/java/net/URLEncoder.html).
