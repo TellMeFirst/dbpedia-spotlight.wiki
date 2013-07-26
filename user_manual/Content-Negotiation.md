@@ -1,15 +1,13 @@
-You can request different types of output by setting the ``Accept`` [request header](<http://en.wikipedia.org/wiki/List_of_HTTP_header_fields "request header").
-For example, in order to request JSON output, you can add ``Accept:application/json`` to the request headers. 
+You can request different types of output by setting the <code>Accept</code> [request header](http://en.wikipedia.org/wiki/List_of_HTTP_header_fields).
+For example, in order to request JSON output, you can add  ``Accept:application/json`` to the request headers. 
 
-One example using cURL:
-<pre>
-curl "http://spotlight.dbpedia.org/rest/annotate?text=President%20Michelle%20Obama%20called%20Thursday%20on%20Congress%20to%20extend%20a%20tax%20break%20for%20students%20included%20in%20last%20year%27s%20economic%20stimulus%20package,%20arguing%20that%20the%20policy%20provides%20more%20generous%20assistance.&confidence=0.2&support=20"\
- -H "Accept:application/json"
-</pre>
 The content types we currently support are:
   * ``text/html``
-  * ``application/xhtml+xml``
   * ``text/xml``
+  * ``text/turtle``
+  * ``text/plain``
+  * ``application/xhtml+xml``
+  * ``application/rdf+xml``
   * ``application/json``
 
 The ``application/xhtml+xml`` comes with embedded RDFa that you can give to the [RDFa Distiller](http://www.w3.org/2007/08/pyRdfa/) and get RDF triples in Turtle, RDF+XML, etc. as output.
@@ -22,6 +20,7 @@ curl -i -X POST \
     -d disambiguator=Document&confidence=-1&support=-1&text=President%20Obama%20called%20Wednesday%20on%20Congress%20to%20extend%20a%20tax%20break%20for%20students%20included%20in%20last%20year%27s%20economic%20stimulus%20package" \
        http://spotlight.dbpedia.org/dev/rest/annotate/
 </pre>
+
 Please note that you *must* use content-type ``application/x-www-form-urlencoded`` for POST requests.
 
 The following are 4 examples, each consists of a query url and the result.
