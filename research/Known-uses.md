@@ -39,6 +39,8 @@ More from Google Scholar:
 [citations to ISEM2011 paper](http://scholar.google.com/scholar?cites=2620648894488692818&as_sdt=2005&sciodt=0,5)
 
 ## Videos
+  * [LOD2 Webinar Series - DBpedia Spotlight] (http://www.youtube.com/watch?v=dfBs5WPvChE) at LOD2 Webinar Series,  Feb 27, 2013 by Pablo Mendes.
+  * [Kno.e.sis Talk - DBpedia Spotlight] (http://www.youtube.com/watch?v=khbdF1PpPcI) at Kno.e.sis, Sep 11, 2012 by Pablo Mendes.
   * [Named Entity statistics using Apache Pig](http://vimeo.com/45123391) at [Berlin Buzzwords](http://berlinbuzzwords.de/), June 4-5th 2012, by our very own Max Jakob.
   * [Knowledge-Based Application Design Patterns](http://www.youtube.com/watch?v=pGtrs_SqZOU&t=13m16s). Google IO 2012 [Talk](http://io12-knowledge.appspot.com/#20) by Shawn Simister.
 
