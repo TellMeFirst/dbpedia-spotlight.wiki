@@ -26,7 +26,7 @@
 
 **Statistical**
 - [Introduction][introduction-statistical]
-- [Downloads][http://spotlight.sztaki.hu/downloads]
+- [Downloads][statdownloads]
 - Architecture
 - [Internacionalization][Internacionalization-statistical]
 - [Web service parameters  / API][statistical-web-service-parameters]
@@ -91,8 +91,7 @@
 [a-simple-howto-for-collective-disambiguation]: https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/A-simple-HowTo-for-collective-disambiguation "A-simple-HowTo-for-collective-disambiguation"
 [web-application]: http://spotlight.dbpedia.org/demo/ "Demo"
 [contributing]: https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Contributing "Contributing"
-
-
+[statdownloads]: http://spotlight.sztaki.hu/downloads
 
 
 
