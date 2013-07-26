@@ -2,15 +2,19 @@
 
 We offer three basic functions: Annotate, Disambiguate and Candidates (Best K). They can be accessed from a Scala/Java API, REST Web Service and from a user interface on the Web (HTML/Javascript). For the Scala/Java API, there are a number of configuration parameters that can be used to instruct the annotation and disambiguation functions. The classes DefaultAnnotator, DefaultDisambiguator and DefaultParagraphDisambiguator offer the configuration that we found to provide the best results. The configuration interface offers ways to control the quality of the output of the two above tasks.
 
-## Architecture
+## Architecture / Endpoints
 
 DBpedia Spotlight has two approaches:
 
  - Lucene (+ Lingpipe) as described in [DBpedia Spotlight: Shedding Light on the Web of
-Documents] (http://www.wiwiss.fu-berlin.de/en/institute/pwo/bizer/research/publications/Mendes-Jakob-GarciaSilva-Bizer-DBpediaSpotlight-ISEM2011.pdf). 
+Documents] (http://www.wiwiss.fu-berlin.de/en/institute/pwo/bizer/research/publications/Mendes-Jakob-GarciaSilva-Bizer-DBpediaSpotlight-ISEM2011.pdf).
+
+      * Endpoint: [English] http://spotlight.dbpedia.org/rest/ 
 
  - Statiscal(JDBM) as described in [Improving Efﬁciency and Accuracy in
 Multilingual Entity Extraction](http://jodaiber.de/doc/entity.pdf)
+
+      * Endpoint: [English] http://spotlight.sztaki.hu:2222/rest 
 
 ## Programmatic usage
 
