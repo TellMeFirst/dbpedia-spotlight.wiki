@@ -5,8 +5,10 @@
 **Installation** 
 
 - [Installation][installation]
+- [Debian package][[debian-how-to]
 - [Run from a JAR][run-from-jar]
 - [Build from Source with Maven][build-from-source-with-maven]
+
 
 _Tools_
 
@@ -14,7 +16,7 @@ _Tools_
 - [Eclipse][setting-up-eclipse]
 - [NetBeans][setting-up-netbeans]
 
-
+[debian-how-to]:https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Debian-Package-Installation%3A-How-To "Debian How to"
 [build-from-source-with-maven]:https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Build-from-Source-with-Maven "Build from Source with Maven"
 [home]: https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki "Home"
 [setting-up-netbeans]: https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Setting-up-Netbeans "Setting-up Netbeans"
