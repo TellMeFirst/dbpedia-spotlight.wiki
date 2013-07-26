@@ -6,8 +6,8 @@
 
 - [Introduction][introduction]
 - [Glossary][glossary]
+- [User's manual][users_manual]
 - [Web application][web-application]
-- [Web service / API][webservice]
 - [Installation][installation]
 - [Internacionalization][internacionalization]
 - [Licenses][licenses]
@@ -37,6 +37,7 @@
 - [How to contribute][contributing]
 - [Google Summer of Code - GSoC][gsoc-2012-about]
 
+[users-manual]: https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/User's-manual "User's manual"
 [lucene-architecture]:https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Lucene---Architecture "Luceene Architecture"
 [gsoc-2012-about]: https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/GSoC2012 "GSoC2012 About"
 [home]: https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki "Home"
