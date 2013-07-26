@@ -2,8 +2,8 @@ Last update: May, 23. 2013
 
 ### NLP tools 
 
-| Library        | Description           | Spotlight version  |  Current version | License | Runtime Dependencies
-| -------------- |:---------------------:| ------------------:| ----------------:| -------:|-------:|
+| Library        | Description           | Spotlight version  |  Current version | License 
+| -------------- |:---------------------:| ------------------:| ----------------:| -------:
 |[Apache OpenNLP](http://opennlp.apache.org/)|Apache OpenNLP library is a machine learning based toolkit for the processing of natural language text|1.5.2|1.5.3|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
 | [LingPipe](http://alias-i.com/lingpipe/index.html)|A tool kit for processing text using computational linguistics|4.1|4.1|[Alias-i License](http://alias-i.com/lingpipe/web/licensing.html)
 |[Maxent OpenNLP](http://maxent.sourceforge.net/about.html)|Maximum entropy modeling is a framework for integrating information from many heterogeneous information sources for classification|3.0|3.0|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html) / [LGPL v.2](http://www.gnu.org/licenses/lgpl-2.1.html)
@@ -12,24 +12,24 @@ Last update: May, 23. 2013
 
 ### Machine learning tools
 
-| Library        | Description           | Spotlight version  |  Current version | License |Runtime Dependencies
-| -------------- |:---------------------:| ------------------:| ----------------:| -------:|-------:|
+| Library        | Description           | Spotlight version  |  Current version | License 
+| -------------- |:---------------------:| ------------------:| ----------------:| -------:
 |[Weka](http://www.cs.waikato.ac.nz/ml/weka/)|A collection of machine learning algorithms for data mining tasks that contains tools for data pre-processing, classification, regression, clustering, association rules, and visualization|3.7.3|3.7.8|[GPL](http://www.gnu.org/copyleft/gpl.html)
 
 
 
 ### WEB
 
-| Library        | Description           | Spotlight version  |  Current version | License |Runtime Dependencies
-| -------------- |:---------------------:| ------------------:| ----------------:| -------:|-------:|
+| Library        | Description           | Spotlight version  |  Current version | License 
+| -------------- |:---------------------:| ------------------:| ----------------:| -------:
 |[Grizzly](https://grizzly.java.net/)|Grizzlys goal is to help developers to build scalable and robust servers using NIO as well as offering extended framework components: Web Framework (HTTP/S), WebSocket, Comet, and more|1.9.48|2.3.2|[CDDL v.1.1](https://grizzly.java.net/license.html)
 |[Jersey(CLient/Grizzly/Bundle/Server)](https://jersey.java.net/)|Jersey is the open source, production quality, JAX-RS (JSR 311) Reference Implementation for building RESTful Web services|1.10|2.0-m12|[CDDL/GPL v.1.1](https://glassfish.java.net/public/CDDL+GPL_1_1.html)
 
 
 ### Search Engine / Backend tools 
 
-| Library        | Description           | Spotlight version  |  Current version | License |Runtime Dependencies
-| -------------- |:---------------------:| ------------------:| ----------------:| -------:|-------:|
+| Library        | Description           | Spotlight version  |  Current version | License 
+| -------------- |:---------------------:| ------------------:| ----------------:| -------:
 |[Cloud9](http://lintool.github.io/Cloud9/)|A collection of Hadoop tools that tries to make working with big data a bit easier|SNAPSHOT|1.4.14|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
 |[Fastutil](http://fastutil.di.unimi.it/)|Providing type-specific maps, sets, lists and queues with a small memory footprint and fast access and insertion|6.3|6.5.4|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
 |[HSQLDB](http://hsqldb.org/)|HSQLDB (HyperSQL DataBase) is a SQL relational database engine written in Java that offers a small, fast multithreaded and transactional database engine with in-memory and disk-based tables and supports embedded and server modes|1.8.0.1|2.2.9|[HSQLDB License](http://hsqldb.org/web/hsqlLicense.html)
@@ -41,9 +41,8 @@ Last update: May, 23. 2013
 
 ### Parsing tools 
 
-| Library        | Description           | Spotlight version  |  Current version | License | Runtime Dependencies
-| -------------- |:---------------------:| ------------------:| ----------------:| -------:| -----------:|
-|[Apache Any23](http://any23.apache.org/)|Anything To Triples (any23) is a library, a web service and a command line tool that extracts structured data in RDF format from a variety of Web documents|0.7.0-incubating| 0.7.1-SNAPSHOT|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
+| Library        | Description           | Spotlight version  |  Current version | License 
+| -------------- |:---------------------:| ------------------:| ----------------:| -------:
 |[Boilerpipe](http://code.google.com/p/boilerpipe/)|boilerpipe library provides algorithms to detect and remove the surplus "clutter" (boilerplate, templates) around the main textual content of a web page|1.1.0|1.2.0|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
 |[Jackson JSON Processor](http://jackson.codehaus.org/)|JSON processor (JSON parser + JSON generator) written in Java|1.9.8|2.2|[LGPL v.2](http://www.gnu.org/licenses/lgpl-2.1.html)
 |[Jericho HTML Parser](http://jericho.htmlparser.net/docs/index.html)|Jericho HTML Parser is a java library allowing analysis and manipulation of parts of an HTML document, including server-side tags, while reproducing verbatim any unrecognised or invalid HTML|3.1|3.2|[EPL v1.0 ](http://www.eclipse.org/legal/epl-v10.html)/[LGPL v.2](http://www.gnu.org/licenses/lgpl-2.1.html)
@@ -64,21 +63,21 @@ Last update: May, 23. 2013
 
 ### Logging tools
 
-| Library        | Description           | Spotlight version  |  Current version | License |Runtime Dependencies
-| -------------- |:---------------------:| ------------------:| ----------------:| -------:|-------:|
+| Library        | Description           | Spotlight version  |  Current version | License 
+| -------------- |:---------------------:| ------------------:| ----------------:| -------:
 | [Log4j](http://logging.apache.org/log4j)|Apache log4j is a Java-based logging utility.|1.2.16|2.x|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
 
 ### Testing tools 
 
-| Library        | Description           | Spotlight version  |  Current version | License |Runtime Dependencies
-| -------------- |:---------------------:| ------------------:| ----------------:| -------:|-------:|
+| Library        | Description           | Spotlight version  |  Current version | License 
+| -------------- |:---------------------:| ------------------:| ----------------:| -------:
 |[JUnit](http://junit.org/)           | Unit testing framework for Java                      | 4.8.2              | 4.11             | [CPL-1.0](https://github.com/junit-team/junit/blob/master/LICENSE.txt)|
 |[ScalaTest](http://www.scalatest.org/)       | Unit testing framework for Scala |2.0.M4|2.0.M5b|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
 
 ### Miscellaneous tools
 
-| Library        | Description           | Spotlight version  |  Current version | License |Runtime Dependencies
-| -------------- |:---------------------:| ------------------:| ----------------:| -------:|-------:|
+| Library        | Description           | Spotlight version  |  Current version | License 
+| -------------- |:---------------------:| ------------------:| ----------------:| -------:
 |[Akka actor](http://akka.io/)|Process messages asynchronously using an event-driven receive loop|2.0.5|2.1.4|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
 |[Apache Commons Codec](http://commons.apache.org/proper/commons-codec/)|Apache Commons Codec (TM) software provides implementations of common encoders and decoders such as Base64, Hex, Phonetic and URLs|1.6|1.8|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
 |[Apache Commons Compress](http://commons.apache.org/proper/commons-io/)|Apache Commons Compress library defines an API for working with ar, cpio, Unix dump, tar, zip, gzip, XZ, Pack200 and bzip2 files|1.4.1|1.5|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
@@ -92,9 +91,3 @@ Last update: May, 23. 2013
 |[Paranamer](http://paranamer.codehaus.org/)|It is a library that allows the parameter names of non-private methods and constructors to be accessed at runtime (Reflection)|2.3|2.3|[BSD-3-Clause](http://opensource.org/licenses/BSD-3-Clause)|
 |[ScalaJ](https://github.com/scalaj/scalaj-collection)|A library for converting between Java and Scala collections|1.2|1.2|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
 |[Scalaz](https://github.com/scalaz/scalaz)|It provides purely functional data structures to complement those from the Scala standard library. It defines a set of foundational type classes (e.g. Functor, Monad) and corresponding instances for a large number of data structure|6.0.4|7.0.0|[Scalaz license](https://github.com/scalaz/scalaz/blob/scalaz-seven/etc/LICENCE)
-
-
-
-
-
-
