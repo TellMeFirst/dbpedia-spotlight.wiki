@@ -9,6 +9,7 @@ We distribute a small amount of data along with source code, so that you can jus
 If you would like to run DBpedia Spotlight form an IDE, please see:
 * [[Setting-up-IntelliJ-IDEA]] (preferred for the Scala plugin maturity)
 * [[Setting-up-eclipse]]
+* [[Setting-up-Netbeans]]
 
 DBpedia Spotlight can also be used with other datasets, your own text, in custom domains, etc. This will require that you rebuild the models using our [https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Data-generation-manual Data Generation] pipeline.
 
