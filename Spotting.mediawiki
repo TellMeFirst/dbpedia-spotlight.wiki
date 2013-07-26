@@ -68,22 +68,3 @@ http://spotlight.dbpedia.org/rest/annotate?spotter=SpotXmlParser&text=<annotatio
 
 ```
 
-== Citation ==
-
-The publication below describes and evaluates some of the phrase recognition implementations in DBpedia Spotlight:
-
-```bibtex
-@InProceedings{MENDES12.545,
-  author = {Pablo N. Mendes and Joachim Daiber and Rohana Rajapakse and Felix Sasaki and Christian Bizer},
-  title = {Evaluating the Impact of Phrase Recognition on Concept Tagging},
-  booktitle = {Proceedings of the Eight International Conference on Language Resources and Evaluation (LREC'12)},
-  year = {2012},
-  month = {may},
-  date = {23-25},
-  address = {Istanbul, Turkey},
-  editor = {Nicoletta Calzolari (Conference Chair) and Khalid Choukri and Thierry Declerck and Mehmet Uğur Doğan and Bente Maegaard and Joseph Mariani and Jan Odijk and Stelios Piperidis},
-  publisher = {European Language Resources Association (ELRA)},
-  isbn = {978-2-9517408-7-7},
-  language = {english}
- }
-```
