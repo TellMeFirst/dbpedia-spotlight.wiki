@@ -161,6 +161,29 @@ TODO:
 2. Extract mentions directly from HTMLHighlighter output in pignlproc. The current extracted mentions provided by UMass is not good enough.
 
 July 25-26
+
+* Extract articleText from full context dataset
+* get NR counts from articleText
+* Build a model and evaluate the result
+
+It took a lot of time and memory when using diskIntensiveNgram but it became better after using MemoryIntensiveNgram(about half an hours to process 1% dataset in one machine). But the result is still bad(recall is still too low). I think the reason is that the training size is too small and most surfaceForms in test set cannot be found in the model.
+
+         ********************
+         Corpus: AnnotatedTextSource
+         Number of occs: 1523 (original), 1523 (processed)
+         Disambiguator: Database-backed 2 Step disambiguator (GenerativeContextSimilarity,UnweightedMixture[P(e),P(c|e),P(s|e)])
+         Correct URI not found = 494 / 1523 = 0.324
+         Accuracy = 914 / 1523 = 0.600
+         Global MRR: 0.19239949179876756
+         Elapsed time: 16 sec
+         ********************
+         SpotterWrapper[OpenNLPSpotter] and corpus AnnotatedTextSource
+                    | actual Y  | actual N
+         expected Y |   458     |    12122
+         expected N |   615     |    N/A
+         precision: 0.426841  recall: 0.036407
+         --------------------------------
+
 TODO:
 
-1. some wikipedia link format is incorrect, such as http://en.wikipedia.org/CDE,http://en.wikipedia.org/wik/Haganah.
+1. some wikipedia link format is incorrect, such as http://en.wikipedia.org/CDE and http://en.wikipedia.org/wik/Haganah.
