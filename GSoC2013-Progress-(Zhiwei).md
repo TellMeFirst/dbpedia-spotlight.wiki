@@ -159,3 +159,8 @@ TODO:
 1. Use Boilerpipe HTMLHighlighter to process the wikilink full content dataset and output the pages into  clean html compressed in bz2. I have tried this on a small subset of size 895Mb and the output size is about 183Mb and almost all useful information is preserved.
 
 2. Extract mentions directly from HTMLHighlighter output in pignlproc. The current extracted mentions provided by UMass is not good enough.
+
+July 25-26
+TODO:
+
+1. some wikipedia link format is incorrect, such as http://en.wikipedia.org/CDE,http://en.wikipedia.org/wik/Haganah.
