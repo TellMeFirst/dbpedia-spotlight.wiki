@@ -19,12 +19,14 @@
 
 **Lucene**
 - [Introduction][introduction-lucene]
+- [Architecture][lucene-architecture]
 - [Internacionalization][internacionalization-lucene]
 - [Web service parameters / API][lucene-web-service-parameters]
 
 
 **Statistical**
 - [Introduction][introduction-statistical]
+- Architecture
 - [Internacionalization][Internacionalization-statistical]
 - [Web service parameters  / API][statistical-web-service-parameters]
 
@@ -34,7 +36,7 @@
 - [How to contribute][contributing]
 - [Google Summer of Code - GSoC][gsoc-2012-about]
 
-
+[lucene-architecture]:https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Lucene---Architecture "Luceene Architecture"
 [gsoc-2012-about]: https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/GSoC2012 "GSoC2012 About"
 [home]: https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki "Home"
 [acknowledgements]: https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Acknowledgements "Acknowledgements"
