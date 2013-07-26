@@ -2,13 +2,13 @@ This page gives an introduction on how to use the DBpedia Spotlight Web Service.
 
 ## Spotting 
 
-[[Spotting]] : takes text as input and recognizes entities/concepts to annotate. Several spotting techniques are available, such as dictionary lookup and Named Entity Recognition (NER). 
+**Spotting** : takes text as input and recognizes entities/concepts to annotate. Several spotting techniques are available, such as dictionary lookup and Named Entity Recognition (NER). 
 
 **Supported types (POST/GET):** XML, JSON, NIF
 
 ## Disambiguate 
 
-[[Disambiguation]]: takes spotted text input, where entities/concepts have already been recognized and marked as wiki markup or xml. Chooses an identifier for each recognized entity/concept given the context. 
+**Disambiguation**: takes spotted text input, where entities/concepts have already been recognized and marked as wiki markup or xml. Chooses an identifier for each recognized entity/concept given the context. 
 
 **Supported types (POST/GET):**XML, JSON, HTML, RDFa, NIF
 
