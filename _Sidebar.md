@@ -28,7 +28,7 @@
 **Statistical**
 - [Introduction][introduction-statistical]
 - [Downloads][statdownloads]
-- Architecture
+- [Architecture][statarchitecture]
 - [Internacionalization][Internacionalization-statistical]
 - [Web service parameters  / API][statistical-web-service-parameters]
 
@@ -95,6 +95,7 @@
 [contributing]: https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Contributing "Contributing"
 [statdownloads]: http://spotlight.sztaki.hu/downloads "Downloads"
 [lucenedownloads]: https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Downloads "Downloads"
+[statarchitecture]: https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Statistical-Architecture "Architecture"
 
 
 
