@@ -1,4 +1,4 @@
-**Statistical 
+##Statistical 
 
 If you use this work in your research, please cite:
 
@@ -14,7 +14,7 @@ Joachim Daiber, Max Jakob, Chris Hokamp, Pablo N. Mendes [Improving Efficiency a
 }
 ```
 
-**Lucene
+##Lucene
 
 If you use this work on your research, please cite:
 
