@@ -19,6 +19,7 @@
 
 **Lucene**
 - [Introduction][introduction-lucene]
+- [Downloads][lucenedownloads]
 - [Architecture][lucene-architecture]
 - [Internacionalization][internacionalization-lucene]
 - [Web service parameters / API][lucene-web-service-parameters]
@@ -92,7 +93,8 @@
 [a-simple-howto-for-collective-disambiguation]: https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/A-simple-HowTo-for-collective-disambiguation "A-simple-HowTo-for-collective-disambiguation"
 [web-application]: http://spotlight.dbpedia.org/demo/ "Demo"
 [contributing]: https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Contributing "Contributing"
-[statdownloads]: http://spotlight.sztaki.hu/downloads
+[statdownloads]: http://spotlight.sztaki.hu/downloads ""
+[lucenedownloads]:https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Downloads
 
 
 
