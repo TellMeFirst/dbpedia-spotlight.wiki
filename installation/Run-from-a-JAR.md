@@ -8,12 +8,23 @@ Requirements
 
 The commands below will help you to obtain a pre-packaged lightweight deployment to get you started.
 
+**Lucene**:
+    
     wget http://spotlight.dbpedia.org/download/release-0.6/dbpedia-spotlight-quickstart-0.6.5.zip
     unzip dbpedia-spotlight-quickstart-0.6.5.zip
     cd dbpedia-spotlight-quickstart-0.6.5/
     ./run.sh
 
 Older jars are downloadable from: https://github.com/dbpedia-spotlight/dbpedia-spotlight/downloads
+
+**Statistical**:
+   
+    
+     wget http://spotlight.sztaki.hu/downloads/en.tar.gz
+     wget http://spotlight.sztaki.hu/downloads/dbpedia-spotlight.jar
+     tar xvf en.tar.gz 
+     java -jar dbpedia-spotlight.jar /data/spotlight/en/model_en http://localhost:2222/rest
+
 
 ## Test your installation
 
@@ -26,22 +37,12 @@ curl http://localhost:2222/rest/annotate \
   --data "support=0"
 </pre>
 
-The expected output is:
-
-```xml
-<?xml version="1.0" encoding="utf-8"?>
-<Annotation text="Brazilian state-run giant oil company Petrobras signed a three-year technology and research cooperation agreement with oil service provider Halliburton." confidence="0.0" support="0" types="" sparql="" policy="whitelist">
-<Resources>
-<Resource URI="http://dbpedia.org/resource/Oil" support="803" types="" surfaceForm="oil" offset="26" similarityScore="0.15887564420700073" percentageOfSecondRank="0.4260831775459005"/>
-<Resource URI="http://dbpedia.org/resource/Company" support="427" types="" surfaceForm="company" offset="30" similarityScore="0.1529768407344818" percentageOfSecondRank="0.6243390626744211"/>
-<Resource URI="http://dbpedia.org/resource/Oil" support="803" types="" surfaceForm="oil" offset="119" similarityScore="0.15887564420700073" percentageOfSecondRank="0.4260831775459005"/>
-</Resources>
-</Annotation>
-```
 
 Now you can study more about how to call your newly installed [Web Service](Web-service), which parameters are accepted, etc. [here](Web-service).
 
 ## Upgrade your models
+
+**Lucene**:
 
 The files you've downloaded above contain only a very small subset of the DBpedia resources. They are used to demonstrate DBpedia Spotlight in a lightweight environment. Please see our [[Downloads]] for more information on other alternatives that are more useful in real world scenarios. See below one example.
 
@@ -61,3 +62,7 @@ Now obtain new copies with larger models:
     mv surface_forms-Wikipedia-TitRedDis.uriThresh75.tsv.spotterDictionary spotter.dict
 
 If you are using the largest spotter dict, you may need to increase the java heap space -- e.g. -Xmx10G in your command line.
+
+**Statistical**:
+
+We offer only the complete model with this option. You can download the newest models from  http://spotlight.sztaki.hu/downloads/.
