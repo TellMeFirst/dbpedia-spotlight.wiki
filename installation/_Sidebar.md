@@ -6,6 +6,7 @@
 
 - [Installation][installation]
 - [Run from a JAR][run-from-jar]
+- [Build from Source with Maven][build-from-source-with-maven]
 
 _Tools_
 
@@ -14,7 +15,7 @@ _Tools_
 - [NetBeans][setting-up-netbeans]
 
 
-
+[build-from-source-with-maven]:https://github.com/dbpedia-spotlight/dbpedia-spotlight/Build-from-Source-with-Maven "Build from Source with Maven"
 [home]: https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki "Home"
 [setting-up-netbeans]: https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Setting-up-Netbeans "Setting-up Netbeans"
 [setting-up-intellij]: https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Setting-up-IntelliJ-IDEA "Setting-up IntelliJ IDEA"
