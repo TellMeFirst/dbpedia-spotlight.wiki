@@ -9,12 +9,25 @@ DBpedia Spotlight has two approaches:
  - Lucene (+ Lingpipe) as described in [DBpedia Spotlight: Shedding Light on the Web of
 Documents] (http://www.wiwiss.fu-berlin.de/en/institute/pwo/bizer/research/publications/Mendes-Jakob-GarciaSilva-Bizer-DBpediaSpotlight-ISEM2011.pdf).
 
-      * **Endpoint**: [English] http://spotlight.dbpedia.org/rest/ 
+      * **Endpoints**: 
+               
+                 * English - http://spotlight.dbpedia.org/rest/ 
 
  - Statiscal(JDBM) as described in [Improving Efﬁciency and Accuracy in
 Multilingual Entity Extraction](http://jodaiber.de/doc/entity.pdf)
 
-      * **Endpoint**: [English] http://spotlight.sztaki.hu:2222/rest 
+      * **Endpoints**:  
+ 
+                * English - http://spotlight.sztaki.hu:2222/rest 
+                * Dutch - http://nl.dbpedia.org/spotlight/rest
+                * French - http://spotlight.sztaki.hu:2225/rest
+                * German - http://de.dbpedia.org/spotlight/rest
+                * Hungarian - http://spotlight.sztaki.hu:2229/rest
+                * Italian - http://spotlight.sztaki.hu:2230/rest
+                * Portuguese - http://spotlight.sztaki.hu:2228/rest
+                * Rusian - http://spotlight.sztaki.hu:2227/rest
+                * Spanish - http://spotlight.sztaki.hu:2231/rest
+                * Turkish - http://spotlight.sztaki.hu:2235/rest
 
 ## Programmatic usage
 
