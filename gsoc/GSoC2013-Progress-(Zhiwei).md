@@ -187,3 +187,14 @@ It took a lot of time and memory when using diskIntensiveNgram but it became bet
 TODO:
 
 1. some wikipedia link format is incorrect, such as http://en.wikipedia.org/CDE and http://en.wikipedia.org/wik/Haganah.
+
+July 27- August 2
+
+* split test set from wikilink dataset
+
+in process：
+* train a better model by using more traing data 
+* evaluate my model using wikilink test set
+* rewrite wikilink.pig code, remove duplicate code.
+* prepare mid-term evaluation
+* write documents for my code
