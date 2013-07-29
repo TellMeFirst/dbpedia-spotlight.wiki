@@ -126,3 +126,25 @@ In this project, I am going to implement the entity-topic model[1] for entity li
 *Learn breeze library from scalanlp. Implement the [GlobalCounter.scala](https://github.com/forrestgithub/dbpedia-spotlight/blob/c911b1e54ba079cad58c8badb42a557a19efe8d2/core/src/main/scala/org/dbpedia/spotlight/db/entityTopic/GlobalCounter.scala) by CSCMatrix from breeze.
 
 *TODO: Debug the gibbs sampling process. 
+
+
+###July 21, 2013
+Implement the [inference algorithm](https://github.com/forrestgithub/dbpedia-spotlight/blob/entitytopic/core/src/main/scala/org/dbpedia/spotlight/db/entityTopic/EntityTopicModel.scala)(i.e., entity topic model based disambiguator).
+
+###July 28, 2013
+*Debug training/inference code. 
+
+*Modify [document initialization code](https://github.com/forrestgithub/dbpedia-spotlight/blob/entitytopic/core/src/main/scala/org/dbpedia/spotlight/db/entityTopic/DocumentInitializer.scala) to support multi-threading.
+
+*Write evaluation code.
+
+###Midterm Evaluation
+#### Have Done
+* Finished entity topic model on a single machine, including global knowledge training and disambiguating for a new document.
+* Currently, the major problem is the efficiency of the global knowledge training. Although I implemented a multi-threading DocumentInitializer.scala, it is restricted by the Tokenizer(opennlp_parallel=1). Consequently, It took about 1-2 min to initialize one Wiki article. 
+
+#### TODO. 
+* Tune the DocumentInitializer.scala, Train and Test on the whole Dutch dataset(One week); 
+* If the efficiency is not acceptable, I would adapt the training algorithm onto hadoop(3 weeks). Since Wiki articles are initialized separately, the DocumentInitializer can be conducted by mappers individually. After that we got the initialized documents and global counters. To update documents' assignments and global counters(i.e., global knowledge), we do multiple map-reduce jobs. For each job, a set of mappers apply the gibbs sampling to update documents' assignments and global counters; One reducer averages the global counters. The global counters of the final job is saved as global knowledge.
+* If the efficiency is acceptable, I will test the English Wiki dataset.(1-2 weeks)
+* Clean the code; Documentation. (1 week).
