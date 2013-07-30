@@ -1,18 +1,14 @@
-## Netbeans installation instructions
+for developing DBpedia Spotlight
 
-In this installation, I used Netbeans to modify both java and scala code, build individual modules (Core, Evaluation, Indexing, RESTful API), and to package Spotlight as a standalone jar.
+##Download NetBeans
+Download NetBeans here: https://netbeans.org/downloads/
+It is recommended that you download the full version.
 
-Note: Netbeans seem to yet to handle java and scala together (at least in this scenario. If any of you found solutions please tell us) so don't bother on the error messages/indicators that the IDE displays. 
+##Set up Maven
+NetBeans includes full Maven support and already has an embeded Maven installation. Although unlikely, it is possible that its version is not the one required to build Spotlight's source code. In this case, you must download and install Maven 3 and set NetBeans to use it. To do this, click Tools > Options > Java > Maven and set the Maven Home path.
 
-### Requirements (What I used in my setup)
-1. Java 1.6.0 
-2. Netbeans IDE 7.2.1
-3. Maven 3
-4. Maven installed to netbeans (http://wiki.netbeans.org/Maven)
+##Importing the Project
+After downloading Spotlight's source code, to import the project into NetBeans simply click File > Open Project and find the Spotlight project's root directory.
 
-### Procedures
-1. Checkout the latest mavenized project from spotlight repository (https://github.com/dbpedia-spotlight/dbpedia-spotlight/).
-2. From netbeans, choose File -> New Project -> Maven -> Project with existing Pom
-3. Navigate to the Spotlight root directory and open the root project
-4. Once the root and dependency projects are open, you can now start doing your own stuff and remember to use maven in building your projects (ie. (project) -> right click -> Custom -> Goals..) 
-5.  And oh, you can also use this approach to run the test cases. Happy Coding!
+##Building the Project
+To build the project, right-click the Spotlight project in the Projects list and click Build. It should resolve all Maven dependencies. In case it does not, the project ought to be built with Maven outside NetBeans. If you don't know how to do that, you can learn here: https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Build-from-Source-with-Maven
