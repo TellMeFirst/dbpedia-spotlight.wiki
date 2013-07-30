@@ -4,6 +4,9 @@ for developing DBpedia Spotlight
 Download NetBeans here: https://netbeans.org/downloads/
 It is recommended that you download the full version.
 
+##Download Scala Plug-ins
+To download the Scala plug-ins that you need, click Tools > Plugins > Available Plugins and type Scala in the search box. Then, select all results and click Install.
+
 ##Set up Maven
 NetBeans includes full Maven support and already has an embeded Maven installation. Although unlikely, it is possible that its version is not the one required to build Spotlight's source code. In this case, you must download and install Maven 3 and set NetBeans to use it. To do this, click Tools > Options > Java > Maven and set the Maven Home path.
 
