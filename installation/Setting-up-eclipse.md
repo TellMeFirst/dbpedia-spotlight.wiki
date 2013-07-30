@@ -1,7 +1,7 @@
 for developing DBpedia Spotlight.
 
 ## Download Eclipse
-Download Eclipse with scala worksheet and all the necessary plug-ins pre-installed, here: http://scala-ide.org/download/current.html
+Download Eclipse with scala worksheet and all the necessary plug-ins pre-installed, here: http://scala-ide.org/download/sdk.html
 
 ## Set up Maven
 The Eclipse version you downloaded already has an embeded maven installation. However, if its version is not the one required to build Spotlight's source code, you must download and install Maven 3. After that, open Eclipse, and set which Maven you will use at Window > Preferences > Maven > Installations > Add. Here, you must select the Maven 3 root directory (the one downloaded and installed by you). There is no need to set any environment variables.
