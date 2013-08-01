@@ -191,10 +191,9 @@ TODO:
 July 27- August 2
 
 * split test set from wikilink dataset
-
-in process：
-* train a better model by using more traing data 
-* evaluate my model using wikilink test set
 * rewrite wikilink.pig code, remove duplicate code.
 * prepare mid-term evaluation
+* train a better model by using more traing data 
+in process：
+* evaluate my model using wikilink test set
 * write documents for my code
