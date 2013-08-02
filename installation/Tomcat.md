@@ -14,7 +14,7 @@ E.g:
 
 Tomcat 7 and English version
 
->org.dbpedia.spotlight.config.filename=/var/lib/tomcat7/webapps/dbpedia-spotlight-en/WEB-INF/classes/en
+`org.dbpedia.spotlight.config.filename=/var/lib/tomcat7/webapps/dbpedia-spotlight-en/WEB-INF/classes/en`
 
 
 ### 2 - Adjusting sites.xml file
