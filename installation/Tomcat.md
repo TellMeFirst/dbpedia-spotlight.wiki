@@ -40,3 +40,30 @@ Server name:  http://spotlight.sztaki.hu:8080
     </text>
   </site>
 </sites>
+```
+
+### 3 - WAR Files
+
+da - Danish - http://spotlight.sztaki.hu/downloads/tomcat/dbpedia-spotlight-da.war
+
+en - English - http://spotlight.sztaki.hu/downloads/tomcat/dbpedia-spotlight-en.war
+
+de - German - http://spotlight.sztaki.hu/downloads/tomcat/dbpedia-spotlight-de.war
+
+es - Spanish - http://spotlight.sztaki.hu/downloads/tomcat/dbpedia-spotlight-es.war
+
+fr - French - http://spotlight.sztaki.hu/downloads/tomcat/dbpedia-spotlight-fr.war
+
+hu - Hungarian - http://spotlight.sztaki.hu/downloads/tomcat/dbpedia-spotlight-hu.war
+
+it - Italian - http://spotlight.sztaki.hu/downloads/tomcat/dbpedia-spotlight-it.war
+
+nl - Dutch - http://spotlight.sztaki.hu/downloads/tomcat/dbpedia-spotlight-it.war
+
+pt - Portuguese - http://spotlight.sztaki.hu/downloads/tomcat/dbpedia-spotlight-pt.war
+
+ru - Russian - http://spotlight.sztaki.hu/downloads/tomcat/dbpedia-spotlight-ru.war
+
+sv - Swedish - http://spotlight.sztaki.hu/downloads/tomcat/dbpedia-spotlight-sv.war
+
+tr - Turkish - http://spotlight.sztaki.hu/downloads/tomcat/dbpedia-spotlight-tr.war
