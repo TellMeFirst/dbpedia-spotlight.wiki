@@ -19,7 +19,7 @@ Tomcat 7 and English version
 
 ### 2 - Adjusting sites.xml file
 
-sites.xml (available at `/var/lib/tomcat{version}/webapps/dbpedia-spotlight-{i18n language code}/config`) file is used by the WEB demo application to set the endpoint, language and a default text. You should modify it to use your local server, as shown below
+sites.xml file (available at `/var/lib/tomcat{version}/webapps/dbpedia-spotlight-{i18n language code}/config`) is used by the WEB demo application to set the endpoint, language and a default text. You should modify it to use your local server, as shown below
 
 E.g: 
 Server name:  http://spotlight.sztaki.hu:8080
