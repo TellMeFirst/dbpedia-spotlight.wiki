@@ -194,7 +194,16 @@ July 27- August 2
 * rewrite wikilink.pig code, remove duplicate code.
 * prepare mid-term evaluation
 * train a better model by using more traing data 
-
-in process：
 * evaluate my model using wikilink test set
-* write documents for my code
+
+The result improved but still not good enough. Try latter.
+
+         ********************
+         SpotterWrapper[OpenNLPSpotter] and corpus AnnotatedTextSource
+                    | actual Y  | actual N
+         expected Y |   1135    |    10987
+         expected N |   1567    |    N/A
+         precision: 0.420059  recall: 0.093631
+         --------------------------------
+
+Considering mid-term evaluation has passed, I will start work on task2 and try to improve task1 in extra time.
