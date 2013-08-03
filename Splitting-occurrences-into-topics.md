@@ -26,7 +26,15 @@ This task can be achieved with a few simple steps. First you have to define the 
 
 The second step is to choose the existing wikipedia categories for each topic. This task should be done with care and for every topic there should be some representative categories. They are used to create an initial split, i.e. each occurence of a resource which is a member of one of these assigned categories is initially assigned to the respective topic.
 
-After the topic description file has been created, splitting can already be started with the following command in module "topical" ([class](https://github.com/D9891/dbpedia-spotlight/blob/topical/topical/src/main/scala/org/dbpedia/spotlight/topical/index/SplitOccsSemiSupervised.scala)).
+After the topic description file has been created, some additional configurations have to be made in the conf/indexing.properties as the following snippet illustrates.
+
+     org.dbpedia.spotlight.data.sortedArticlesCategories=/pathTo/sorted.article_categories_en.nt
+     #only NaiveBayesTopicalClassifier up to now
+     org.dbpedia.spotlight.topic.classifier.type=NaiveBayesTopicalClassifier
+     org.dbpedia.spotlight.topic.description=conf/topic_descriptions.xml 
+
+
+After doing so, splitting can already be started with the following command in module "topical" ([class](https://github.com/D9891/dbpedia-spotlight/blob/topical/topical/src/main/scala/org/dbpedia/spotlight/topical/index/SplitOccsSemiSupervised.scala)).
 
     mvn scala:run -Xmx4g -DmainClass=org.dbpedia.spotlight.topical.index.SplitOccsSemiSupervised "-DaddArgs=conf/indexing.properties /path/to/sortedOccsFile /path/to/some/tmp_dir assigning_threshold iterations outputDir(same_partition_as_tmp)"    
 
