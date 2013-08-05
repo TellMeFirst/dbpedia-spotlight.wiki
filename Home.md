@@ -27,6 +27,3 @@ If you are a **researcher**:
 
 If you are a **Google Summer of Code** student:
 * [[Warm-up-tasks]]
-
-
-<iframe width="560" height="315" src="//www.youtube.com/embed/dfBs5WPvChE" frameborder="0" allowfullscreen></iframe>
