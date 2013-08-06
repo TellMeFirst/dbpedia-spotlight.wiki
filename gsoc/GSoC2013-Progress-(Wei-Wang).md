@@ -148,3 +148,7 @@ Implement the [inference algorithm](https://github.com/forrestgithub/dbpedia-spo
 * If the efficiency is not acceptable, I would adapt the training algorithm onto hadoop(3 weeks). Since Wiki articles are initialized separately, the DocumentInitializer can be conducted by mappers individually. After that we got the initialized documents and global counters. To update documents' assignments and global counters(i.e., global knowledge), we do multiple map-reduce jobs. For each job, a set of mappers apply the gibbs sampling to update documents' assignments and global counters; One reducer averages the global counters. The global counters of the final job is saved as global knowledge.
 * If the efficiency is acceptable, I will test the English Wiki dataset.(1-2 weeks)
 * Clean the code; Documentation. (1 week).
+
+###August 2, 2013
+* Tune the GlobalCounter.scala. Change the implementation to HashMap from CSCMatrix. CSCMatrix shifts data array for every insertion, which cost expensively.
+* TODO: currently the efficiency has improved a lot. After fixing some bugs (tokenizer timeout, document serialization), I will test and tune the gibbs sampling parameters (e.g., sampling iterations, burn-in steps, etc.) in the next step. 
