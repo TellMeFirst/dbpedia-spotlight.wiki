@@ -17,20 +17,19 @@
 - [Team][team]
 - [Acknowledgements][acknowledgements]
 
-**Lucene**
-- [Introduction][introduction-lucene]
-- [Downloads][lucenedownloads]
-- [Architecture][lucene-architecture]
-- [Internacionalization][internacionalization-lucene]
-- [Web service parameters / API][lucene-web-service-parameters]
-
-
-**Statistical**
+**Statistical backend**
 - [Introduction][introduction-statistical]
 - [Downloads][statdownloads]
 - [Architecture][statarchitecture]
 - [Internacionalization][Internacionalization-statistical]
 - [Web service parameters  / API][statistical-web-service-parameters]
+
+**Lucene backend**
+- [Introduction][introduction-lucene]
+- [Downloads][lucenedownloads]
+- [Architecture][lucene-architecture]
+- [Internacionalization][internacionalization-lucene]
+- [Web service parameters / API][lucene-web-service-parameters]
 
 **Developers** 
 
