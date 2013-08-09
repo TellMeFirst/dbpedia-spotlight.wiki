@@ -33,7 +33,7 @@ Tick "Import maven projects automatically"
 Next > Next > Finish
 
 ## Build project
-Do Not build the project directly by Build->Rebuild Project. Otherwise, you would get building errors as shown in the following figure. Instead, go to top right corner of Intellij, open 'DBpedia Spotlight annotation framework (parent POM)' > 'Lifecycle' and double-click install. ![building error](http://farm9.staticflickr.com/8121/8900980216_9ee9b55234_o.jpg)
+Do Not build the project directly by Build->Rebuild Project. Otherwise, you would get building errors as shown in the following figure. Instead, go to right bar of Intellij, open 'Maven Projects', then open 'DBpedia Spotlight annotation framework (parent POM)' > 'Lifecycle' and double-click install. ![building error](http://farm9.staticflickr.com/8121/8900980216_9ee9b55234_o.jpg)
 
 ## Next steps
 IntelliJ should handle all Maven dependencies correctly. If it does not, [build the project with Maven](https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Build-from-Source-with-Maven) outside of IDEA.
