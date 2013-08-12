@@ -207,3 +207,9 @@ The result improved but still not good enough. Try latter.
          --------------------------------
 
 Considering mid-term evaluation has passed, I will start work on task2 and try to improve task1 in extra time.
+
+Aug 5-9
+
+* rewrite index_pig_udf using java
+* reformat the pig code for generating graph into pignlproc
+* run and build graph for a small dataset
