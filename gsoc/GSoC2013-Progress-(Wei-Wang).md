@@ -152,3 +152,9 @@ Implement the [inference algorithm](https://github.com/forrestgithub/dbpedia-spo
 ###August 2, 2013
 * Tune the GlobalCounter.scala. Change the implementation to HashMap from CSCMatrix. CSCMatrix shifts data array for every insertion, which cost expensively.
 * TODO: currently the efficiency has improved a lot. After fixing some bugs (tokenizer timeout, document serialization), I will test and tune the gibbs sampling parameters (e.g., sampling iterations, burn-in steps, etc.) in the next step. 
+
+
+###August 13, 2013
+* Replace TextTokenizer with LanguageIndependentTokenizer. The initialization process can be finished within 4 hours for 1.8 million Wikipedia articles now.
+* Implement the document serialization function (I give up kryo because the bugs are not easy to fix)
+* TODO: Run the learning program on 1.8 million dataset. 
