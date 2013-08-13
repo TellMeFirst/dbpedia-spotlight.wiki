@@ -30,6 +30,7 @@
 - [Architecture][lucene-architecture]
 - [Internacionalization][internacionalization-lucene]
 - [Web service parameters / API][lucene-web-service-parameters]
+- [Splitting occurrences into topics][splitting-occurrences-into-topics]
 
 **Developers** 
 
@@ -95,6 +96,7 @@
 [statdownloads]: http://spotlight.sztaki.hu/downloads "Downloads"
 [lucenedownloads]: https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Downloads "Downloads"
 [statarchitecture]: https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Statistical-Architecture "Architecture"
+[splitting-occurrences-into-topics]:https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Splitting-occurrences-into-topics "Splitting occurrences into topics"
 
 
 
