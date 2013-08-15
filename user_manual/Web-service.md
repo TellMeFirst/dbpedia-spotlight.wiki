@@ -22,15 +22,11 @@ This page gives an introduction on how to use the DBpedia Spotlight Web Service.
 
 Similar to annotate, but returns a ranked list of candidates instead of deciding on one. These list contains some properties as described below:
 
-*``support``: how prominent is this entity, i.e. number of inlinks in Wikipedia;
-
-*``priorScore``: normalized support;
-
-*``contextualScore``: score from comparing the context representation of an entity with the text (e.g. cosine similartity with if-icf weights);
-
-*``percentageOfSecondRank``: measure by how much the winning entity has won by takingcontextualScore_2ndRank / contextualScore_1stRank, which means the lower this score, the further the first ranked entity was "in the lead";
-
-*``finalScore``: combination of all of them;
+* `support`: how prominent is this entity, i.e. number of inlinks in Wikipedia
+* `priorScore`: normalized support
+* `contextualScore`: score from comparing the context representation of an entity with the text (e.g. cosine similartity with if-icf weights)
+* `percentageOfSecondRank`: measure how much the winning entity has won by taking `contextualScore_2ndRank / contextualScore_1stRank`, which means the lower this score, the further the first ranked entity was "in the lead"
+* `finalScore`: combination of all of them
 
 **Supported types (POST/GET):**XML, JSON
 
