@@ -213,3 +213,8 @@ Aug 5-9
 * rewrite index_pig_udf using java
 * reformat the pig code for generating graph into pignlproc
 * run and build graph for a small dataset
+
+Aug 12-16
+
+* build graph from occurrence and co-occurrence count.
+* run graph disambugulation
