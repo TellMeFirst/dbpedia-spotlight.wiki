@@ -158,3 +158,16 @@ Implement the [inference algorithm](https://github.com/forrestgithub/dbpedia-spo
 * Replace TextTokenizer with LanguageIndependentTokenizer. The initialization process can be finished within 4 hours for 1.8 million Wikipedia articles now.
 * Implement the document serialization function (I give up kryo because the bugs are not easy to fix)
 * TODO: Run the learning program on 1.8 million dataset. 
+
+###August 18, 2013
+* Test the EntityTopicModel on Dutch Wikipeida dataset.
+
+        Corpus: AnnotatedTextSource
+        Number of occs: 1605 (original), 1605 (processed)
+        Disambiguator: Entity Topic Model
+        Correct URI not found = 575 / 1605 = 0.358
+        Accuracy = 1030 / 1605 = 0.642
+        Global MRR: 0.42650938750989176
+        Elapsed time: 5 sec
+
+* TODO: Tune parameters; Learn model for English Wikipedia dataset
