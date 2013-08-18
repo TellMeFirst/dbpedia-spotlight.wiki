@@ -162,12 +162,15 @@ Implement the [inference algorithm](https://github.com/forrestgithub/dbpedia-spo
 ###August 18, 2013
 * Test the EntityTopicModel on Dutch Wikipeida dataset.
 
+###August 18, 2013
+* Test the EntityTopicModel on Dutch Wikipeida dataset.
+
         Corpus: AnnotatedTextSource
         Number of occs: 1605 (original), 1605 (processed)
         Disambiguator: Entity Topic Model
-        Correct URI not found = 575 / 1605 = 0.358
-        Accuracy = 1030 / 1605 = 0.642
-        Global MRR: 0.42650938750989176
-        Elapsed time: 5 sec
+        Correct URI not found = 543 / 1605 = 0.338
+        Accuracy = 1062 / 1605 = 0.662
+        Global MRR: 0.42998664641809825
+        Elapsed time: 16 sec
 
-* TODO: Tune parameters; Learn model for English Wikipedia dataset
+* TODO: tune parameters (e.g., gibbs steps); Learn model for English wikipedia dataset
