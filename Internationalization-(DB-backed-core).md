@@ -104,9 +104,7 @@ Note: if ``gzcat`` is not available, then replace it with ``gunzip -c``.
          $ pig -m examples/indexing/token_counts.pig.params examples/indexing/token_counts.pig
          $ pig -m examples/indexing/names_and_entities.pig.params examples/indexing/names_and_entities.pig
 
-Note: If you got "java.lang.OutOfMemoryError" error,try to set heap space larger by the following:
-1) added this line to the script: SET mapred.child.java.opts '-Xmx2048m'
-2) _commented out_ this line: --set io.sort.mb 1024
+    Note: If you got "java.lang.OutOfMemoryError" error,try to set heap space larger by the following:1) added this line to the script: SET mapred.child.java.opts '-Xmx2048m'; 2) _commented out_ this line: --set io.sort.mb 1024
 
 5. Move the results of both jobs:
 
