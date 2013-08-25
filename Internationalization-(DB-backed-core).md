@@ -108,7 +108,13 @@ Note: If you got "java.lang.OutOfMemoryError" error,try to set heap space larger
 1) added this line to the script: SET mapred.child.java.opts '-Xmx2048m'
 2) _commented out_ this line: --set io.sort.mb 1024
 
-5. [Move the results](http://hadoop.apache.org/docs/r0.20.2/hdfs_shell.html#copyToLocal) of both jobs, so that you have the following files:
+5. Move the results of both jobs:
+         hadoop fs -cat tokenCounts/tokenCounts/part* > tokenCounts
+         hadoop fs -cat names_and_entities/pairCounts/part* > pairCounts
+         hadoop fs -cat names_and_entities/uriCounts/part* > uriCounts
+         hadoop fs -cat names_and_entities/sfAndTotalCounts/part* > sfAndTotalCounts 
+
+then, you should have the following files:
 
          $ ls /data/spotlight/nl/processed/
          pairCounts  sfAndTotalCounts  tokenCounts  uriCounts
