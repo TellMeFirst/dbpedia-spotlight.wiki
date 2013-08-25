@@ -109,6 +109,7 @@ Note: If you got "java.lang.OutOfMemoryError" error,try to set heap space larger
 2) _commented out_ this line: --set io.sort.mb 1024
 
 5. Move the results of both jobs:
+
          hadoop fs -cat tokenCounts/tokenCounts/part* > tokenCounts
          hadoop fs -cat names_and_entities/pairCounts/part* > pairCounts
          hadoop fs -cat names_and_entities/uriCounts/part* > uriCounts
