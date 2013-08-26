@@ -9,7 +9,7 @@
 - [User's manual][users_manual]
 - [Web application][web-application]
 - [Installation][installation]
-- [Internacionalization][internacionalization]
+- [Internationalization][internacionalization]
 - [Licenses][licenses]
 - [Researcher][publications]
 - [Support and Feedback][support-feedback]
@@ -21,14 +21,14 @@
 - [Introduction][introduction-statistical]
 - [Downloads][statdownloads]
 - [Architecture][statarchitecture]
-- [Internacionalization][Internacionalization-statistical]
+- [Internationalization][Internacionalization-statistical]
 - [Web service parameters  / API][statistical-web-service-parameters]
 
 **Lucene backend**
 - [Introduction][introduction-lucene]
 - [Downloads][lucenedownloads]
 - [Architecture][lucene-architecture]
-- [Internacionalization][internacionalization-lucene]
+- [Internationalization][internacionalization-lucene]
 - [Web service parameters / API][lucene-web-service-parameters]
 - [Splitting occurrences into topics][splitting-occurrences-into-topics]
 
