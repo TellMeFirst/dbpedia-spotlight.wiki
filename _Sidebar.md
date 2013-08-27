@@ -12,6 +12,7 @@
 - [Internationalization][internacionalization]
 - [Licenses][licenses]
 - [Researcher][publications]
+- [How to cite][citation]
 - [Support and Feedback][support-feedback]
 - [Troubleshooting][troubleshooting]
 - [Team][team]
@@ -97,7 +98,7 @@
 [lucenedownloads]: https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Downloads "Downloads"
 [statarchitecture]: https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Statistical-Architecture "Architecture"
 [splitting-occurrences-into-topics]:https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Splitting-occurrences-into-topics "Splitting occurrences into topics"
-
+[citation]: https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Citation "Citation"
 
 
 
