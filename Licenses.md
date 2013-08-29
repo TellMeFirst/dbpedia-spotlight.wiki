@@ -23,7 +23,7 @@ Last update: May, 23. 2013
 | Library        | Description           | Spotlight version  |  Current version | License 
 | -------------- |:---------------------:| ------------------:| ----------------:| -------:
 |[Grizzly](https://grizzly.java.net/)|Grizzlys goal is to help developers to build scalable and robust servers using NIO as well as offering extended framework components: Web Framework (HTTP/S), WebSocket, Comet, and more|1.9.48|2.3.2|[CDDL v.1.1/GPL v2](https://grizzly.java.net/license.html)
-|[Jersey(CLient/Grizzly/Bundle/Server)](https://jersey.java.net/)|Jersey is the open source, production quality, JAX-RS (JSR 311) Reference Implementation for building RESTful Web services|1.10|2.0-m12|[CDDL v.1.1/GPL v2](https://glassfish.java.net/public/CDDL+GPL_1_1.html)
+|[Jersey (CLient/Grizzly/Bundle/Server)](https://jersey.java.net/)|Jersey is the open source, production quality, JAX-RS (JSR 311) Reference Implementation for building RESTful Web services|1.10|2.0-m12|[CDDL v.1.1/GPL v2](https://glassfish.java.net/public/CDDL+GPL_1_1.html)
 
 
 ### Search Engine / Backend tools 
