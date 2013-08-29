@@ -5,7 +5,7 @@ Last update: May, 23. 2013
 | Library        | Description           | Spotlight version  |  Current version | License 
 | -------------- |:---------------------:| ------------------:| ----------------:| -------:
 |[Apache OpenNLP](http://opennlp.apache.org/)|Apache OpenNLP library is a machine learning based toolkit for the processing of natural language text|1.5.2|1.5.3|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
-| [LingPipe](http://alias-i.com/lingpipe/index.html)|A tool kit for processing text using computational linguistics|4.1|4.1|[Alias-i License](http://alias-i.com/lingpipe/web/licensing.html)
+| [LingPipe](http://alias-i.com/lingpipe/index.html)|A tool kit for processing text using computational linguistics|4.1|4.1|[Alias-i Royalty Free License v.1](http://alias-i.com/lingpipe/web/licensing.html)
 |[Maxent OpenNLP](http://maxent.sourceforge.net/about.html)|Maximum entropy modeling is a framework for integrating information from many heterogeneous information sources for classification|3.0|3.0|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html) / [LGPL v.2](http://www.gnu.org/licenses/lgpl-2.1.html)
 |[Scala AhoCorasick](https://github.com/corruptmemory/scala-aho-corasick)|This is an imperative implementation of the Aho-Corasick string-matching algorithm written entirely in Scala|0.1|0.1|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
 |[ScalaNLP](http://www.scalanlp.org/)|ScalaNLP is a suite of Natural Language Processing,Machine Learning and numerical computing libraries|0.1|0.3-SNAPSHOT|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
@@ -22,8 +22,8 @@ Last update: May, 23. 2013
 
 | Library        | Description           | Spotlight version  |  Current version | License 
 | -------------- |:---------------------:| ------------------:| ----------------:| -------:
-|[Grizzly](https://grizzly.java.net/)|Grizzlys goal is to help developers to build scalable and robust servers using NIO as well as offering extended framework components: Web Framework (HTTP/S), WebSocket, Comet, and more|1.9.48|2.3.2|[CDDL v.1.1](https://grizzly.java.net/license.html)
-|[Jersey(CLient/Grizzly/Bundle/Server)](https://jersey.java.net/)|Jersey is the open source, production quality, JAX-RS (JSR 311) Reference Implementation for building RESTful Web services|1.10|2.0-m12|[CDDL/GPL v.1.1](https://glassfish.java.net/public/CDDL+GPL_1_1.html)
+|[Grizzly](https://grizzly.java.net/)|Grizzlys goal is to help developers to build scalable and robust servers using NIO as well as offering extended framework components: Web Framework (HTTP/S), WebSocket, Comet, and more|1.9.48|2.3.2|[CDDL v.1.1/GPL v2](https://grizzly.java.net/license.html)
+|[Jersey(CLient/Grizzly/Bundle/Server)](https://jersey.java.net/)|Jersey is the open source, production quality, JAX-RS (JSR 311) Reference Implementation for building RESTful Web services|1.10|2.0-m12|[CDDL v.1.1/GPL v2](https://glassfish.java.net/public/CDDL+GPL_1_1.html)
 
 
 ### Search Engine / Backend tools 
@@ -47,7 +47,7 @@ Last update: May, 23. 2013
 |[Jackson JSON Processor](http://jackson.codehaus.org/)|JSON processor (JSON parser + JSON generator) written in Java|1.9.8|2.2|[LGPL v.2](http://www.gnu.org/licenses/lgpl-2.1.html)
 |[Jericho HTML Parser](http://jericho.htmlparser.net/docs/index.html)|Jericho HTML Parser is a java library allowing analysis and manipulation of parts of an HTML document, including server-side tags, while reproducing verbatim any unrecognised or invalid HTML|3.1|3.2|[EPL v1.0 ](http://www.eclipse.org/legal/epl-v10.html)/[LGPL v.2](http://www.gnu.org/licenses/lgpl-2.1.html)
 |[Jettison](http://jettison.codehaus.org/)|Jettison is a collection of Java APIs (like STaX and DOM) which read and write JSON|1.3|1.3.3|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
-|[JSON Lib](http://json-lib.sourceforge.net/)|JSON-lib is a java library for transforming beans, maps, collections, java arrays and XML to JSON and back again to beans and DynaBeans|jdk15 (?)|jdk15 (?)| ?|  jakarta commons-lang 2.5 , jakarta commons-beanutils 1.8.0 , jakarta commons-collections 3.2.1 , jakarta commons-logging 1.1.1 , ezmorph 1.0.6|
+|[JSON Lib](http://json-lib.sourceforge.net/)|JSON-lib is a java library for transforming beans, maps, collections, java arrays and XML to JSON and back again to beans and DynaBeans|jdk15 (?)|jdk15 (?)| [ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)|  jakarta commons-lang 2.5 , jakarta commons-beanutils 1.8.0 , jakarta commons-collections 3.2.1 , jakarta commons-logging 1.1.1 , ezmorph 1.0.6|
 | [Liftweb JSON](http://liftweb.net)|JSON Library|2.5-M1|2.5-M1|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
 |[Neko HTML](http://nekohtml.sourceforge.net/)|Simple html scanner to parse HTML documents and access the information using standard XML interfaces|0.9.5|1.9.18|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
 |[NxParser](http://code.google.com/p/nxparser/)|NxParser is a Java open source, streaming, non-validating parser for the Nx format, where x = Triples, Quads, or any other number|1.1|1.2.3|[BSD-3-Clause](http://opensource.org/licenses/BSD-3-Clause)
@@ -71,7 +71,7 @@ Last update: May, 23. 2013
 
 | Library        | Description           | Spotlight version  |  Current version | License 
 | -------------- |:---------------------:| ------------------:| ----------------:| -------:
-|[JUnit](http://junit.org/)           | Unit testing framework for Java                      | 4.8.2              | 4.11             | [CPL-1.0](https://github.com/junit-team/junit/blob/master/LICENSE.txt)|
+|[JUnit](http://junit.org/)           | Unit testing framework for Java                      | 4.8.2              | 4.11             | [EPL v1.0](https://github.com/junit-team/junit/blob/master/LICENSE.txt)|
 |[ScalaTest](http://www.scalatest.org/)       | Unit testing framework for Scala |2.0.M4|2.0.M5b|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
 
 ### Miscellaneous tools
