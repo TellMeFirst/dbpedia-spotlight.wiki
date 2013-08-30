@@ -13,6 +13,7 @@ Please make sure you have read the Developer's Certificate of Origin, further do
 5. When you are done with a bugfix or feature, `rebase` your branch onto `dbpedia-spotlight/develop` (`git pull --rebase git://github.com/dbpedia-spotlight/dbpedia-spotlight.git`). Resolve possible conflicts and commit.
 6. Push your branch to GitHub (`git push origin fix-RestApiParams`).
 7. Send a pull request from your feature branch into `dbpedia-spotlight/develop` via GitHub.
+**TODO:** _update this to say that attaching code to the existing issue is preferred, using tips [from Stackoverflow](http://stackoverflow.com/questions/4528869/how-do-you-attach-a-new-pull-request-to-an-existing-issue-on-github)_
   * In the description (not in the title), mention the associated issue(s) (for example, _"Fixes #123 by ..."_ for issue number 123).
   * Your changes will be reviewed and discussed on GitHub.
   * In addition, [Travis-CI](http://about.travis-ci.org/) will test if the merged version passes the build.
