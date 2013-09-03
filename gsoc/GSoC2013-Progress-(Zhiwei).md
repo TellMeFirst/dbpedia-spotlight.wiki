@@ -218,3 +218,36 @@ Aug 12-16
 
 * build graph from occurrence and co-occurrence count.
 * run graph disambugulation
+
+Aug 17-20
+
+* rewrite a pig script to count occurrence in pignlproc
+* rewrite pig script for co-occurrence count using macro
+
+Aug 22-23
+
+* rewrite a pig script to count occurrence in pignlproc
+* rewrite pig script for co-occurrence count using macro
+* store occurrence counts into json format
+
+Aug 25-27
+
+* uniform occurrence and co-occurrence graph generation
+* use preprocessed result from pignlpro
+* clean the code and remove unnecessary steps
+
+The total time of counting and graph making reduced about 30% after this.
+
+Aug 28-29
+
+* prepare code to cut down the size of google corpus 
+
+Sept 2-3
+
+* clean and commit the code
+
+TODO: 
+
+* move the job for generating uriMap and surface form mapping into pignlproc
+* clean graph properties setting
+* prepare code ready to run in cluster
