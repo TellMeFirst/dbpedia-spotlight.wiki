@@ -246,8 +246,15 @@ Sept 2-3
 
 * clean and commit the code
 
+Sept 4-5
+
+* resolve pom conflict with latest repository
+* move the job for generating uriMap and surface form mapping into pignlproc
+* prepare code ready to run in cluster
+* use DBTwoStepDisambiguator to get prior instead of ICF
+
 TODO: 
 
-* move the job for generating uriMap and surface form mapping into pignlproc
+* build a model with large size of data using cluster
+* run some evaluation of graph disambiguation
 * clean graph properties setting
-* prepare code ready to run in cluster
