@@ -255,6 +255,7 @@ Sept 4-5
 
 TODO: 
 
+* try to use replicated join to get ngrams
 * build a model with large size of data using cluster
 * run some evaluation of graph disambiguation
 * clean graph properties setting
