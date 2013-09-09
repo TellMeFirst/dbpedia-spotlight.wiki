@@ -162,9 +162,6 @@ Implement the [inference algorithm](https://github.com/forrestgithub/dbpedia-spo
 ###August 18, 2013
 * Test the EntityTopicModel on Dutch Wikipeida dataset.
 
-###August 18, 2013
-* Test the EntityTopicModel on Dutch Wikipeida dataset.
-
         Corpus: AnnotatedTextSource
         Number of occs: 1605 (original), 1605 (processed)
         Disambiguator: Entity Topic Model
@@ -174,3 +171,12 @@ Implement the [inference algorithm](https://github.com/forrestgithub/dbpedia-spo
         Elapsed time: 16 sec
 
 * TODO: tune parameters (e.g., gibbs steps); Learn model for English wikipedia dataset
+
+###September 8, 2013
+* Reformat the interface of functions, add comments.
+
+* Improve performance of the code by exploiting dbpeida extraction framework and spotters to detect all resource occurrences of one wiki page  in training process.
+
+* Re-generate training and heldout dataset for Ducth Wikipedia.
+
+* Training on Ducth Wikipedia dataset (not finished due to spotter bug)
