@@ -1,3 +1,7 @@
+Warning! Spotlight is not under ASL 2.0 licence as the README file (https://github.com/dbpedia-spotlight/dbpedia-spotlight#licenses) says.
+We are working on our dependencies and evaluating which licence we will choose.
+More information soon!
+
 Last update: May, 23. 2013
 (Licenses last update: Aug, 29. 2013)
 
