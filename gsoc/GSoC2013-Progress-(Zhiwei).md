@@ -253,6 +253,15 @@ Sept 4-5
 * prepare code ready to run in cluster
 * use DBTwoStepDisambiguator to get prior instead of ICF
 
+Sept 7-8
+
+* integrate Graph base disambiguation with DB-back core.
+
+Sept 9-11
+
+* deal with incorrect wikipedia link
+* organize HTMLHighlighter output in a better format
+ 
 TODO: 
 
 * try to use replicated join to get ngrams
