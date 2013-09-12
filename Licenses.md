@@ -1,7 +1,3 @@
-Warning! Spotlight is not under ASL 2.0 licence as the README file (https://github.com/dbpedia-spotlight/dbpedia-spotlight#licenses) says.
-We are working on our dependencies and evaluating which licence we will choose.
-More information soon!
-
 Last update: May, 23. 2013
 (Licenses last update: Aug, 29. 2013)
 
@@ -49,7 +45,7 @@ Last update: May, 23. 2013
 | Library        | Description           | Spotlight version  |  Current version | License 
 | -------------- |:---------------------:| ------------------:| ----------------:| -------:
 |[Boilerpipe](http://code.google.com/p/boilerpipe/)|boilerpipe library provides algorithms to detect and remove the surplus "clutter" (boilerplate, templates) around the main textual content of a web page|1.1.0|1.2.0|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
-|[Jackson JSON Processor](http://jackson.codehaus.org/)|JSON processor (JSON parser + JSON generator) written in Java|1.9.8|2.2|[LGPL v.2](http://www.gnu.org/licenses/lgpl-2.1.html)
+|[Jackson JSON Processor](http://jackson.codehaus.org/)|JSON processor (JSON parser + JSON generator) written in Java|1.9.8|2.2|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
 |[Jericho HTML Parser](http://jericho.htmlparser.net/docs/index.html)|Jericho HTML Parser is a java library allowing analysis and manipulation of parts of an HTML document, including server-side tags, while reproducing verbatim any unrecognised or invalid HTML|3.1|3.2|[EPL v1.0 ](http://www.eclipse.org/legal/epl-v10.html)/[LGPL v.2](http://www.gnu.org/licenses/lgpl-2.1.html)
 |[Jettison](http://jettison.codehaus.org/)|Jettison is a collection of Java APIs (like STaX and DOM) which read and write JSON|1.3|1.3.3|[ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
 |[JSON Lib](http://json-lib.sourceforge.net/)|JSON-lib is a java library for transforming beans, maps, collections, java arrays and XML to JSON and back again to beans and DynaBeans|jdk15 (?)|jdk15 (?)| [ASL 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)|  jakarta commons-lang 2.5 , jakarta commons-beanutils 1.8.0 , jakarta commons-collections 3.2.1 , jakarta commons-logging 1.1.1 , ezmorph 1.0.6|
