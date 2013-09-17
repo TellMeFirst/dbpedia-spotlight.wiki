@@ -268,6 +268,7 @@ Sept 13-17
 * resolve conflict
 * add comment
 * build a model with large size of data using cluster
+
 TODO: 
 
 * try to use replicated join to get ngrams
