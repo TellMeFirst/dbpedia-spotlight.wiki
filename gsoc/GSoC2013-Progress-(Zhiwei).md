@@ -262,9 +262,13 @@ Sept 9-11
 * deal with incorrect wikipedia link
 * organize HTMLHighlighter output in a better format
  
+Sept 13-17
+
+* clean code
+* resolve conflict
+* add comment
+* build a model with large size of data using cluster
 TODO: 
 
 * try to use replicated join to get ngrams
-* build a model with large size of data using cluster
-* run some evaluation of graph disambiguation
 * clean graph properties setting
