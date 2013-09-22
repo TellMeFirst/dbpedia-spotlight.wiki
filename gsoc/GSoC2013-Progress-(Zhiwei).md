@@ -37,6 +37,8 @@ if use full data set
          pig -m wikilink.pig.params wikilink_token_counts.pig
          pig -m wikilink.pig.params wikilink_full_NRs.pig
 
+note: If use hadoop, only pig in version 0.10 can work. Otherwise, something like "invalid stream header" error might occurs(I don't know the reason yet).
+
 5. Merge the results into a local folder and combine them into four files "pairCounts","sfAndTotalCounts","tokenCounts",  "uriCounts"
 
 6. Create a model from it.
@@ -46,6 +48,7 @@ if use full data set
 A built model can be fould here.
 
 I update steps to run make graph and run graphBaseDisambiguator in [steps for graph disambiguation](https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/A-simple-HowTo-for-collective-disambiguation) 
+
 ##Progress
 ###Applying Period(April 10-May 3)
 1.Set up development environment for Spotlight and pignlproc with intellij.
