@@ -1,6 +1,6 @@
 ##About
-Github Link:[github](https://github.com/caizhiwei/dbpedia-spotlight)
-
+Github Link:[github](https://github.com/caizhiwei/dbpedia-spotlight) (master branch and collective branch)
+[github](https://github.com/caizhiwei/pignlproc) (collective branch)
 Proposal Link: [gsoc](http://zhiwei-cai.blogspot.com/2013/05/project-project-name-input-formats.html)
 
 
@@ -10,23 +10,37 @@ Proposal Link: [gsoc](http://zhiwei-cai.blogspot.com/2013/05/project-project-nam
 
 ###Steps to run my code:
 
-1. Get my code [here](https://github.com/caizhiwei/pignlproc/tree/wiki-link).
+Build Spotlight Model from Google Corpus
+
+1. Get my code [here](https://github.com/caizhiwei/dbpedia-spotlight/tree/collective).
 
 2. Compile and get a jar.
 `mvn assembly:assembly -Dmaven.test.skip=true`
 
-3. Get part of [dataSet](http://iesl.cs.umass.edu/downloads/wiki-link/context-only/) or use my created small dataset in src/test/resources/wikilink-small.
+3. Get part of [dataSet-context-only](http://iesl.cs.umass.edu/downloads/wiki-link/context-only/) or [dataSet-full](http://iesl.cs.umass.edu/downloads/wiki-link/full-content/)
+
 Put them into HDFS and edit wikilink.pig.param to point to the folder containing .gz files.
 
 4. `cd example/index`
-`pig -m wikilink.pig.params wikilink.pig`
 
-5. Move the results into a local folder and combine them into four files "pairCounts","sfAndTotalCounts","tokenCounts",  "uriCounts"
+if use context-only data set 
+
+         pig -m wikilink.pig.params wikilink_token_counts.pig
+         pig -m wikilink.pig.params wikilink_context_NRs.pig
+if use full data set
+
+         pig -m wikilink.pig.params wikilink_token_counts.pig
+         pig -m wikilink.pig.params wikilink_full_NRs.pig
+
+5. Merge the results into a local folder and combine them into four files "pairCounts","sfAndTotalCounts","tokenCounts",  "uriCounts"
 
 6. Create a model from it.
 
          java -jar dbpedia-spotlight.jar org.dbpedia.spotlight.db.CreateSpotlightModel en_US /data/spotlight/nl/processed/ /data/spotlight/nl/model_nl /data/spotlight/nl/opennlp /data/spotlight/nl/stopwords.nl.list EnglishStemmer
 
+A built model can be fould here.
+
+I update steps to run make graph and run graphBaseDisambiguator in [steps for graph disambiguation](https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/A-simple-HowTo-for-collective-disambiguation) 
 ##Progress
 ###Applying Period(April 10-May 3)
 1.Set up development environment for Spotlight and pignlproc with intellij.
