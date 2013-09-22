@@ -1,4 +1,3 @@
-
 This page describes the workflow and steps on how to run the collective disambiguation module on this [branch] (https://github.com/hunterhector/dbpedia-spotlight). Please note that the module is currently under experimental and subject to change. The module was tested on ARCH-3.3.8.1. The pig scripts were only tested on a pseudo-distributive mode.
 
 
@@ -52,64 +51,33 @@ You can also download the full set of [graphs](https://dl.dropbox.com/u/9546713/
 
 To shorten the running time, the current implementation finish all basic graph and semantic calculation at indexing time. There are a few steps need to be run to generate all the files.
 
-1. Generate occs.tsv using ```ExtractOccsFromWikipedia```
+1. Get code and compile
 ```
-mvn scala:run -DmainClass=org.dbpedia.spotlight.lucene.index.ExtractOccsFromWikipedia "-DaddArgs=$INDEX_CONFIG_FILE|output/occs.tsv"
+git clone https://github.com/caizhiwei/pignlproc.git
+mvn assembly:assembly -Dmaven.test.skip=true
 ```
-2. Count co-occurrences using Pig.
+2. Edit token_counts.pig.params file to point to your files(can be inside HDFS or local path, if in local path, use pig -x local in following commands).
+
+3. Get occurence counts and co-occurence counts
 ```
-hadoop fs -copyFromLocal path/to/your/occs.tsv .
-pig CooccurrencesCount.pig
-hadoop fs -getmerge co-occs-count.tsv path/to/store/result/co-occs-count.tsv
+pig -m token_counts.pig.params occs.pig
+pig -m token_counts.pig.params co-occs.pig
 ```
-3. Now you can begin to generate the graphs, go to the collective directory (where the corresponding pom.xml exists).
+3. make graph
 ```
-cd collective
+cd dbpedia-spotlight
+mvn sacala:run -DmainClass=org.dbpedia.spotlight.graph.GraphMaker "-DaddArgs=conf/graph.properties"
 ```
-4. There are launchers defined in pom. So the simplest way to generate the graphs is to use the launchers. First you need to create the occs, cooccs, occsTranspose graph by running: 
-    * ```mvn scala:run -Dlauncher=makegraph```
-
-    This launcher runs the ```GraphMaker``` class to generate both the co-occurrence graph and occurrence graph at one time. ```GraphMaker``` is essentially a wrapper that calls ```org.dbpedia.spotlight.graph.WikipediaCooccurrencesGraph``` to generate the co-occurrence graph and ```org.dbpedia.spotlight.graph.WikipediaOccurrenceGraph``` to generate the occurrence graph. The transpose graph was generated through ```transpose``` method in ```GraphUtils```. You can write your own class to create these graphs seperately.
-
-    The graph are represented by Integers, the mapping of index and URIs are stored in ```uriMap.tsv```.
-
-    The running time on the tested environment to generate the graphs is about 3 hours.
-
-5. Then the semantic graph
-    * ```mvn scala:run -Dlauncher=semantic```
-
-This launcher runs ```SemanticGraph``` class to generate a semantic graph by using the information in occurrences and co-occurrences graph. This graph is subject to change frequently to test the best way of calculating the semantic link between to DBpedia resource.
-
-You can change the jvm settings by edit the pom file.
-```
-<jvmArgs>
-    <jvmArg>-Xmx6G</jvmArg>
-</jvmArgs>
-```
-
-Alternatively, you could run the classes by simply calling the class, but make sure you have set sufficient memory for JVM (about 3 to 4 Gigabytes). The argument is the graph.properties file mention before.
-   * ```mvn scala:run -DmainClass=org.dbpedia.spotlight.graph.GraphMaker -DaddArgs=../conf/graph.properties```
-   * ```mvn scala:run -DmainClass=org.dbpedia.spotlight.graph.SemanticGraph -DaddArgs=../conf/graph.properties```
-
 Now the graph generation process is done. You could start using the disambiguation.
 
 ## Disambiguation
-The disambiguation module has not yet been included in the restful server. To run the disambiguator, you need to write a class to use the ```GraphBasedDisambiguator```. A sample implementation is provided by [GraphBasedDisambiguatorRunner](https://github.com/hunterhector/dbpedia-spotlight/blob/master/collective/src/main/scala/org/dbpedia/spotlight/disambiguate/GraphBasedDisambiguatorRunner.scala). Similarly, you can run this sample class by using a launcher (Result are simply dumped in standard out)
-```
-mvn scala:run -Dlauncher=disambiguate
-```
-or calling it directly
-```
-mvn scala:run -DmainClass=org.dbpedia.spotlight.disambiguate.GraphBasedDisambiguatorRunner -DaddArgs=../conf/server.properties -DaddArgs=../conf/graph.properties
-```
+
+Currently GraphBaseDisambiguator is integrated into Core Modual, and an run example can be seen in [EvaluateSpotlightModel.scala#l66](https://github.com/caizhiwei/dbpedia-spotlight/blob/collective/eval/src/main/scala/org/dbpedia/spotlight/evaluation/EvaluateSpotlightModel.scala#l66)
 
 ## List of downloads
 There are a few files available for public download to save the time:
 
 1. __English Files__
-   * [UriMap.tsv] (https://dl.dropbox.com/u/9546713/downloads/uriMap.tsv.tar.gz)
-   * [co-occs-count.tsv] (https://dl.dropbox.com/u/9546713/downloads/co-occs-count.tsv.tar.gz)
-   * [Semantic graph only] (https://dl.dropbox.com/u/9546713/downloads/semantic.tar.gz)
    * [The compressed graph folder] (https://dl.dropbox.com/u/9546713/downloads/graph.tar.gz) (Has everything except the co-occs-count.tsv)
 
 2. __Spanish Files__
