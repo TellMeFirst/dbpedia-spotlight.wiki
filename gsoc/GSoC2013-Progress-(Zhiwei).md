@@ -47,10 +47,9 @@ Put them into HDFS and edit wikilink.pig.param to point to the folder containing
 3.Read documents about PigLatin and UDF.(June 11th)
 
 4.Read some documents about RDF.
-Todo: try to transform output format of nerd-stats.pig to RDF.
-Considering using Apache Jena.
 
-###Coding Period(June 17-Now)
+
+###Coding Period(June 17-Sept 22)
 Branch: https://github.com/caizhiwei/pignlproc/tree/wiki-link
 
 June 17-18
@@ -154,12 +153,6 @@ input: http://www.lsdimension.com/tag/electronic-music/
 
 output: http://boilerpipe-web.appspot.com/extract?url=http%3A%2F%2Fwww.lsdimension.com%2Ftag%2Felectronic-music%2F&extractor=ArticleExtractor&output=htmlFragment&extractImages=
 
-TODO: 
-
-1. Use Boilerpipe HTMLHighlighter to process the wikilink full content dataset and output the pages into  clean html compressed in bz2. I have tried this on a small subset of size 895Mb and the output size is about 183Mb and almost all useful information is preserved.
-
-2. Extract mentions directly from HTMLHighlighter output in pignlproc. The current extracted mentions provided by UMass is not good enough.
-
 July 25-26
 
 * Extract articleText from full context dataset
@@ -184,9 +177,6 @@ It took a lot of time and memory when using diskIntensiveNgram but it became bet
          precision: 0.426841  recall: 0.036407
          --------------------------------
 
-TODO:
-
-1. some wikipedia link format is incorrect, such as http://en.wikipedia.org/CDE and http://en.wikipedia.org/wik/Haganah.
 
 July 27- August 2
 
@@ -269,7 +259,72 @@ Sept 13-17
 * add comment
 * build a model with large size of data using cluster
 
-TODO: 
+Sept 17-22
 
-* try to use replicated join to get ngrams
-* clean graph properties setting
+* clean code
+* merge code
+* commit code
+* build model and run final evaluation
+
+Final Evaluation Results:
+Wikipedia Spotlight Model and graph are built from English wikipedia page dump(about 100M) and test set is extract from it. And I only use a subset(about 10%) of disambiguates.nt, instances.nt, redirects.nt (it's slow to build the resource map and cause out of memory in both my computer and spotlight). So the result is not good but we can see their comparision. The efficiency of GraphBaseDisambigutor is obviously improved but the accuracy is slightly lower. 
+
+         ********************
+         Corpus: AnnotatedTextSource
+         Number of occs: 3270 (original), 3270 (processed)
+         Disambiguator: Common sense baseline disambiguator.
+         Correct URI not found = 569 / 3270 = 0.174
+         Accuracy = 2043 / 3270 = 0.625
+         Global MRR: 0.35801568828089403
+         Elapsed time: 3 sec
+
+         ********************
+         Corpus: AnnotatedTextSource
+         Number of occs: 3270 (original), 3270 (processed)
+         Disambiguator: Database-backed 2 Step disambiguator (GenerativeContextSimilarity, UnweightedMixture[P(e),P(c|e),P(s|e)])
+         Correct URI not found = 712 / 3270 = 0.218
+         Accuracy = 2070 / 3270 = 0.633
+         Global MRR: 0.35426925003682236
+         Elapsed time: 27 sec
+         ******************** 
+
+         ********************
+         Corpus: AnnotatedTextSource
+         Number of occs: 3270 (original), 3138 (processed)
+         Disambiguator: OldGraphBasedDisambiguator
+         Correct URI not found = 681 / 3138 = 0.217
+         Accuracy = 2091 / 3138 = 0.666
+         Global MRR: 0.36198845017358477
+         Elapsed time: 214 sec
+         ********************
+ 
+         ********************
+         Corpus: AnnotatedTextSource
+         Number of occs: 3270 (original), 3138 (processed)
+         Disambiguator: GraphBasedDisambiguator
+         Correct URI not found = 681 / 3138 = 0.217
+         Accuracy = 2032 / 3138 = 0.647
+         Global MRR: 0.34631832697274715
+         Elapsed time: 84 sec
+         ********************
+ 
+         - SpotterWrapper[OpenNLPSpotter] and corpus AnnotatedTextSource
+         -             | actual Y  | actual N
+         - expected Y |   5070     |    7760
+         - expected N |   11525     |    N/A
+         - precision: 0.305514  recall: 0.395168
+         ---------------------------------
+
+The Google Corpus model has two versions, the full text version use 10%(about 20g) of UMass data set and the context version use 50% of UMass version. Unlike wikipedia, free html has low annotation raw and most suface form is useless, so I only consider  
+Results:
+
+
+TODOs:
+
+1. Some wikipedia link format is incorrect, such as http://en.wikipedia.org/CDE and http://en.wikipedia.org/wik/Haganah. Currently I use a python script to remove wrong link.This can be done inside pignlpro using UDF or deal with it when building model.
+
+2. Improve efficient to get ngrams from full page UMass data set. The page text is long so it may generate many ngrams but only very few of them is useful. Current version takes several hours to process 10% data and can only work using DiskIntensiveNgrams.
+
+3. Current version of GraphBasedDisambiguator use DBTwoStepsDisambiguator to get Prior and use occurence of surface form to get initial importances of surface forms (similar to icf, a rare surface form may be more important to the semantic stucture of the paragraph). I tried different way to get initial evidence and they seems not affect the result much but I think more experience should be done here.
+
+4. Due to a bug inside it.unimi.dsi.webgraph pakage, "file not found" error may happen when making graphs and loading graphs. I read inside their source code and found that the underlyinggraph file pointed by *Graph.properties is misjudged as absolute path. A simple solution is to edit occsGraph.properties, occsTransposeGraph.properties, cooccsGraph.properties and semanticGraph.properties, remove "/" before underlyinggraph properties. We can choose to do this inside code or ask them to fix this bug.
