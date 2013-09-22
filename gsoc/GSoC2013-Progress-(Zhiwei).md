@@ -1,9 +1,9 @@
 ##About
 Github Link:
 
-[github](https://github.com/caizhiwei/dbpedia-spotlight) (master branch and collective branch)
+[spotlight github](https://github.com/caizhiwei/dbpedia-spotlight) (master branch and collective branch)
 
-[github](https://github.com/caizhiwei/pignlproc) (collective branch)
+[pignlproc github](https://github.com/caizhiwei/pignlproc) (collective branch)
 
 Proposal Link: 
 [gsoc](http://zhiwei-cai.blogspot.com/2013/05/project-project-name-input-formats.html)
