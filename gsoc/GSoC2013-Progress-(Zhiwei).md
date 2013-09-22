@@ -339,7 +339,7 @@ Wikipedia Spotlight Model and graph are built from English wikipedia page dump(a
 
 The Google Corpus model has two versions, the full text version use 10%(about 20g) of UMass data set and the context version use 50% of UMass version. Unlike wikipedia, free html has low annotation raw and most suface form is useless(I get about 2.5 million surface forms), so I only consider surface forms with annotated_count>=2 and annotated_count/total_count>=0.1 and get 0.8 million surface forms. I also remove uris that cannot be decoded correctly or has wrong wikipedia link format. 
 
-Results:
+Evaluation Results:
 
 
 TODOs:
