@@ -42,7 +42,6 @@ With the old semantic graph folder you need to edit semanticGraph.properties and
 You can then skip the Graph Generation section and run the disambiguator at the disambiguation section.
 
 ## Graph generation
-__NOTE: The date generation will take quite a few hours, remember to backup frequently to prevent lost of work__
 
 __Before running any of these launchers, check if the argument of the launcher in the pom.xml file points to the correct "properties file" ```<arg>../conf/graph.properties</arg>```
  (I created different properties file to create graph on different languages).__
@@ -72,7 +71,7 @@ Now the graph generation process is done. You could start using the disambiguati
 
 ## Disambiguation
 
-Currently GraphBaseDisambiguator is integrated into Core Modual, and an run example can be seen in [EvaluateSpotlightModel.scala#l66](https://github.com/caizhiwei/dbpedia-spotlight/blob/collective/eval/src/main/scala/org/dbpedia/spotlight/evaluation/EvaluateSpotlightModel.scala#l66)
+Currently GraphBaseDisambiguator is integrated into Core module, and an run example can be seen in [EvaluateSpotlightModel.scala#l66](https://github.com/caizhiwei/dbpedia-spotlight/blob/collective/eval/src/main/scala/org/dbpedia/spotlight/evaluation/EvaluateSpotlightModel.scala#l66)
 
 ## List of downloads
 There are a few files available for public download to save the time:
