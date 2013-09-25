@@ -152,4 +152,4 @@ That's it, you can now run the server with your newly created model.
 
 
 ***
-Note: If you want only fast run Statistical (JDBM) backend without create a model. There are some already made models at the [download page](http://spotlight.sztaki.hu/downloads/).
+Note: If you want only fast run Statistical backend without creating a model, there are pre-built models available from the [download page](http://spotlight.sztaki.hu/downloads/).
