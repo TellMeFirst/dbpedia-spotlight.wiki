@@ -45,7 +45,7 @@ note: If use hadoop, only pig in version 0.10 can work. Otherwise, something lik
 
          java -jar dbpedia-spotlight.jar org.dbpedia.spotlight.db.CreateSpotlightModel en_US /data/spotlight/nl/processed/ /data/spotlight/nl/model_nl /data/spotlight/nl/opennlp /data/spotlight/nl/stopwords.nl.list EnglishStemmer
 
-A built model can be fould here.
+A built model can be fould [here](https://www.dropbox.com/s/yza97isv61547vp/model-google-corpus.tar.gz).
 
 I update steps to run make graph and run graphBaseDisambiguator in [steps for graph disambiguation](https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/A-simple-HowTo-for-collective-disambiguation) 
 
