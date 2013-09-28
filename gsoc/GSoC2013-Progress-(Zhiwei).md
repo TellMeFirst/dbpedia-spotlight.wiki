@@ -45,7 +45,7 @@ note: If use hadoop, only pig in version 0.10 can work. Otherwise, something lik
 
          java -jar dbpedia-spotlight.jar org.dbpedia.spotlight.db.CreateSpotlightModel en_US /data/spotlight/nl/processed/ /data/spotlight/nl/model_nl /data/spotlight/nl/opennlp /data/spotlight/nl/stopwords.nl.list EnglishStemmer
 
-A built model can be fould [here](https://www.dropbox.com/s/yza97isv61547vp/model-google-corpus.tar.gz).
+A built model can be fould [here](https://www.dropbox.com/s/yza97isv61547vp/model-google-corpus.tar.gz), [TSV counts](https://www.dropbox.com/s/f54gej0xho3a5yh/counts-google-corpus.tar.gz). 
 
 I update steps to run make graph and run graphBaseDisambiguator in [steps for graph disambiguation](https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/A-simple-HowTo-for-collective-disambiguation) 
 
@@ -338,9 +338,33 @@ Wikipedia Spotlight Model and graph are built from English wikipedia page dump(a
          ---------------------------------
 
 The Google Corpus model has two versions, the full text version use 10%(about 20g) of UMass data set and the context version use 50% of UMass version. Unlike wikipedia, free html has low annotation raw and most suface form is useless(I get about 2.5 million surface forms), so I only consider surface forms with annotated_count>=2 and annotated_count/total_count>=0.1 and get 0.8 million surface forms. I also remove uris that cannot be decoded correctly or has wrong wikipedia link format. 
-
+A built model can be fould [here](https://www.dropbox.com/s/yza97isv61547vp/model-google-corpus.tar.gz), [TSV counts](https://www.dropbox.com/s/f54gej0xho3a5yh/counts-google-corpus.tar.gz).
 Evaluation Results:
 
+         ********************
+         Corpus: AnnotatedTextSource
+         Number of occs: 5798 (original), 5798 (processed)
+         Disambiguator: Database-backed 2 Step disambiguator (GenerativeContextSimilarity, UnweightedMixture[P(e),P(c|e),P(s|e)])
+         Correct URI not found = 713 / 5798 = 0.123
+         Accuracy = 4447 / 5798 = 0.767
+         Global MRR: 0.5875105053663279
+         Elapsed time: 40 sec
+         ********************
+         ********************
+         Corpus: AnnotatedTextSource
+         Number of occs: 5798 (original), 5798 (processed)
+         Disambiguator: Common sense baseline disambiguator.
+         Correct URI not found = 664 / 5798 = 0.115
+         Accuracy = 4399 / 5798 = 0.759
+         Global MRR: 0.5871985373792586
+         Elapsed time: 3 sec
+         ********************
+         SpotterWrapper[OpenNLPSpotter] and corpus AnnotatedTextSource
+         -            | actual Y  | actual N
+         - expected Y |   4307     |    8523
+         - expected N |   5054     |    N/A
+         - precision: 0.460100  recall: 0.335698
+         - --------------------------------
 
 TODOs:
 
