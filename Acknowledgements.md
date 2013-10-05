@@ -4,7 +4,7 @@ This work has been partially funded by:
 
   * [Globo.com](http://www.globo.com/) (March 2013-present), the Internet branch of Organizações Globo, the biggest media conglomerate in Latin America. 
   * Intrinsic Ltda. (March 2013-present), a Brazilian-based company offering solutions in the area of information extraction and semantic web.
-  * Google Summer of Code 2012, with 4 students. (May 2012-Sep 2012)
+  * Google Summer of Code 2012 (4 students) and 2013 (2 students).
   * The European Commission through the projects:
     * [LOD2 - Creating Knowledge out of Linked Data](http://lod2.eu/). (Jun 2010-Oct 2012)
     * [IKS - Interactive Knowledge Stack](http://www.iks-project.eu/) via the Early Adopters Program. (Jun 2011)
