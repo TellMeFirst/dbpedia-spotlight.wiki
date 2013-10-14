@@ -40,3 +40,7 @@ The Web Application is located at <http://dbpedia-spotlight.github.io/demo/>.
 
 ### Web Service
 The Web Service is explained in detail at [Web Service](Web-service "Web service").
+
+## Text size limits
+
+![Text size limits for Spotlight Lucene (English) Server](https://raw.github.com/accardoso/test-files-spotlight/master/Results/TextSizeTest_LuceneEng_Results.jpg)
