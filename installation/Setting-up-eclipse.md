@@ -36,7 +36,7 @@ A plug-in to integrate Maven with Eclipse must be installed. To do this, click H
 ###Set up Maven Integration for Scala IDE
 The maven plug-in installed in the previous step does not support Scala. For this reason, another plug-in must be installed. To do this, click Help > Install New Software > Add. Set the name as Maven for Scala, set the path to http://alchim31.free.fr/m2e-scala/update-site and click OK. Select and install Maven Integration for Scala IDE and restart Eclipse after installation.
 
-##Import and Buid the Project (Both Eclipse Versions)
+##Import and Build the Project (Both Eclipse Versions)
 To import and build Spotlight into Eclipse, follow these steps:
 
 ### Import the Project
