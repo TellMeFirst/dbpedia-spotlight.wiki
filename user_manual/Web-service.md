@@ -82,3 +82,17 @@ curl http://spotlight.dbpedia.org/rest/annotate \
 **Notice**: Due to system resources restrictions, for this demo we only use the first 2000 results returned for each query (default for the public DBpedia SPARQL endpoint). However you are welcome to download the software+data and install in your server for real world use cases.
 
 **Attention**: Make sure to encode your SPARQL query before adding it as the value of the ``&sparql`` parameter - see [`java.net.URLEncoder.encode()`](http://download.oracle.com/javase/6/docs/api/java/net/URLEncoder.html).
+
+## Input text size limits
+
+Spotlight¹ POST request has some text size limitations:
+* Using the <b> text </b> parameter (with a plain text file, .txt): The limit is a plain text file of 460kB (which is 460000 characters)
+* Using the <b> url </b> parameter (with the url of a .html file): The limit is a html file of 490kB
+
+Note: Spotlight will extract the text from the html file, and this extracted plain text must be less than the <b> text </b> parameter limit. (In the test the html file was created from the plain text used for the <b> text </b> parameter replacing all "\n" by "\n\<p>")
+
+**Attention**: Spotlight web service can be used with GET too. The <b> url </b> parameter input text size limit is the same. But, when using <b> text </b> parameter this limit can decrease depending of the browser, client-side http library and the server-side http library.
+
+The Spotlight server library (Apache Server) is limited to 7kB (7000 characters). This [article](http://www.boutell.com/newfaq/misc/urllength.html) and this stack overflow [anwser](http://stackoverflow.com/questions/417142/what-is-the-maximum-length-of-a-url-in-different-browsers) tell more about browsers and libraries limitations.
+
+¹The tests were done using the [Spotlight Lucene English](http://spotlight.dbpedia.org/rest/).
