@@ -5,7 +5,7 @@ This page gives an introduction on how to use the DBpedia Spotlight Web Service.
 
 **/spot** : takes text as input and recognizes surface forms -- e.g. names of entities/concepts to annotate. Several spotting techniques are available, such as dictionary lookup and Named Entity Recognition (NER). 
 
-* **Endpoint**: ```/spot```
+* **Endpoint**: ```/spot``` (e.g. http://spotlight.dbpedia.org/rest/spot)
 * **Parameters**: 
   * text: input text to annotate
   * spotter: the spotter implementation to use. One of: Default,
@@ -20,7 +20,8 @@ This page gives an introduction on how to use the DBpedia Spotlight Web Service.
         AhoCorasickSpotter
 * **Example call**:
 ```
-curl -H "Accept: application/json"  "http://spotlight.dbpedia.org/rest/spot/?text=Berlin&spotter=LingPipeSpotter"
+curl -H "Accept: application/json"  \
+  "http://spotlight.dbpedia.org/rest/spot/?text=Berlin&spotter=LingPipeSpotter"
 ```
 * **Example output**:
 ```json
