@@ -1,4 +1,4 @@
-In order to run DBpedia Spotlight in your server, you need to download our software and required data, which will vary in size depending on the kind of annotations that you need.
+In order to run DBpedia Spotlight on your server, you need to download our software and required data, which will vary in size depending on the kind of annotations that you need.
 
 == Software ==
 
