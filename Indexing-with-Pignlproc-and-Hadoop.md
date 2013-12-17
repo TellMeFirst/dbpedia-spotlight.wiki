@@ -16,15 +16,15 @@ A stopword list with one word per line, such as [the one used by DBpedia-Spotlig
 ## Steps
 1. Clone this fork of pignlproc
 ```
-git clone git@github.com:dbpedia-spotlight/pignlproc /your/local/dir
+git clone https://github.com/dbpedia-spotlight/pignlproc.git /your/local/dir
 ```
 2. From the top dir of pignlproc, build the project by running:
 ```
-mvn assembly:assembly
+mvn package
 ```
 **this will compile the project and run the tests. If you want to skip tests:
 ```
-mvn assembly:assembly -DskipTests=true
+mvn package -DskipTests=true
 ```
           
 3. Set JAVA_HOME to the location of your JDK:  
