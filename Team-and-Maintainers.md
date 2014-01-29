@@ -4,7 +4,7 @@ The DBpedia Spotlight team includes the names cited below. Individual contributi
 
 * [Pablo Mendes](http://www.wiwiss.fu-berlin.de/en/institute/pwo/bizer/team/MendesPablo.html) (Freie Universität Berlin), Jun 2010-present.
 * [Max Jakob](http://www.wiwiss.fu-berlin.de/en/institute/pwo/bizer/team/JakobMax.html) (Freie Universität Berlin), Jun 2010-Sep 2011, Apr 2012-present.
-* [Jo Daiber](http://jodaiber.de/) (Charles University in Prague), Mar 2011-present.
+* [Jo Daiber](http://jodaiber.de/) (University of Amsterdam), Mar 2011-present.
 * Prof. Dr. [Chris Bizer](http://www.wiwiss.fu-berlin.de/en/institute/pwo/bizer/team/BizerChristian.html) (Freie Universität Berlin),  supervisor, Jun 2010-present.
 
 #### Collaborators
