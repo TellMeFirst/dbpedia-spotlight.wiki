@@ -15,6 +15,15 @@ If you use this data in your research, please cite the following paper:
 
 # Data format
 
+- URIs are encoded in DBpedia format **but** redirects are not yet resolved. To do this, you can use the class WikidiaToDBpediaClosure, as used in `CreateSpotlightModel.scala`:
+```scala
+  val wikipediaToDBpediaClosure = new WikipediaToDBpediaClosure(
+    namespace,
+    new FileInputStream(new File(rawDataFolder, "redirects.nt")),
+    new FileInputStream(new File(rawDataFolder, "disambiguations.nt"))
+  )
+```
+
 ## UriCounts
 ```
 DBpedia URI                             Count
@@ -33,6 +42,10 @@ Berloz               2                  6
 9z                   -1                 1
 ```
 
+- if no total string occurrence count is available, the 3rd column may be empty or -1
+- if the annotated count is `-1`, then this is not a surface form that has been observed with any DBpedia resource. Lines with an annotated count of -1 are there to output the total count of the lowercase representations of surface forms.
+
+
 ## PairCounts
 ```
 Surface form     DBpedia URI                                         Count
@@ -42,13 +55,15 @@ Berlin           http://en.dbpedia.org/resource/Trams_in_Berlin      9
 Berlin           http://en.dbpedia.org/resource/Berlin_(Seedorf)     1
 ```
 
-## PairCounts
+## TokenCounts
+
 ```
 Wikipedia URI                   Stemmed token counts
 ----------------------------------------------------------------------------
 http://en.wikipedia.org/wiki/!  {(renam,76),(intel,14),...,(plai,2),(auf,2)}
 ```
 
+- All tokens are stemmed
 
 
 
