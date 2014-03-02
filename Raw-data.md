@@ -1,3 +1,9 @@
+***
+
+* **[Download the raw data here](http://spotlight.sztaki.hu/downloads/raw/)**
+
+***
+
 We provide the raw data that is used to create entity extraction models in various languages. This data is the result of running pignlproc on the latest Wikipedia dumps.
 
 If you use this data in your research, please cite the following paper:
