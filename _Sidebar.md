@@ -21,6 +21,7 @@
 **Statistical backend**
 - [Introduction][introduction-statistical]
 - [Downloads][statdownloads]
+- [Raw data][rawdata]
 - [Architecture][statarchitecture]
 - [Internationalization][Internacionalization-statistical]
 - [Web service parameters  / API][statistical-web-service-parameters]
@@ -99,6 +100,6 @@
 [statarchitecture]: https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Statistical-Architecture "Architecture"
 [splitting-occurrences-into-topics]:https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Splitting-occurrences-into-topics "Splitting occurrences into topics"
 [citation]: https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Citation "Citation"
-
+[rawdata]: https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Raw-data "Raw data"
 
 
