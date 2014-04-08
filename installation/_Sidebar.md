@@ -7,6 +7,7 @@
 - [Installation][installation]
 - [Debian package][debian-how-to]
 - [Run from a JAR][run-from-jar]
+- [Run from Java or Scala][Run-from-Java-or-Scala]
 - [Build from Source with Maven][build-from-source-with-maven]
 - [WAR Files/Tomcat][tomcat]
 
