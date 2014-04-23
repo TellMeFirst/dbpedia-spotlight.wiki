@@ -20,8 +20,8 @@ Older jars are downloadable from: https://github.com/dbpedia-spotlight/dbpedia-s
 **Statistical**:
    
     
-     wget http://spotlight.sztaki.hu/downloads/en.tar.gz
-     wget http://spotlight.sztaki.hu/downloads/dbpedia-spotlight.jar
+     wget http://spotlight.sztaki.hu/downloads/version-0.1/en.tar.gz
+     wget http://spotlight.sztaki.hu/downloads/version-0.1/dbpedia-spotlight.jar
      tar xvf en.tar.gz 
      java -jar dbpedia-spotlight.jar /data/spotlight/en/model_en http://localhost:2222/rest
 
