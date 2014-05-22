@@ -29,7 +29,7 @@
 | ------------- |:-------------:| -----:| 
 | base  |  0.84  |  0.78 |
 | ctxt      | 0.79  | 0.75 |
-| etm (after 1 iteration training) | 0.80 | 0.73 |
+| etm (after 1 iteration training) | 0.78 | 0.73 |
 | etm (after 60 iterations training) | 0.79 | 0.73 |
 
 ## Conclusions
