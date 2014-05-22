@@ -4,7 +4,9 @@
 | ------------- |:-------------:| -----:|
 | DBBaselineDisambiguator     | base | The baseline disambiguator disambiguates a surface-form by choosing the resource that was most frequently annotating this surface-form in the whole wikipedia.  |
 | DBTwoStepDisambiguator     | ctxt |   see X. Han and L. Sun. A generative entity-mention model for linking entities with knowledge base. |
-| EntityTopicModel (preliminary) | etm |   see X. Han L. Sun. An Entity-Topic Model for Entity Linking. For training the FSASpotter was used to spot not yet annotated entities/resources. |
+| EntityTopicModel (preliminary) | etm |   see X. Han L. Sun. An Entity-Topic Model for Entity Linking. 
+
+For training the FSASpotter was used to spot not yet annotated entities/resources. |
 
 ## Corpora
 
