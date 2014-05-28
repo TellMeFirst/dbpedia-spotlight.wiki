@@ -45,15 +45,15 @@ Server name:  http://spotlight.sztaki.hu:8080
 ### 3 - WAR Files
 | Language|Min. memory| File|
 | ------------- |:-------------:| -----:|
-|da - Danish|4 gb|http://spotlight.sztaki.hu/downloads/tomcat/dbpedia-spotlight-da.war| 
-|en - English|12 gb|http://spotlight.sztaki.hu/downloads/tomcat/dbpedia-spotlight-en.war| 
-|de - German|8 gb|http://spotlight.sztaki.hu/downloads/tomcat/dbpedia-spotlight-de.war| 
-|es - Spanish|6 gb|http://spotlight.sztaki.hu/downloads/tomcat/dbpedia-spotlight-es.war| 
-|fr - French|4 gb|http://spotlight.sztaki.hu/downloads/tomcat/dbpedia-spotlight-fr.war| 
-|hu - Hungarian|4 gb|http://spotlight.sztaki.hu/downloads/tomcat/dbpedia-spotlight-hu.war| 
-|it - Italian|4 gb|http://spotlight.sztaki.hu/downloads/tomcat/dbpedia-spotlight-it.war| 
-|nl - Dutch|4 gb|http://spotlight.sztaki.hu/downloads/tomcat/dbpedia-spotlight-it.war| 
-|pt - Portuguese|4 gb|http://spotlight.sztaki.hu/downloads/tomcat/dbpedia-spotlight-pt.war| 
-|ru - Russian|4 gb|http://spotlight.sztaki.hu/downloads/tomcat/dbpedia-spotlight-ru.war| 
-|sv - Swedish|4 gb|http://spotlight.sztaki.hu/downloads/tomcat/dbpedia-spotlight-sv.war| 
-|tr - Turkish|4 gb|http://spotlight.sztaki.hu/downloads/tomcat/dbpedia-spotlight-tr.war| 
+|da - Danish|4 gb|http://spotlight.sztaki.hu/downloads/version-0.1/tomcat/dbpedia-spotlight-da.war| 
+|en - English|12 gb|http://spotlight.sztaki.hu/downloads/version-0.1/tomcat/dbpedia-spotlight-en.war| 
+|de - German|8 gb|http://spotlight.sztaki.hu/downloads/version-0.1/tomcat/dbpedia-spotlight-de.war| 
+|es - Spanish|6 gb|http://spotlight.sztaki.hu/downloads/version-0.1/tomcat/dbpedia-spotlight-es.war| 
+|fr - French|4 gb|http://spotlight.sztaki.hu/downloads/version-0.1/tomcat/dbpedia-spotlight-fr.war| 
+|hu - Hungarian|4 gb|http://spotlight.sztaki.hu/downloads/version-0.1/tomcat/dbpedia-spotlight-hu.war| 
+|it - Italian|4 gb|http://spotlight.sztaki.hu/downloads/version-0.1/tomcat/dbpedia-spotlight-it.war| 
+|nl - Dutch|4 gb|http://spotlight.sztaki.hu/downloads/version-0.1/tomcat/dbpedia-spotlight-it.war| 
+|pt - Portuguese|4 gb|http://spotlight.sztaki.hu/downloads/version-0.1/tomcat/dbpedia-spotlight-pt.war| 
+|ru - Russian|4 gb|http://spotlight.sztaki.hu/downloads/version-0.1/tomcat/dbpedia-spotlight-ru.war| 
+|sv - Swedish|4 gb|http://spotlight.sztaki.hu/downloads/version-0.1/tomcat/dbpedia-spotlight-sv.war| 
+|tr - Turkish|4 gb|http://spotlight.sztaki.hu/downloads/version-0.1/tomcat/dbpedia-spotlight-tr.war| 
