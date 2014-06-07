@@ -82,7 +82,7 @@ Note: if ``gzcat`` is not available, then replace it with ``gunzip -c``.
 
         $ mvn assembly:assembly -Dmaven.test.skip=true
 
-    Note: if fails due to the `core-0.6.jar` of `org.dbpedia.spotlight` is not available from the `info-bliki-repository`, then you need to prepare that jar file by downloading the code of [Spotlgith](https://github.com/dbpedia-spotlight/dbpedia-spotlight) and `mvn install` it manually. 
+    Note: if fails due to the `core-0.6.jar` of `org.dbpedia.spotlight` is not available from the `info-bliki-repository`, then you need to prepare that jar file by downloading the code of [Spotligth](https://github.com/dbpedia-spotlight/dbpedia-spotlight) and `mvn install` it manually. 
 
 2. Split the corpus in train, tune and test sets and move the training part into HDFS:
          
