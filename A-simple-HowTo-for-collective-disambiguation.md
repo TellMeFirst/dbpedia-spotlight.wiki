@@ -18,9 +18,9 @@ The followings are the settings of the tested environment:
 
 ##Installation guide
 1. Clone out the master branch of https://github.com/hunterhector/dbpedia-spotlight
-```
-git clone https://github.com/hunterhector/dbpedia-spotlight
-```
+  ```
+  git clone https://github.com/hunterhector/dbpedia-spotlight
+  ```
 2. Follow the [installation guide](Installation) to set up DBpedia Spotlight
 3. Edit properties file in ```conf/properties``` to point to the correct files
 4. For graph.properties configuration, you need to: 
@@ -51,23 +51,24 @@ You can also download the full set of [graphs](https://dl.dropbox.com/u/9546713/
 To shorten the running time, the current implementation finish all basic graph and semantic calculation at indexing time. There are a few steps need to be run to generate all the files.
 
 1. Get code and compile
-```
-git clone https://github.com/caizhiwei/pignlproc.git
-mvn assembly:assembly -Dmaven.test.skip=true
-```
+  ```
+  git clone https://github.com/caizhiwei/pignlproc.git
+  mvn assembly:assembly -Dmaven.test.skip=true
+  ```
 2. Edit token_counts.pig.params file to point to your files(can be inside HDFS or local path, if in local path, use pig -x local in following commands).
 
 3. Get occurence counts and co-occurence counts
-```
-pig -m token_counts.pig.params occs.pig
-pig -m token_counts.pig.params co-occs.pig
-```
-3. make graph
-```
-cd dbpedia-spotlight
-mvn sacala:run -DmainClass=org.dbpedia.spotlight.graph.GraphMaker "-DaddArgs=conf/graph.properties"
-```
-Now the graph generation process is done. You could start using the disambiguation.
+  ```
+  pig -m token_counts.pig.params occs.pig
+  pig -m token_counts.pig.params co-occs.pig
+  ```
+4. make graph
+  ```
+  cd dbpedia-spotlight
+  mvn sacala:run -DmainClass=org.dbpedia.spotlight.graph.GraphMaker "-DaddArgs=conf/graph.properties"
+  ```
+
+  Now the graph generation process is done. You could start using the disambiguation.
 
 ## Disambiguation
 
