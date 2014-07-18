@@ -25,7 +25,7 @@ Multilingual Entity Extraction](http://jodaiber.de/doc/entity.pdf)
                 * Hungarian - http://spotlight.sztaki.hu:2229/rest
                 * Italian - http://spotlight.sztaki.hu:2230/rest
                 * Portuguese - http://spotlight.sztaki.hu:2228/rest
-                * Rusian - http://spotlight.sztaki.hu:2227/rest
+                * Russian - http://spotlight.sztaki.hu:2227/rest
                 * Spanish - http://spotlight.sztaki.hu:2231/rest
                 * Turkish - http://spotlight.sztaki.hu:2235/rest
 
