@@ -17,6 +17,6 @@ The Lucene Documents in the Knowledge Base Index and the Residual Knowledge Base
 * URI: the DBpedia entity URI;
 * KB:
     * in the case of the Knowledge Base Index, KB stores the entities that appear as wikilink more than once in the Wikipedia page identified by Lucene Field URI;
-    * in the case of Residual Knowledge Base Index, KB stores the entities that appear as wikilink only once in the Wikipedia page identified by Lucene Field URI.
+    * in the case of the Residual Knowledge Base Index, KB stores the entities that appear as wikilink only once in the Wikipedia page identified by Lucene Field URI.
 
 
