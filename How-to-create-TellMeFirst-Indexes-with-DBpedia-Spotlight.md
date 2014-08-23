@@ -3,7 +3,7 @@
 In this section we are going to explain how to use the customized code of the DBpedia Spotlight project in order to create the TellMeFirst indexes.
 
 ## TellMeFirst Indexes
-TellMeFirst currently uses 3 [Lucene](http://lucene.apache.org/core/) Indexes for each language (English and Italian): (i) the _Corpus Index_ necessary to the classification stage of documents, (ii) the _Knowledge Base Index_ and the (iii) _Residual Knowledge Base Index_ that provide support to the image retrieval system at the enrichment stage.
+TellMeFirst currently uses 3 [Lucene](http://lucene.apache.org/core/) Indexes for each language (English and Italian): (i) the _Corpus Index_ necessary to the classification stage of documents, (ii) the _Knowledge Base Index_ and (iii) the _Residual Knowledge Base Index_ that provide support to the image retrieval system at the enrichment stage.
 
 The Lucene Documents of the Corpus Index consist of the following Lucene Fields:
 * URI: the DBpedia entity URI;
