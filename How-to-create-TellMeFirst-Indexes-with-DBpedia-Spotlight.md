@@ -18,8 +18,10 @@ The Lucene Documents in the Knowledge Base Index and the Residual Knowledge Base
     * in the case of the Residual Knowledge Base Index, KB stores the entities that appear as wikilink only once in the Wikipedia page identified by the Lucene Field URI.
 
 # Build TellMeFirst Indexes
+TellMeFirst Indexes are built from the datasets of the version 3.9 of DBpedia. These datasets can be downloaded at http://downloads.dbpedia.org/3.9/en/ (for the English language) and http://downloads.dbpedia.org/3.9/it/ (for the Italian language).
+
 ## Corpus Index
-Indexes are built from the datasets of the version 3.9 of DBpedia. These datasets can be downloaded at http://downloads.dbpedia.org/3.9/en/ (for the English language) and http://downloads.dbpedia.org/3.9/it/ (for the Italian language).
+In this section we describe how to build the Corpus Index.
 
 ### Download DBpedia and Wikipedia datasets
 The first step is to download the following files:
@@ -101,5 +103,4 @@ Add the TITLE Lucene Field to the Corpus Index.
 `mvn scala:run -Dlauncher=AddImagesToIndex "-DjavaOpts.Xmx=$JAVA_XMX" "-DaddArgs=$INDEX_CONFIG_FILE|$DBPEDIA_WORKSPACE/output/index-withTypesTitles"`
 
 Add the IMAGE Lucene Field to the Corpus Index.
-
 
