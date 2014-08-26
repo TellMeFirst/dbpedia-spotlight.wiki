@@ -94,13 +94,13 @@ Building of the intermediate Corpus Index, starting from the occurrences previou
 
 `mvn scala:run -Dlauncher=AddTypesToIndex "-DjavaOpts.Xmx=$JAVA_XMX" "-DaddArgs=$INDEX_CONFIG_FILE|$DBPEDIA_WORKSPACE/output/index"`
 
-Add the TYPE Lucene Field to the Corpus Index.
+Add the Lucene Field TYPE to the Corpus Index.
 
 `mvn scala:run -Dlauncher=AddTitlesToIndex "-DjavaOpts.Xmx=$JAVA_XMX" "-DaddArgs=$INDEX_CONFIG_FILE|$DBPEDIA_WORKSPACE/output/index-withTypes"`
 
-Add the TITLE Lucene Field to the Corpus Index.
+Add the Lucene Field TITLE to the Corpus Index.
 
 `mvn scala:run -Dlauncher=AddImagesToIndex "-DjavaOpts.Xmx=$JAVA_XMX" "-DaddArgs=$INDEX_CONFIG_FILE|$DBPEDIA_WORKSPACE/output/index-withTypesTitles"`
 
-Add the IMAGE Lucene Field to the Corpus Index.
+Add the Lucene Field IMAGE to the Corpus Index.
 
