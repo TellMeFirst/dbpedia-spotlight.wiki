@@ -70,7 +70,7 @@ The English dataset of redirection pages has the following bug:
 
 * <http://dbpedia.org/resource/%C9%83> <http://dbpedia.org/ontology/wikiPageRedirects> <http://dbpedia.org/resource/B_with_stroke > .
 
-This bidirectional redirection implies a "loop" phase that prevents the extractor to identify the root URI. TMFRedirectCleaner class removes these entries from the dataset to avoid this infinite loop.
+This bidirectional redirection implies a "loop" phase that prevents the extractor to identify the root URI. TMFRedirectCleaner class removes these entries from redirection dataset to avoid this loop.
 
 `mvn exec:java -e -Dexec.mainClass="org.dbpedia.spotlight.lucene.index.external.utils.TMFWikiDumpCleaner" -Dexec.args=$INDEX_CONFIG_FILE`
 
