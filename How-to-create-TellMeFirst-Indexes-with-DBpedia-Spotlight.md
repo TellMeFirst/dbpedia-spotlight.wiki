@@ -1,6 +1,6 @@
 [TellMeFirst](https://github.com/TellMeFirst/tellmefirst) is a tool for classifying and enriching textual documents via Linked Open Data. TellMeFirst takes advantage of the DBpedia Spotlight indexes builder to create the indexes used by its classification system. In this section we are going to explain how to use the customized code of the DBpedia Spotlight project in order to create the TellMeFirst indexes.
 
-## TellMeFirst Indexes
+# TellMeFirst Indexes
 TellMeFirst exploits 3 [Lucene](http://lucene.apache.org/core/) Indexes for each language (English and Italian): (i) the _Corpus Index_ necessary to the classification stage of documents, (ii) the _Knowledge Base Index_ and (iii) the _Residual Knowledge Base Index_ that provide support to the image retrieval system at the enrichment stage.
 
 The Lucene Documents of the Corpus Index is composed of the following Lucene Fields:
@@ -17,11 +17,12 @@ The Lucene Documents in the Knowledge Base Index and the Residual Knowledge Base
     * in the case of the Knowledge Base Index, KB stores the entities that appear as wikilink more than once in the Wikipedia page identified by the Lucene Field URI;
     * in the case of the Residual Knowledge Base Index, KB stores the entities that appear as wikilink only once in the Wikipedia page identified by the Lucene Field URI.
 
-## Build TellMeFirst Indexes
-### Corpus Index
+# Build TellMeFirst Indexes
+## Corpus Index
 Indexes are built from the datasets of the version 3.9 of DBpedia. These datasets can be downloaded at http://downloads.dbpedia.org/3.9/en/ (for the English language) and http://downloads.dbpedia.org/3.9/it/ (for the Italian language).
 
-Therefore, the first step is to download the following files:
+### Download DBpedia and Wikipedia datasets
+The first step is to download the following files:
 * [DBpedia Labels](http://downloads.dbpedia.org/3.9/en/labels_en.nt.bz2): used to have a complete set of all DBpedia URIs.
 * [DBpedia Redirects](http://downloads.dbpedia.org/3.9/en/redirects_en.nt.bz2): used to identify the original URI of the DBpedia entity, excluding the Wikipedia redirection pages.
 * [DBpedia Disambiguation](http://downloads.dbpedia.org/3.9/en/disambiguations_en.nt.bz2): used to generate bad URIs.
@@ -46,6 +47,8 @@ If you want to change the original path of these input datasets, you can modify 
 `/conf/indexing.tmf.it.properties`
 
 With this configuration files you can also set the path of intermediate outputs necessary to produce the final Lucene index and other configuration parameters, such as the type of Analyzer to use in the indexing phase.
+
+### Scripts for building the Corpus Index
 
 In order to build the Corpus index you have to run the following scripts:
 
