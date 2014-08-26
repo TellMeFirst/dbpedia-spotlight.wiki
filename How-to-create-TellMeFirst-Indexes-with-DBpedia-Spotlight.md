@@ -53,7 +53,7 @@ In order to build the Corpus index you have to run the following scripts:
 
 `/bin/index.tmf.it.sh`
 
-Each script contains a set of Maven for progressively building the Corpus Index of TellMeFirst. We recommend to run one command at a time, making sure that each job is completed successfully. However, with the development work carried out by the Nexa Center, and using the dataset specified in this guide, the process should not present hitches during the intermediate stages.
+Each script contains a set of Maven commands for progressively building the Corpus Index of TellMeFirst. We recommend to run one command at a time, making sure that each job is completed successfully. However, with the development work carried out by the Nexa Center, and using the dataset specified in this guide, the process should not present hitches during the intermediate stages.
 
 Below is a brief description of Maven commands available in these script:
 
