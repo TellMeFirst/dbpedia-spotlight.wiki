@@ -85,7 +85,7 @@ Mapping the DBpedia entities with the Wikipedia dump entities, you can extract t
 
 `mvn scala:run -Dlauncher=IndexMergedOccurrences "-DjavaOpts.Xmx=$JAVA_XMX" "-DaddArgs=$INDEX_CONFIG_FILE|$DBPEDIA_WORKSPACE/output/occs.uriSorted.tsv"`
 
-Building of the intermediate Corpus Index, starting from the occurrences previously created, which contains the following Lucene Field: URI, URI COUNT and CONTEXT.
+Building of the intermediate Corpus Index, starting from the occurrences previously created, which contains the following Lucene Fields: URI, URI COUNT and CONTEXT.
 
 `mvn scala:run -Dlauncher=AddTypesToIndex "-DjavaOpts.Xmx=$JAVA_XMX" "-DaddArgs=$INDEX_CONFIG_FILE|$DBPEDIA_WORKSPACE/output/index"`
 
