@@ -11,7 +11,7 @@ Checkout all code using the command:
 git clone https://github.com/TellMeFirst/dbpedia-spotlight.git
 ```
 
-Run install through Maven
+Run install through Maven:
 
 ```
 cd dbpedia-spotlight-*
