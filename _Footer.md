@@ -1,1 +1,0 @@
-TellMeFirst - A Knowledge Discovery Application
