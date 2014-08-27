@@ -8,7 +8,7 @@ The Lucene Documents of the Corpus Index is composed of the following Lucene Fie
 
 In this section we describe how to build the Corpus Index.
 
-### Download DBpedia and Wikipedia datasets
+## Download DBpedia and Wikipedia datasets
 The first step is to download the following files:
 * [DBpedia Labels](http://downloads.dbpedia.org/3.9/en/labels_en.nt.bz2): used to have a complete set of all DBpedia URIs.
 * [DBpedia Redirects](http://downloads.dbpedia.org/3.9/en/redirects_en.nt.bz2): used to identify the original URI of a DBpedia entity, excluding the Wikipedia redirection pages.
@@ -42,7 +42,7 @@ If you want to change the original path of these input datasets, you can modify 
 
 With this configuration files you can also set the path of intermediate outputs (necessary to produce the final Lucene index) and other configuration parameters, such as the type of Analyzer to use in the indexing phase.
 
-### Scripts for building the Corpus Index
+## Scripts for building the Corpus Index
 
 In order to build the Corpus Index you have to run the following scripts:
 
