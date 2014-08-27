@@ -9,4 +9,4 @@
 [installation]: https://github.com/tellmefirst/dbpedia-spotlight/wiki/Build-from-Source-Code-with-Maven "Installation with Maven"
 [setting-up]: https://github.com/tellmefirst/dbpedia-spotlight/wiki/Setting-up-IntelliJ-IDEA "Setting-up IntelliJ IDEA"
 [corpus-index]: https://github.com/tellmefirst/dbpedia-spotlight/wiki/Corpus-Index "Build the Corpus Index"
-[Home]: https://github.com/tellmefirst/dbpedia-spotlight/wiki/Corpus-Index "Home"
+[Home]: https://github.com/tellmefirst/dbpedia-spotlight/wiki/ "Home"
