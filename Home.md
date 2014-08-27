@@ -1,6 +1,5 @@
 <p align="center">
 <br/><br/>
-[[https://avatars3.githubusercontent.com/u/3216452]]
 
 <br/><big><strong>TellMeFirst Indexes Builder</strong></big><br/><br/>
 </p>
