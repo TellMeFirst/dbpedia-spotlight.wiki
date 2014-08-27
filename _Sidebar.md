@@ -7,5 +7,5 @@
 - [Build the Corpus Index][corpus-index]
 
 [installation]: https://github.com/tellmefirst/dbpedia-spotlight/wiki/Build-from-Source-Code-with-Maven "Installation with Maven"
-[setting-up]: https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Setting-up-IntelliJ-IDEA "Setting-up IntelliJ IDEA"
-[corpus-index]: https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Corpus-Index "Build the Corpus Index"
+[setting-up]: https://github.com/tellmefirst/dbpedia-spotlight/wiki/Setting-up-IntelliJ-IDEA "Setting-up IntelliJ IDEA"
+[corpus-index]: https://github.com/tellmefirst/dbpedia-spotlight/wiki/Corpus-Index "Build the Corpus Index"
