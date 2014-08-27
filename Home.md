@@ -11,6 +11,6 @@ TellMeFirst exploits 3 [Lucene](http://lucene.apache.org/core/) Indexes for each
 
 To build TellMeFirst Indexes, you may want:
 
-* Install the project in your system: see the installation [guide with Maven](/wiki/Build-from-Source-Code-with-Maven.md).
-* Set up your environment: see how to import the project in [IntelliJ Idea](/wiki/Setting-up-IntelliJ-IDEA).
-* Build the [Corpus Index](/wiki/Corpus-Index).
+* Install the project in your system: see the installation [guide with Maven](https://github.com/tellmefirst/dbpedia-spotlight/wiki/Build-from-Source-Code-with-Maven).
+* Set up your environment: see how to import the project in [IntelliJ Idea](https://github.com/tellmefirst/dbpedia-spotlight/wiki/Setting-up-IntelliJ-IDEA).
+* Build the [Corpus Index](https://github.com/tellmefirst/dbpedia-spotlight/wiki/Corpus-Index).
