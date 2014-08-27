@@ -7,7 +7,7 @@ Requirements:
 
 Checkout all code using the command:
 
-``
+```
 git clone https://github.com/TellMeFirst/dbpedia-spotlight.git
 ```
 
