@@ -1,4 +1,3 @@
-<p align="center">
 This is the main page for the TellMeFirst Indexes Builder, based on a customized version of [DBpedia Spotlight](https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki) project.
 
 TellMeFirst exploits 3 [Lucene](http://lucene.apache.org/core/) Indexes for each language (English and Italian): (i) the **Corpus Index** necessary to the classification stage of documents, (ii) the **Knowledge Base Index** and (iii) the **Residual Knowledge Base Index** that provide support to the image retrieval system at the enrichment stage.
