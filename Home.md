@@ -7,3 +7,5 @@ To build TellMeFirst Indexes, you may want:
 * Install the project in your system: see the installation [guide with Maven](https://github.com/tellmefirst/dbpedia-spotlight/wiki/Build-from-Source-Code-with-Maven).
 * Set up your environment: see how to import the project in [IntelliJ Idea](https://github.com/tellmefirst/dbpedia-spotlight/wiki/Setting-up-IntelliJ-IDEA).
 * Build the [Corpus Index](https://github.com/tellmefirst/dbpedia-spotlight/wiki/Corpus-Index).
+
+If you want to create a specific index for your data domain, you can follow instructions published on the [Domain Corpus Index](https://github.com/tellmefirst/dbpedia-spotlight/wiki/Domain-Corpus-Index) section.
