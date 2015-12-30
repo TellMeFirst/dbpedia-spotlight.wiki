@@ -67,6 +67,15 @@ The JSON file has the following structure (the SPARQL queries available below co
 }]
 ``` 
 
+The JSON file to configure the SPARQL queries is composed by different fields:
+
+* the description of results obtained through the query;
+* the endpoint to perform the query;
+* the actual query;
+* the domain covered by the query;
+* the language of resources obtained through the query;
+* the base uri of resources obtained through the query.
+
 ## Domain Services configuration
 TODO
 
