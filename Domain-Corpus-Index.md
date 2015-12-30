@@ -2,7 +2,7 @@ The _Domain Corpus Index_ contains a subset of the DBpedia entities that are ind
 
 The Domain Corpus Index can be useful in order to classify documents related to a specific domain (cinema, literature, tourism, ecc.).
 
-In this section I will explain how to configure the TellMeFirst Index Builder in order to create an index useful for your target domain.
+Then, in this section I will explain how to configure the TellMeFirst Index Builder in order to create an index useful for your target domain.
 
 ## Same fields of the Corpus Index
 The Lucene Documents of the _Domain Corpus Index_ are the same of the Lucene Documents of _Corpus Index_:
