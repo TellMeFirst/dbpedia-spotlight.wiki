@@ -18,6 +18,8 @@ Obviously, the number of entities indexed in the Domain Corpus Index will be low
 
 In this documentation I will describe the components (configuration properties and scripts) that you should define in order to create a domain index for classifying your documents.
 
+The main part of the code is contained in the [TMFDomainEngine class](https://github.com/TellMeFirst/dbpedia-spotlight/blob/master/index/src/main/java/org/dbpedia/spotlight/lucene/index/external/domain/TMFDomainEngine.java), properly driven by domain SPARQL queries and domain REST services, that creates a new URIs list file. 
+
 ## SPARQL queries configuration
 A suitable method to identify the DBpedia entities that belong to a specific domain is performing _ad hoc_ SPARQL queries. These queries exploit the ontology classes used in DBpedia (e.g., YAGO and UMBEL) to describe the features of an entity.
 
@@ -78,12 +80,53 @@ The JSON file to configure the SPARQL queries is composed by different fields:
 
 In the repository you have an example of this JSON file to cover the tourism domain in [English](https://github.com/TellMeFirst/dbpedia-spotlight/blob/master/conf/external/domain-en.json) and in [Italian](https://github.com/TellMeFirst/dbpedia-spotlight/blob/master/conf/external/domain-it.json).
 
+The output 
+
 ## Domain Services configuration
 SPARQL queries represent a fundamental tool to cut your graph and identify entities that belong to a specific domain. Nevertheless, SPARQL queries have limits related to the ontologies used in the knowledge base: it is not always possible identify entities that may potentially be included in the chosen domain.
 
 For these reasons, a good strategy is to identify services and mechanisms that wrap complex SPARQL queries, neighbor algorithms based on different metrics, ecc. in order to integrate the results obtained through the SPARQL queries setted up by the user.
 
-A first implementation of the domain service exploits the Linked Data Recommender developed by the [SoftEng group of the Politecnico di Torino](http://softeng.polito.it/).
+A first implementation of the domain service exploits the Linked Data Recommender (LDR) developed by the [SoftEng group of the Politecnico di Torino](http://softeng.polito.it/). More information on the LDRs are available in the paper entitled [A systematic literature review of Linked Data-based recommender systems](http://onlinelibrary.wiley.com/doi/10.1002/cpe.3449/abstract).
+
+The LDR currently exposes 2 REST services:
+* Get all DBpedia categories from a DBpedia entity.
+* Get DBpedia entities related to a specific DBpedia entity and a DBpedia category.
+
+Exploiting these two services on DBpedia resources, retrieved with SPARQL queries defined in the previous step, you are able to get new entities to enrich your _Domain Corpus Index_.
+
+In order to integrate a domain service in the TellMeFirst Index Builder, you can implement the following actions:
+
+* Configure the _/dbpedia-spotlight/conf/indexing.tmf.domain.en.properties_ (or the Italian version) properly, with the following parameters:
+
+```
+tellmefirst.domain.LDRPath = ../data/tellmefirst/dbpedia/en/output/domain/domainURIsfromLDR.list
+tellmefirst.domain.LDRService = http://localhost:8080/LDRecommenderWeb/rest/service/recommendations
+``` 
+
+The first parameter defines the output list of URIs retrieved through the domain service, while the second parameter defines the endpoint of the domain service. 
+
+* Create a Java class that implements this interface:
+
+``` java
+
+package org.dbpedia.spotlight;
+
+import java.util.List;
+
+/**
+ * Interface for a basic request to a domain service
+ *
+ */
+public interface DomainServiceClient {
+
+    public List getDomainEntities(String[] parameters) throws Exception;
+}
+
+```
+
+The _getDomainEntities_ method must returns a list of entities (java.util.List) that can be printed in a file (in our case domainURIsfromLDR.list). Then, the [TMFDomainEngine](https://github.com/TellMeFirst/dbpedia-spotlight/blob/master/index/src/main/java/org/dbpedia/spotlight/lucene/index/external/domain/TMFDomainEngine.java) component merges this list of entities with entities retrieved through the SPARQL queries. 
+
 
 ## Triplestore set up (Blazegraph)
 TODO
