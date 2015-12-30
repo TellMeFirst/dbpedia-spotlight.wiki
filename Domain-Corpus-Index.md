@@ -1,13 +1,48 @@
-The Domain Corpus Index contains a subset of the DBpedia entities that are indexed in the [Corpus Index](https://github.com/tellmefirst/dbpedia-spotlight/wiki/Corpus-Index).
+The _Domain Corpus Index_ contains a subset of the DBpedia entities that are indexed in the [_Corpus Index_](https://github.com/tellmefirst/dbpedia-spotlight/wiki/Corpus-Index).
 
 The Domain Corpus Index can be useful in order to classify documents related to a specific domain (cinema, literature, tourism, ecc.).
 
 In this section I will explain how to configure the TellMeFirst Index Builder in order to create an index useful for your target domain.
 
 ## Same fields of the Corpus Index
-TODO
+The Lucene Documents of the Domain Corpus Index are the same of the Corpus Index:
+
+* **URI**: the DBpedia entity URI;
+* **URI COUNT**: number of times that an entity appears as a [wikilink] (http://en.wikipedia.org/wiki/Wikipedia:Manual_of_Style/Linking) within the Wikipedia corpus;
+* **TITLE**: title of the Wikipedia page identified by a URI;
+* **TYPE**: ontology class of the entity (each entity can have more than one TYPE);
+* **IMAGE**: image url retrieved from the property [foaf:depiction](http://xmlns.com/foaf/0.1/depiction) of the DBpedia entity. For instance, the foaf:depiction value of [Giacomo Leopardi](http://dbpedia.org/page/Giacomo_Leopardi) is [http://upload.wikimedia.org/wikipedia/commons/c/c6/Leopardi,_Giacomo_%281798-1837%29_-_ritr._A_Ferrazzi,_Recanati,_casa_Leopardi.jpg](http://upload.wikimedia.org/wikipedia/commons/c/c6/Leopardi,_Giacomo_%281798-1837%29_-_ritr._A_Ferrazzi,_Recanati,_casa_Leopardi.jpg);
+* **CONTEXT**: paragraph of Wikpedia that contains the specific entity in the form of wikilink.
+
+Obviously, the number of entities indexed in the Domain Corpus Index will be lower than the number of entities of the Corpus Index, because they cover a specific domain. In order to generate this index, you should start following the instructions available in the [Download DBpedia and Wikipedia datasets](https://github.com/tellmefirst/dbpedia-spotlight/wiki/Corpus-Index#download-dbpedia-and-wikipedia-datasets) section.
+
+In this documentation I will describe the components (configuration properties and scripts) that you should define in order to create a domain index for classifying your documents.
 
 ## SPARQL queries configuration
+A suitable method to identify the DBpedia entities that belong to a specific domain is performing _ad hoc_ SPARQL queries. These queries exploit the ontology classes used in DBpedia (e.g., YAGO and UMBEL) to describe the features of an entity.
+
+You need to specify the SPARQL queries in a JSON configuration file for each language in the following directories:
+
+```
+/dbpedia-spotlight/conf/external/domain.en.json
+``` 
+
+```
+/dbpedia-spotlight/conf/external/domain.en.json
+``` 
+
+You can change the location of these files in the properties files available here:
+
+```
+/dbpedia-spotlight/conf/indexing.tmf.domain.en.properties
+``` 
+
+```
+/dbpedia-spotlight/conf/indexing.tmf.domain.it.properties
+``` 
+
+The property that you need to update is: > tellmefirst.domain.conf
+
 TODO
 
 ## Domain Services configuration
@@ -16,5 +51,5 @@ TODO
 ## Triplestore set up (Blazegraph)
 TODO
 
-## Data processing description
+## Data processing description (scripts for building the Domain Corpus Index)
 TODO
