@@ -12,7 +12,7 @@ The Lucene Documents of the _Domain Corpus Index_ are the same of the Lucene Doc
 * TITLE: title of the Wikipedia page identified by a URI;
 * TYPE: ontology class of the entity (each entity can have more than one TYPE);
 * IMAGE: image url retrieved from the property [foaf:depiction](http://xmlns.com/foaf/0.1/depiction) of the DBpedia entity. For instance, the foaf:depiction value of [Giacomo Leopardi](http://dbpedia.org/page/Giacomo_Leopardi) is [http://upload.wikimedia.org/wikipedia/commons/c/c6/Leopardi,_Giacomo_%281798-1837%29_-_ritr._A_Ferrazzi,_Recanati,_casa_Leopardi.jpg](http://upload.wikimedia.org/wikipedia/commons/c/c6/Leopardi,_Giacomo_%281798-1837%29_-_ritr._A_Ferrazzi,_Recanati,_casa_Leopardi.jpg);
-* **CONTEXT**: paragraph of Wikpedia that contains the specific entity in the form of wikilink.
+* CONTEXT: paragraph of Wikpedia that contains the specific entity in the form of wikilink.
 
 Obviously, the number of entities indexed in the Domain Corpus Index will be lower than the number of entities of the Corpus Index, because they cover a specific domain. In order to generate this index, you should start following the instructions available in the [Download DBpedia and Wikipedia datasets](https://github.com/tellmefirst/dbpedia-spotlight/wiki/Corpus-Index#download-dbpedia-and-wikipedia-datasets) section.
 
