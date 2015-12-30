@@ -76,6 +76,8 @@ The JSON file to configure the SPARQL queries is composed by different fields:
 * the language of resources obtained through the query;
 * the base uri of resources obtained through the query.
 
+In the repository you have an example of this JSON file to cover the tourism domain in [English](https://github.com/TellMeFirst/dbpedia-spotlight/blob/master/conf/external/domain-en.json) and in [Italian](https://github.com/TellMeFirst/dbpedia-spotlight/blob/master/conf/external/domain-it.json).
+
 ## Domain Services configuration
 TODO
 
