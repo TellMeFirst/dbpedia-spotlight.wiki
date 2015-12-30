@@ -125,8 +125,11 @@ public interface DomainServiceClient {
 
 ```
 
-The _getDomainEntities_ method must returns a list of entities (java.util.List) that can be printed in a file (in our case domainURIsfromLDR.list). Then, the [TMFDomainEngine](https://github.com/TellMeFirst/dbpedia-spotlight/blob/master/index/src/main/java/org/dbpedia/spotlight/lucene/index/external/domain/TMFDomainEngine.java) component merges this list of entities with entities retrieved through the SPARQL queries. 
+The _getDomainEntities_ method must returns a list of entities (java.util.List) that can be printed in a file (in our case domainURIsfromLDR.list). The [TMFDomainEngine](https://github.com/TellMeFirst/dbpedia-spotlight/blob/master/index/src/main/java/org/dbpedia/spotlight/lucene/index/external/domain/TMFDomainEngine.java) component will merge this list of entities with URIs of the resources retrieved through the SPARQL queries mentioned before. 
 
+* Then, you should write [some code](https://github.com/TellMeFirst/dbpedia-spotlight/blob/master/domain-services/src/main/java/org/dbpedia/spotlight/LDRClient.java) in order to implement the effective request to the domain service (in the case of the LDR service developed by SoftEng you have to combine the results of other requests).
+
+* Finally, you have to integrate requests to the domain services in the [TMFDomainEngine](https://github.com/TellMeFirst/dbpedia-spotlight/blob/master/index/src/main/java/org/dbpedia/spotlight/lucene/index/external/domain/TMFDomainEngine.java) to merge results. In the future, the integration in the TMFDomainEngine component will be made more configurable, in order to easily include new services.
 
 ## Triplestore set up (Blazegraph)
 TODO
