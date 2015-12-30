@@ -4,7 +4,7 @@ The Domain Corpus Index can be useful in order to classify documents related to 
 
 Then, in this section I will explain how to configure the TellMeFirst Index Builder in order to create an index useful for your target domain.
 
-## Same fields of the Corpus Indexcove
+## Same fields of the Corpus Index
 The Lucene Documents of the _Domain Corpus Index_ are the same of the Lucene Documents of the _Corpus Index_:
 
 * URI: the DBpedia entity URI;
