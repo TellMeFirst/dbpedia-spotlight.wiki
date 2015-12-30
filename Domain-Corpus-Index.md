@@ -141,4 +141,19 @@ The _getDomainEntities_ method must returns a list of entities (java.util.List) 
 TODO
 
 ## Data processing description (scripts for building the Domain Corpus Index)
-TODO
+In order to create the _Domain Corpus Index_ you have to launch the following scripts (respectively for the English Index and for the Italian index):
+
+```
+index.tmf.domain.en.sh 
+```
+
+```
+index.tmf.domain.it.sh 
+```
+
+In particular, a new command has been integrated in the TellMeFirst Index Builder pipeline:
+
+```
+mvn compile
+mvn exec:java -e -Dexec.mainClass="org.dbpedia.spotlight.lucene.index.external.domain.TMFDomainEngine" -Dexec.args=$INDEX_CONFIG_FILE
+```
