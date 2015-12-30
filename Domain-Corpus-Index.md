@@ -79,9 +79,11 @@ The JSON file to configure the SPARQL queries is composed by different fields:
 In the repository you have an example of this JSON file to cover the tourism domain in [English](https://github.com/TellMeFirst/dbpedia-spotlight/blob/master/conf/external/domain-en.json) and in [Italian](https://github.com/TellMeFirst/dbpedia-spotlight/blob/master/conf/external/domain-it.json).
 
 ## Domain Services configuration
-SPARQL queries are a fundamental tool to cut your graph and identify entities that belong to a specific domain. Nevertheless, SPARQL queries present same limits related to the ontologies used in the knowledge base: it is not always possible identify entities that may potentially be included in the choose domain.
+SPARQL queries are a fundamental tool to cut your graph and identify entities that belong to a specific domain. Nevertheless, SPARQL queries have limits related to the ontologies used in the knowledge base: it is not always possible identify entities that may potentially be included in the chosen domain.
 
-For the reasons, a good strategy is identify services and mechanisms that wrap complex SPARQL queries, neighbor algorithms based on different metrics, ecc. in order to integrate the results obtained through the SPARQL queries setted up by the user.
+For the reasons, a good strategy is to identify services and mechanisms that wrap complex SPARQL queries, neighbor algorithms based on different metrics, ecc. in order to integrate the results obtained through the SPARQL queries setted up by the user.
+
+A first implementation of the domain service exploits the Linked Data Recommender developed by the [SoftEng group of the Politecnico di Torino](http://softeng.polito.it/).
 
 ## Triplestore set up (Blazegraph)
 TODO
