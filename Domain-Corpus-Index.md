@@ -141,7 +141,7 @@ The _getDomainEntities_ method must returns a list of entities (java.util.List) 
 TODO
 
 ## Data processing description
-In order to create the _Domain Corpus Index_ you have to launch the following scripts (respectively for the English Index and for the Italian index):
+In order to create the _Domain Corpus Index_ you have to launch the following scripts (respectively for the English and for the Italian indexes):
 
 ```
 index.tmf.domain.en.sh 
