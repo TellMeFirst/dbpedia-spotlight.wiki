@@ -140,7 +140,7 @@ The _getDomainEntities_ method must returns a list of entities (java.util.List) 
 ## Triplestore set up (Blazegraph)
 TODO
 
-## Data processing description (scripts for building the Domain Corpus Index)
+## Data processing description
 In order to create the _Domain Corpus Index_ you have to launch the following scripts (respectively for the English Index and for the Italian index):
 
 ```
