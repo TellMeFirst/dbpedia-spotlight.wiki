@@ -135,7 +135,7 @@ The _getDomainEntities_ method must returns a list of entities (java.util.List) 
 
 * Then, you should write [some code](https://github.com/TellMeFirst/dbpedia-spotlight/blob/master/domain-services/src/main/java/org/dbpedia/spotlight/LDRClient.java) in order to implement the effective request to the domain service (in the case of the LDR service developed by SoftEng you have to combine the results of two different requests).
 
-* Finally, you have to integrate requests to the domain services in the [TMFDomainEngine](https://github.com/TellMeFirst/dbpedia-spotlight/blob/master/index/src/main/java/org/dbpedia/spotlight/lucene/index/external/domain/TMFDomainEngine.java) to merge results. In the future, the integration in the [TMFDomainEngine]((https://github.com/TellMeFirst/dbpedia-spotlight/blob/master/index/src/main/java/org/dbpedia/spotlight/lucene/index/external/domain/TMFDomainEngine.java)) component will be made more configurable, in order to easily include new services.
+* Finally, you have to integrate requests to the domain services in the [TMFDomainEngine](https://github.com/TellMeFirst/dbpedia-spotlight/blob/master/index/src/main/java/org/dbpedia/spotlight/lucene/index/external/domain/TMFDomainEngine.java) to merge results. In the future, the integration in the [TMFDomainEngine](https://github.com/TellMeFirst/dbpedia-spotlight/blob/master/index/src/main/java/org/dbpedia/spotlight/lucene/index/external/domain/TMFDomainEngine.java) component will be made more configurable, in order to easily include new services.
 
 ## Triplestore set up (Blazegraph)
 TODO
@@ -157,3 +157,5 @@ In particular, a new command has been integrated in the TellMeFirst Index Builde
 mvn compile
 mvn exec:java -e -Dexec.mainClass="org.dbpedia.spotlight.lucene.index.external.domain.TMFDomainEngine" -Dexec.args=$INDEX_CONFIG_FILE
 ```
+
+This command launches the [TMFDomainEngine](https://github.com/TellMeFirst/dbpedia-spotlight/blob/master/index/src/main/java/org/dbpedia/spotlight/lucene/index/external/domain/TMFDomainEngine.java) that integrates results of SPARQL queries and domain services in order to create a new URIs list for creating a _Domain Corpus Index_.
