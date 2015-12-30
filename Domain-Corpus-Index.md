@@ -80,7 +80,7 @@ The JSON file to configure the SPARQL queries is composed by different fields:
 
 In the repository you have an example of this JSON file to cover the tourism domain in [English](https://github.com/TellMeFirst/dbpedia-spotlight/blob/master/conf/external/domain-en.json) and in [Italian](https://github.com/TellMeFirst/dbpedia-spotlight/blob/master/conf/external/domain-it.json).
 
-The output of each query is available in the directory:
+The output of each query is available in the form of URIs list in the directory:
 
 ```
 /data/tellmefirst/dbpedia/en/output/domain
