@@ -31,7 +31,7 @@ You need to specify the SPARQL queries in a JSON configuration file for each lan
 /dbpedia-spotlight/conf/external/domain.en.json
 ``` 
 
-You can change the location of these files in the properties files available here:
+You can change the location of these JSONs in the properties files available here:
 
 ```
 /dbpedia-spotlight/conf/indexing.tmf.domain.en.properties
