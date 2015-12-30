@@ -4,7 +4,7 @@ The Domain Corpus Index can be useful in order to classify documents related to 
 
 Then, in this section I will explain how to configure the TellMeFirst Index Builder in order to create an index useful for your target domain.
 
-## Same fields of the Corpus Index
+## Same fields of the Corpus Indexcove
 The Lucene Documents of the _Domain Corpus Index_ are the same of the Lucene Documents of the _Corpus Index_:
 
 * URI: the DBpedia entity URI;
@@ -80,7 +80,13 @@ The JSON file to configure the SPARQL queries is composed by different fields:
 
 In the repository you have an example of this JSON file to cover the tourism domain in [English](https://github.com/TellMeFirst/dbpedia-spotlight/blob/master/conf/external/domain-en.json) and in [Italian](https://github.com/TellMeFirst/dbpedia-spotlight/blob/master/conf/external/domain-it.json).
 
-The output 
+The output of each query is available in the directory:
+
+```
+/data/tellmefirst/dbpedia/en/output/domain
+```
+
+Finally, the [TMFDomainEngine](https://github.com/TellMeFirst/dbpedia-spotlight/blob/master/index/src/main/java/org/dbpedia/spotlight/lucene/index/external/domain/TMFDomainEngine.java) will merge results of SPARQL queries.
 
 ## Domain Services configuration
 SPARQL queries represent a fundamental tool to cut your graph and identify entities that belong to a specific domain. Nevertheless, SPARQL queries have limits related to the ontologies used in the knowledge base: it is not always possible identify entities that may potentially be included in the chosen domain.
@@ -129,7 +135,7 @@ The _getDomainEntities_ method must returns a list of entities (java.util.List) 
 
 * Then, you should write [some code](https://github.com/TellMeFirst/dbpedia-spotlight/blob/master/domain-services/src/main/java/org/dbpedia/spotlight/LDRClient.java) in order to implement the effective request to the domain service (in the case of the LDR service developed by SoftEng you have to combine the results of two different requests).
 
-* Finally, you have to integrate requests to the domain services in the [TMFDomainEngine](https://github.com/TellMeFirst/dbpedia-spotlight/blob/master/index/src/main/java/org/dbpedia/spotlight/lucene/index/external/domain/TMFDomainEngine.java) to merge results. In the future, the integration in the TMFDomainEngine component will be made more configurable, in order to easily include new services.
+* Finally, you have to integrate requests to the domain services in the [TMFDomainEngine](https://github.com/TellMeFirst/dbpedia-spotlight/blob/master/index/src/main/java/org/dbpedia/spotlight/lucene/index/external/domain/TMFDomainEngine.java) to merge results. In the future, the integration in the [TMFDomainEngine]((https://github.com/TellMeFirst/dbpedia-spotlight/blob/master/index/src/main/java/org/dbpedia/spotlight/lucene/index/external/domain/TMFDomainEngine.java)) component will be made more configurable, in order to easily include new services.
 
 ## Triplestore set up (Blazegraph)
 TODO
