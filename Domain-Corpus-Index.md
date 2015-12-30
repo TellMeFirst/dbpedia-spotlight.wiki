@@ -41,9 +41,31 @@ You can change the location of these files in the properties files available her
 /dbpedia-spotlight/conf/indexing.tmf.domain.it.properties
 ``` 
 
-The property that you need to update is: > tellmefirst.domain.conf
+The property that you need to update is:
 
-TODO
+```
+tellmefirst.domain.conf
+``` 
+
+The JSON file has the following structure (the SPARQL queries available below cover the tourism domain):
+
+``` javascript
+[{
+	"description": "Get all places from DBpedia",
+	"endpoint": "http://dbpedia.org/sparql",
+	"query": "SELECT DISTINCT ?entity WHERE { ?entity a <http://dbpedia.org/ontology/Place>} LIMIT 10000",
+	"domain": "POIs",
+	"language": "en",
+	"baseuri": "http://dbpedia.org/resource/"
+}, {
+	"description": "Get all spatial things from DBpedia",
+	"endpoint": "http://dbpedia.org/sparql",
+	"query": "SELECT DISTINCT ?entity WHERE { ?entity a <http://www.w3.org/2003/01/geo/wgs84_pos#SpatialThing>} LIMIT 10000",
+	"domain": "POIs",
+	"language": "en",
+	"baseuri": "http://dbpedia.org/resource/"
+}]
+``` 
 
 ## Domain Services configuration
 TODO
