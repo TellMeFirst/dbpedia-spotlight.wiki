@@ -87,7 +87,7 @@ SPARQL queries represent a fundamental tool to cut your graph and identify entit
 
 For these reasons, a good strategy is to identify services and mechanisms that wrap complex SPARQL queries, neighbor algorithms based on different metrics, ecc. in order to integrate the results obtained through the SPARQL queries setted up by the user.
 
-A first implementation of the domain service exploits the Linked Data Recommender (LDR) developed by the [SoftEng group of the Politecnico di Torino](http://softeng.polito.it/). More information on the LDRs are available in the paper entitled [A systematic literature review of Linked Data-based recommender systems](http://onlinelibrary.wiley.com/doi/10.1002/cpe.3449/abstract).
+A first implementation of the domain service exploits the Linked Data Recommender (LDR) developed by the [SoftEng group of the Politecnico di Torino](http://softeng.polito.it/). More information on the LDRs are available in the paper entitled "[A systematic literature review of Linked Data-based recommender systems](http://onlinelibrary.wiley.com/doi/10.1002/cpe.3449/abstract)".
 
 The LDR currently exposes 2 REST services:
 * Get all DBpedia categories from a DBpedia entity.
