@@ -1,6 +1,4 @@
-The _Domain Corpus Index_ contains a subset of the DBpedia entities that are indexed in the [_Corpus Index_](https://github.com/tellmefirst/dbpedia-spotlight/wiki/Corpus-Index).
-
-The Domain Corpus Index can be exploited in order to classify documents related to a specific domain (cinema, literature, tourism, ecc.).
+The _Domain Corpus Index_ contains a subset of the DBpedia entities that are indexed in the [_Corpus Index_](https://github.com/tellmefirst/dbpedia-spotlight/wiki/Corpus-Index). The Domain Corpus Index can be exploited in order to classify documents related to a specific domain (cinema, literature, tourism, ecc.).
 
 Then, in this section I will explain how to configure the TellMeFirst Index Builder in order to create an index useful for your target domain.
 
