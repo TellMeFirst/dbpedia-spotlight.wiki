@@ -135,9 +135,6 @@ The _getDomainEntities_ method must returns a list of entities (java.util.List) 
 
 * Finally, you have to integrate requests to the domain services in the [TMFDomainEngine](https://github.com/TellMeFirst/dbpedia-spotlight/blob/master/index/src/main/java/org/dbpedia/spotlight/lucene/index/external/domain/TMFDomainEngine.java) to merge results. In the future, the integration in the [TMFDomainEngine](https://github.com/TellMeFirst/dbpedia-spotlight/blob/master/index/src/main/java/org/dbpedia/spotlight/lucene/index/external/domain/TMFDomainEngine.java) component will be made more configurable, in order to easily include new services.
 
-## Triplestore set up (Blazegraph)
-TODO
-
 ## Data processing
 In order to create the _Domain Corpus Index_ you have to launch the following scripts (respectively for the English and for the Italian indexes):
 
