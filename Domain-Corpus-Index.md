@@ -16,7 +16,7 @@ Obviously, the number of entities indexed in the Domain Corpus Index will be low
 
 In this documentation I will describe the components (configuration properties and scripts) that you should define in order to create a domain index for classifying your documents.
 
-The main part of the code is contained in the [TMFDomainEngine class](https://github.com/TellMeFirst/dbpedia-spotlight/blob/master/index/src/main/java/org/dbpedia/spotlight/lucene/index/external/domain/TMFDomainEngine.java), properly driven by domain SPARQL queries and domain REST services, that creates a new URIs list file. 
+The main part of the code is contained in the [TMFDomainEngine class](https://github.com/TellMeFirst/dbpedia-spotlight/blob/master/index/src/main/java/org/dbpedia/spotlight/lucene/index/external/domain/TMFDomainEngine.java), properly driven by domain SPARQL queries and domain REST services, for creating a new URIs list file. 
 
 ## SPARQL queries configuration
 A suitable method to identify the DBpedia entities that belong to a specific domain is performing _ad hoc_ SPARQL queries. These queries exploit the ontology classes used in DBpedia (e.g., YAGO and UMBEL) to describe the features of an entity.
