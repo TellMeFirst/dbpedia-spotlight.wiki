@@ -3,7 +3,7 @@ The _Domain Corpus Index_ contains a subset of the DBpedia entities that are ind
 In this section I will explain how to configure the TellMeFirst Index Builder in order to create an index useful for your target domain.
 
 ## Same fields of the Corpus Index
-The Lucene Documents of the _Domain Corpus Index_ are the same of the Lucene Documents of the _Corpus Index_:
+The _Domain Corpus Index_ has the same structure of the _Corpus Index_. Each Lucene Document is composed by the following fields:
 
 * URI: the DBpedia entity URI;
 * URI COUNT: number of times that an entity appears as a [wikilink] (http://en.wikipedia.org/wiki/Wikipedia:Manual_of_Style/Linking) within the Wikipedia corpus;
