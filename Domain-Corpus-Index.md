@@ -87,7 +87,7 @@ The output of each query is available in the form of URIs list in the directory:
 Finally, the [TMFDomainEngine](https://github.com/TellMeFirst/dbpedia-spotlight/blob/master/index/src/main/java/org/dbpedia/spotlight/lucene/index/external/domain/TMFDomainEngine.java) will merge results of SPARQL queries.
 
 ## Domain Services configuration
-SPARQL queries represent a fundamental tool to cut your graph and identify entities that belong to a specific domain. Nevertheless, SPARQL queries have limits related to the ontologies used in the knowledge base: it is not always possible identify entities that may potentially be included in the chosen domain.
+SPARQL queries represent a fundamental tool to cut your graph and identify entities that belong to a specific domain. Nevertheless, SPARQL queries have limits related to the ontologies used in the knowledge base: it is not always possible to identify entities that may potentially be included in the chosen domain.
 
 For these reasons, a good strategy is to identify services and mechanisms that wrap complex SPARQL queries, neighbor algorithms based on different metrics, ecc. in order to integrate the results obtained through the SPARQL queries setted up by the user.
 
