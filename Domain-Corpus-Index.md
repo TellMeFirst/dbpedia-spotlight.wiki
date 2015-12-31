@@ -89,7 +89,7 @@ Finally, the [TMFDomainEngine](https://github.com/TellMeFirst/dbpedia-spotlight/
 ## Domain Services configuration
 SPARQL queries represent a fundamental tool to cut your graph and identify entities that belong to a specific domain. Nevertheless, SPARQL queries have limits related to the ontologies used in the knowledge base: it is not always possible to identify entities that may potentially be included in the chosen domain.
 
-For these reasons, a good strategy is to identify services and mechanisms that wrap complex SPARQL queries, neighbor algorithms based on different metrics, ecc. in order to integrate the results obtained through the SPARQL queries setted up by the user.
+For these reasons, a good strategy is to identify services and mechanisms that wrap complex SPARQL queries, neighbor algorithms based on different metrics, ecc., in order to integrate the results obtained through the SPARQL queries setted up by the user.
 
 A first implementation of the domain service exploits the Linked Data Recommender (LDR) developed by the [SoftEng group of the Politecnico di Torino](http://softeng.polito.it/). More information on the LDRs are available in the paper entitled "[A systematic literature review of Linked Data-based recommender systems](http://onlinelibrary.wiley.com/doi/10.1002/cpe.3449/abstract)".
 
