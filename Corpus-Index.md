@@ -68,6 +68,12 @@ The English dataset of redirection pages has the following bug:
 
 * <http://dbpedia.org/resource/%C9%83> <http://dbpedia.org/ontology/wikiPageRedirects> <http://dbpedia.org/resource/B_with_stroke > .
 
+Furthermore, the 2016 English version of redirection pages dataset has a similar bug:
+
+* <http://dbpedia.org/resource/Cristopher_Pavon> <http://dbpedia.org/ontology/wikiPageRedirects> <http://dbpedia.org/resource/Cristopher_Joel_Pavon_Funes> .
+
+* <http://dbpedia.org/resource/Cristopher_Joel_Pavon_Funes> <http://dbpedia.org/ontology/wikiPageRedirects> <http://dbpedia.org/resource/Cristopher_Pavon> .
+
 This bidirectional redirection implies a "loop" phase that prevents the extractor to identify the root URI. TMFRedirectCleaner class removes these entries from redirection dataset to avoid this loop (required for the English version).
 
 ```
