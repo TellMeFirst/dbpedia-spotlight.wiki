@@ -44,7 +44,15 @@ With this configuration files you can also set the path of intermediate outputs 
 
 ## Scripts for building the Corpus Index
 
-In order to build the Corpus Index you have to run the following scripts:
+Due to a bug in the current version of Dbpedia Spotlight, if you want to build the English version of TellMeFirst indexes you have to make little changes to the code. In particular, you should uncomment the lines starting from 127 in 
+``` 
+core/src/main/scala/org/dbpedia/spotlight/io/FileOccurrenceSource.scala
+```
+and the line 69 in
+``` 
+core/src/main/scala/org/dbpedia/spotlight/model/SpotlightConfiguration
+```
+Once these changes have been made, in order to build the Corpus Index you have to run the following scripts:
 
 ```
 /bin/index.tmf.en.sh
